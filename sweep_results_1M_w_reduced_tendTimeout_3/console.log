@@ -1,0 +1,1240 @@
+2026-06-22 22:50:43.095946: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-06-22 22:50:45.173080: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+======================================================================
+Sweep run 1/11: shared_alpha = 0.00
+======================================================================
+Training with shared_alpha = 0.00 (self share: 100%, shared: 0%), shaping = True
+Event logs will be written to sweep_results\alpha_000/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.33 | by: A= 2.1 B= 2.0 C= 2.1 D= 2.1 | for: A= 1.7 B= 2.3 C= 2.0 D= 2.4 | rew: A= 17.5 B= 23.4 C= 19.5 D= 24.1
+Ep   40 | steps  20000 | t   41s | total 11.71 | by: A= 3.4 B= 2.6 C= 3.4 D= 2.4 | for: A= 3.0 B= 2.9 C= 3.1 D= 2.7 | rew: A= 31.4 B= 29.6 C= 30.8 D= 28.5
+Ep   60 | steps  30000 | t   63s | total 17.71 | by: A= 5.5 B= 4.1 C= 4.5 D= 3.6 | for: A= 5.4 B= 4.1 C= 4.6 D= 3.6 | rew: A= 55.9 B= 41.7 C= 47.6 D= 38.0
+Ep   80 | steps  40000 | t   85s | total 22.22 | by: A= 6.9 B= 4.7 C= 5.0 D= 5.6 | for: A= 6.7 B= 4.8 C= 5.2 D= 5.6 | rew: A= 69.7 B= 49.6 C= 51.7 D= 57.9
+Ep  100 | steps  50000 | t  106s | total 25.78 | by: A= 8.2 B= 6.4 C= 4.9 D= 6.3 | for: A= 8.1 B= 6.4 C= 4.9 D= 6.3 | rew: A= 84.6 B= 65.9 C= 49.5 D= 64.4
+Ep  120 | steps  60000 | t  128s | total 28.62 | by: A=10.2 B= 6.3 C= 4.8 D= 7.3 | for: A=10.2 B= 6.3 C= 4.8 D= 7.3 | rew: A=104.8 B= 65.5 C= 49.6 D= 74.8
+Ep  140 | steps  70000 | t  150s | total 29.83 | by: A= 7.9 B=10.2 C= 3.2 D= 8.5 | for: A= 7.9 B=10.2 C= 3.3 D= 8.4 | rew: A= 82.8 B=104.7 C= 34.2 D= 86.1
+Ep  160 | steps  80000 | t  171s | total 29.30 | by: A= 9.3 B= 8.4 C= 2.4 D= 9.2 | for: A= 9.2 B= 8.6 C= 2.3 D= 9.2 | rew: A= 95.0 B= 88.2 C= 24.0 D= 94.1
+Ep  180 | steps  90000 | t  191s | total 31.32 | by: A=11.1 B= 9.3 C= 2.8 D= 8.1 | for: A=11.1 B= 9.3 C= 2.8 D= 8.1 | rew: A=114.0 B= 96.3 C= 29.0 D= 83.5
+Ep  200 | steps 100000 | t  213s | total 31.45 | by: A= 9.6 B=10.0 C= 1.5 D=10.4 | for: A= 9.6 B=10.0 C= 1.5 D=10.4 | rew: A= 98.4 B=102.3 C= 15.9 D=106.3
+Ep  220 | steps 110000 | t  234s | total 28.91 | by: A= 8.6 B= 8.6 C= 3.4 D= 8.3 | for: A= 8.6 B= 8.6 C= 3.3 D= 8.4 | rew: A= 89.2 B= 88.1 C= 34.4 D= 86.4
+Ep  240 | steps 120000 | t  257s | total 31.21 | by: A= 9.0 B= 9.8 C= 2.1 D=10.3 | for: A= 8.9 B= 9.8 C= 2.1 D=10.4 | rew: A= 92.0 B=100.9 C= 22.4 D=106.1
+Ep  260 | steps 130000 | t  279s | total 30.69 | by: A= 9.0 B= 8.9 C= 3.4 D= 9.4 | for: A= 8.9 B= 9.0 C= 3.4 D= 9.4 | rew: A= 92.7 B= 92.8 C= 35.4 D= 96.3
+Ep  280 | steps 140000 | t  301s | total 31.17 | by: A= 9.4 B= 7.5 C= 5.8 D= 8.5 | for: A= 9.3 B= 7.7 C= 5.7 D= 8.4 | rew: A= 96.0 B= 79.9 C= 59.8 D= 86.2
+Ep  300 | steps 150000 | t  323s | total 31.77 | by: A=10.3 B= 9.2 C= 4.5 D= 7.8 | for: A=10.2 B= 9.3 C= 4.4 D= 7.8 | rew: A=105.3 B= 96.0 C= 47.5 D= 80.9
+Ep  320 | steps 160000 | t  345s | total 32.91 | by: A=10.9 B= 7.3 C= 7.5 D= 7.1 | for: A=10.9 B= 7.3 C= 7.5 D= 7.2 | rew: A=112.3 B= 76.3 C= 77.9 D= 74.7
+Ep  340 | steps 170000 | t  367s | total 33.07 | by: A=10.1 B= 6.4 C= 6.6 D= 9.9 | for: A=10.1 B= 6.4 C= 6.6 D=10.0 | rew: A=104.4 B= 66.8 C= 68.5 D=102.2
+Ep  360 | steps 180000 | t  386s | total 33.16 | by: A=10.9 B= 7.5 C= 4.7 D=10.1 | for: A=10.9 B= 7.4 C= 4.7 D=10.1 | rew: A=111.8 B= 76.3 C= 49.6 D=103.6
+Ep  380 | steps 190000 | t  408s | total 32.36 | by: A=10.5 B= 7.7 C= 6.8 D= 7.4 | for: A=10.4 B= 7.7 C= 6.8 D= 7.5 | rew: A=107.7 B= 79.1 C= 70.0 D= 76.4
+Ep  400 | steps 200000 | t  430s | total 33.38 | by: A=10.6 B= 5.0 C= 8.5 D= 9.3 | for: A=10.6 B= 5.0 C= 8.4 D= 9.3 | rew: A=109.4 B= 52.0 C= 87.5 D= 95.2
+Ep  420 | steps 210000 | t  452s | total 33.99 | by: A=10.8 B= 5.1 C= 8.5 D= 9.5 | for: A=10.8 B= 5.1 C= 8.5 D= 9.5 | rew: A=111.5 B= 52.6 C= 87.5 D= 97.5
+Ep  440 | steps 220000 | t  474s | total 34.53 | by: A=13.5 B= 4.1 C= 7.2 D= 9.7 | for: A=13.5 B= 4.1 C= 7.2 D= 9.8 | rew: A=138.3 B= 42.7 C= 74.0 D= 99.5
+Ep  460 | steps 230000 | t  496s | total 34.55 | by: A=12.9 B= 6.4 C= 7.9 D= 7.4 | for: A=12.9 B= 6.4 C= 7.9 D= 7.4 | rew: A=132.2 B= 65.6 C= 80.7 D= 75.8
+Ep  480 | steps 240000 | t  518s | total 34.04 | by: A=10.5 B= 8.1 C= 7.1 D= 8.4 | for: A=10.5 B= 8.1 C= 7.0 D= 8.4 | rew: A=107.5 B= 84.2 C= 72.8 D= 86.0
+Ep  500 | steps 250000 | t  539s | total 33.73 | by: A=12.3 B= 8.0 C= 7.0 D= 6.4 | for: A=12.3 B= 8.0 C= 7.0 D= 6.5 | rew: A=126.0 B= 82.9 C= 72.2 D= 67.0
+Ep  520 | steps 260000 | t  559s | total 33.38 | by: A=10.6 B= 6.9 C= 8.2 D= 7.7 | for: A=10.6 B= 6.9 C= 8.1 D= 7.7 | rew: A=109.4 B= 71.1 C= 83.6 D= 79.6
+Ep  540 | steps 270000 | t  581s | total 33.30 | by: A= 9.0 B= 5.8 C= 7.3 D=11.1 | for: A= 9.0 B= 5.8 C= 7.3 D=11.1 | rew: A= 93.0 B= 60.5 C= 75.3 D=113.8
+Ep  560 | steps 280000 | t  603s | total 33.75 | by: A=11.6 B= 4.7 C= 7.0 D=10.4 | for: A=11.7 B= 4.7 C= 7.0 D=10.4 | rew: A=119.6 B= 49.4 C= 71.6 D=106.0
+Ep  580 | steps 290000 | t  625s | total 33.90 | by: A=13.4 B= 4.4 C= 4.5 D=11.5 | for: A=13.5 B= 4.4 C= 4.5 D=11.5 | rew: A=137.5 B= 46.6 C= 47.1 D=117.6
+Ep  600 | steps 300000 | t  646s | total 33.75 | by: A=11.6 B= 7.1 C= 3.5 D=11.6 | for: A=11.7 B= 7.0 C= 3.5 D=11.6 | rew: A=119.0 B= 72.6 C= 36.1 D=118.3
+Ep  620 | steps 310000 | t  668s | total 33.84 | by: A=10.5 B= 7.9 C= 4.5 D=10.9 | for: A=10.6 B= 7.9 C= 4.4 D=10.9 | rew: A=108.7 B= 81.7 C= 45.3 D=111.3
+Ep  640 | steps 320000 | t  690s | total 33.24 | by: A=10.7 B= 7.5 C= 3.6 D=11.5 | for: A=10.7 B= 7.4 C= 3.5 D=11.6 | rew: A=109.8 B= 76.9 C= 36.8 D=118.4
+Ep  660 | steps 330000 | t  712s | total 33.35 | by: A=12.4 B= 6.1 C= 4.2 D=10.7 | for: A=12.4 B= 6.0 C= 4.2 D=10.7 | rew: A=127.5 B= 61.9 C= 43.4 D=110.8
+Ep  680 | steps 340000 | t  733s | total 33.34 | by: A=11.3 B= 8.2 C= 5.4 D= 8.5 | for: A=11.3 B= 8.2 C= 5.4 D= 8.5 | rew: A=117.1 B= 83.6 C= 54.8 D= 87.4
+Ep  700 | steps 350000 | t  753s | total 33.88 | by: A=14.2 B= 7.3 C= 4.9 D= 7.4 | for: A=14.2 B= 7.2 C= 4.9 D= 7.5 | rew: A=145.5 B= 73.8 C= 50.7 D= 77.7
+Ep  720 | steps 360000 | t  775s | total 33.52 | by: A=14.8 B= 6.9 C= 3.9 D= 8.0 | for: A=14.8 B= 6.8 C= 3.9 D= 8.0 | rew: A=151.1 B= 70.7 C= 39.8 D= 82.2
+Ep  740 | steps 370000 | t  797s | total 32.37 | by: A=13.3 B= 5.5 C= 3.3 D=10.3 | for: A=13.3 B= 5.5 C= 3.3 D=10.3 | rew: A=135.8 B= 56.5 C= 33.4 D=105.5
+Ep  760 | steps 380000 | t  819s | total 33.92 | by: A=11.6 B= 6.5 C= 4.9 D=10.9 | for: A=11.7 B= 6.5 C= 4.9 D=10.9 | rew: A=119.7 B= 66.1 C= 49.8 D=111.3
+Ep  780 | steps 390000 | t  841s | total 33.27 | by: A=11.9 B= 5.8 C= 7.1 D= 8.5 | for: A=11.9 B= 5.8 C= 7.1 D= 8.5 | rew: A=122.1 B= 59.1 C= 71.9 D= 88.0
+Ep  800 | steps 400000 | t  862s | total 34.02 | by: A=12.5 B= 5.8 C= 5.8 D= 9.9 | for: A=12.5 B= 5.8 C= 5.8 D= 9.9 | rew: A=128.9 B= 58.9 C= 60.1 D=101.5
+Ep  820 | steps 410000 | t  884s | total 33.76 | by: A=10.4 B= 6.0 C= 8.0 D= 9.3 | for: A=10.4 B= 6.0 C= 8.1 D= 9.3 | rew: A=107.4 B= 61.2 C= 82.7 D= 96.0
+Ep  840 | steps 420000 | t  906s | total 34.40 | by: A=13.7 B= 5.5 C= 7.7 D= 7.6 | for: A=13.7 B= 5.5 C= 7.7 D= 7.6 | rew: A=140.1 B= 56.4 C= 78.9 D= 77.8
+Ep  860 | steps 430000 | t  926s | total 33.66 | by: A=13.5 B= 5.9 C= 6.6 D= 7.6 | for: A=13.5 B= 5.9 C= 6.6 D= 7.6 | rew: A=139.4 B= 61.5 C= 68.3 D= 78.1
+Ep  880 | steps 440000 | t  948s | total 33.24 | by: A=12.3 B= 5.8 C= 5.6 D= 9.6 | for: A=12.3 B= 5.7 C= 5.6 D= 9.6 | rew: A=126.4 B= 60.1 C= 57.9 D= 98.2
+Ep  900 | steps 450000 | t  969s | total 34.05 | by: A=13.3 B= 6.6 C= 4.8 D= 9.4 | for: A=13.3 B= 6.6 C= 4.8 D= 9.4 | rew: A=136.3 B= 67.5 C= 49.1 D= 96.5
+Ep  920 | steps 460000 | t  991s | total 33.83 | by: A=10.4 B= 6.4 C= 5.1 D=11.9 | for: A=10.4 B= 6.4 C= 5.1 D=11.9 | rew: A=107.0 B= 66.0 C= 52.8 D=121.7
+Ep  940 | steps 470000 | t 1013s | total 34.60 | by: A=10.9 B= 6.3 C= 7.5 D= 9.9 | for: A=10.9 B= 6.3 C= 7.5 D= 9.9 | rew: A=111.6 B= 64.5 C= 76.9 D=100.7
+Ep  960 | steps 480000 | t 1035s | total 34.19 | by: A=11.5 B= 6.4 C= 6.4 D=10.0 | for: A=11.5 B= 6.3 C= 6.4 D=10.0 | rew: A=117.2 B= 65.2 C= 65.7 D=102.2
+Ep  980 | steps 490000 | t 1056s | total 34.43 | by: A=10.9 B= 9.0 C= 4.5 D=10.0 | for: A=10.9 B= 9.0 C= 4.5 D=10.0 | rew: A=111.9 B= 92.1 C= 46.1 D=102.9
+Ep 1000 | steps 500000 | t 1078s | total 33.66 | by: A= 9.8 B= 6.4 C= 5.4 D=12.0 | for: A= 9.8 B= 6.3 C= 5.5 D=12.1 | rew: A=101.4 B= 65.8 C= 56.5 D=123.2
+Ep 1020 | steps 510000 | t 1100s | total 33.24 | by: A=10.8 B= 6.0 C= 4.8 D=11.7 | for: A=10.8 B= 6.0 C= 4.7 D=11.7 | rew: A=111.5 B= 62.9 C= 48.7 D=120.0
+Ep 1040 | steps 520000 | t 1120s | total 34.14 | by: A=12.4 B= 5.8 C= 5.6 D=10.3 | for: A=12.4 B= 5.9 C= 5.5 D=10.4 | rew: A=127.9 B= 60.7 C= 56.9 D=106.1
+Ep 1060 | steps 530000 | t 1142s | total 34.34 | by: A=12.5 B= 5.8 C= 6.5 D= 9.5 | for: A=12.5 B= 5.8 C= 6.5 D= 9.5 | rew: A=128.2 B= 60.6 C= 66.8 D= 97.6
+Ep 1080 | steps 540000 | t 1164s | total 34.16 | by: A=10.1 B= 6.0 C= 8.0 D=10.1 | for: A=10.1 B= 6.1 C= 7.9 D=10.1 | rew: A=103.8 B= 63.3 C= 80.9 D=103.3
+Ep 1100 | steps 550000 | t 1186s | total 35.09 | by: A=10.9 B= 6.8 C= 6.5 D=10.8 | for: A=10.9 B= 6.9 C= 6.5 D=10.8 | rew: A=112.1 B= 70.9 C= 66.5 D=109.9
+Ep 1120 | steps 560000 | t 1207s | total 34.52 | by: A=11.5 B= 6.8 C= 5.7 D=10.5 | for: A=11.5 B= 6.8 C= 5.7 D=10.5 | rew: A=118.4 B= 70.6 C= 57.9 D=107.4
+Ep 1140 | steps 570000 | t 1229s | total 34.24 | by: A= 8.7 B= 6.9 C= 5.8 D=12.8 | for: A= 8.7 B= 7.0 C= 5.8 D=12.8 | rew: A= 89.6 B= 72.0 C= 58.8 D=130.6
+Ep 1160 | steps 580000 | t 1251s | total 34.55 | by: A= 8.3 B=10.0 C= 3.5 D=12.7 | for: A= 8.3 B=10.0 C= 3.5 D=12.7 | rew: A= 84.9 B=102.2 C= 36.2 D=129.5
+Ep 1180 | steps 590000 | t 1273s | total 31.81 | by: A= 7.0 B=11.4 C= 2.6 D=10.8 | for: A= 7.0 B=11.4 C= 2.6 D=10.8 | rew: A= 71.3 B=117.1 C= 26.9 D=110.4
+Ep 1200 | steps 600000 | t 1293s | total 33.42 | by: A= 6.2 B=11.5 C= 5.8 D= 9.9 | for: A= 6.2 B=11.4 C= 5.8 D=10.0 | rew: A= 63.8 B=117.3 C= 59.2 D=102.0
+Ep 1220 | steps 610000 | t 1315s | total 34.19 | by: A=10.9 B= 8.3 C= 3.6 D=11.4 | for: A=10.9 B= 8.3 C= 3.6 D=11.4 | rew: A=110.7 B= 84.9 C= 37.7 D=116.1
+Ep 1240 | steps 620000 | t 1337s | total 33.47 | by: A=10.8 B= 7.8 C= 6.1 D= 8.8 | for: A=10.7 B= 7.8 C= 6.1 D= 8.8 | rew: A=109.2 B= 79.2 C= 63.1 D= 90.0
+Ep 1260 | steps 630000 | t 1359s | total 34.03 | by: A=10.7 B= 8.0 C= 6.0 D= 9.3 | for: A=10.7 B= 8.0 C= 6.0 D= 9.3 | rew: A=109.4 B= 82.8 C= 61.8 D= 95.1
+Ep 1280 | steps 640000 | t 1381s | total 33.21 | by: A= 8.6 B= 9.0 C= 5.3 D=10.3 | for: A= 8.6 B= 9.0 C= 5.3 D=10.3 | rew: A= 87.3 B= 93.0 C= 55.5 D=105.4
+Ep 1300 | steps 650000 | t 1403s | total 31.85 | by: A= 8.5 B= 8.0 C= 5.7 D= 9.7 | for: A= 8.5 B= 8.0 C= 5.7 D= 9.7 | rew: A= 85.9 B= 83.0 C= 58.8 D= 98.8
+Ep 1320 | steps 660000 | t 1425s | total 33.08 | by: A= 9.3 B= 9.7 C= 3.8 D=10.3 | for: A= 9.4 B= 9.7 C= 3.7 D=10.3 | rew: A= 95.0 B= 98.6 C= 39.1 D=105.7
+Ep 1340 | steps 670000 | t 1447s | total 32.37 | by: A=10.3 B= 7.5 C= 5.0 D= 9.5 | for: A=10.3 B= 7.5 C= 5.0 D= 9.6 | rew: A=105.0 B= 76.9 C= 51.6 D= 98.3
+Ep 1360 | steps 680000 | t 1469s | total 33.24 | by: A=11.1 B= 6.9 C= 5.9 D= 9.4 | for: A=11.1 B= 6.9 C= 5.8 D= 9.5 | rew: A=113.2 B= 71.3 C= 59.6 D= 97.0
+Ep 1380 | steps 690000 | t 1488s | total 33.02 | by: A= 8.9 B= 9.6 C= 5.5 D= 9.0 | for: A= 9.0 B= 9.6 C= 5.3 D= 9.0 | rew: A= 91.9 B= 98.4 C= 55.5 D= 92.4
+Ep 1400 | steps 700000 | t 1510s | total 33.51 | by: A= 9.8 B= 8.9 C= 4.4 D=10.3 | for: A=10.0 B= 8.9 C= 4.2 D=10.3 | rew: A=102.1 B= 92.5 C= 43.8 D=105.9
+Ep 1420 | steps 710000 | t 1532s | total 33.53 | by: A= 9.0 B= 9.4 C= 5.0 D=10.2 | for: A= 9.1 B= 9.4 C= 4.8 D=10.2 | rew: A= 93.4 B= 97.1 C= 50.5 D=103.8
+Ep 1440 | steps 720000 | t 1554s | total 33.75 | by: A= 8.7 B= 9.5 C= 7.0 D= 8.7 | for: A= 8.8 B= 9.4 C= 6.9 D= 8.7 | rew: A= 89.5 B= 96.7 C= 71.2 D= 89.7
+Ep 1460 | steps 730000 | t 1576s | total 33.63 | by: A= 6.2 B= 9.1 C= 8.0 D=10.3 | for: A= 6.3 B= 9.1 C= 7.9 D=10.3 | rew: A= 65.1 B= 93.4 C= 81.5 D=105.7
+Ep 1480 | steps 740000 | t 1597s | total 32.57 | by: A= 6.0 B= 8.3 C= 6.1 D=12.2 | for: A= 6.0 B= 8.4 C= 6.1 D=12.1 | rew: A= 61.8 B= 85.6 C= 62.8 D=123.8
+Ep 1500 | steps 750000 | t 1619s | total 32.99 | by: A= 4.8 B= 7.8 C= 7.8 D=12.6 | for: A= 4.9 B= 7.8 C= 7.7 D=12.6 | rew: A= 50.9 B= 79.1 C= 79.4 D=128.5
+Ep 1520 | steps 760000 | t 1641s | total 33.59 | by: A= 6.6 B=11.0 C= 7.1 D= 8.9 | for: A= 6.7 B=11.0 C= 7.0 D= 8.8 | rew: A= 68.6 B=112.2 C= 72.7 D= 90.6
+Ep 1540 | steps 770000 | t 1661s | total 34.03 | by: A= 9.1 B=10.6 C= 5.9 D= 8.4 | for: A= 9.1 B=10.6 C= 5.9 D= 8.4 | rew: A= 93.4 B=108.2 C= 60.0 D= 86.1
+Ep 1560 | steps 780000 | t 1683s | total 33.43 | by: A= 7.6 B=12.5 C= 6.3 D= 7.0 | for: A= 7.7 B=12.5 C= 6.2 D= 7.0 | rew: A= 79.6 B=127.1 C= 64.4 D= 72.2
+Ep 1580 | steps 790000 | t 1705s | total 33.85 | by: A= 8.4 B=11.0 C= 5.7 D= 8.8 | for: A= 8.4 B=11.0 C= 5.6 D= 8.8 | rew: A= 86.6 B=111.3 C= 57.8 D= 90.2
+Ep 1600 | steps 800000 | t 1726s | total 32.10 | by: A= 7.3 B= 7.9 C= 5.1 D=11.7 | for: A= 7.3 B= 7.9 C= 5.1 D=11.7 | rew: A= 75.2 B= 80.6 C= 52.7 D=119.4
+Ep 1620 | steps 810000 | t 1748s | total 32.50 | by: A= 8.2 B= 6.9 C= 6.3 D=11.1 | for: A= 8.2 B= 6.9 C= 6.3 D=11.1 | rew: A= 85.0 B= 70.5 C= 64.8 D=113.7
+Ep 1640 | steps 820000 | t 1770s | total 32.82 | by: A=10.3 B= 9.4 C= 4.9 D= 8.2 | for: A=10.3 B= 9.4 C= 5.0 D= 8.2 | rew: A=107.3 B= 95.3 C= 51.1 D= 84.5
+Ep 1660 | steps 830000 | t 1792s | total 33.79 | by: A=11.1 B= 9.1 C= 3.8 D= 9.8 | for: A=11.2 B= 9.1 C= 3.8 D= 9.8 | rew: A=115.3 B= 92.4 C= 39.2 D=100.2
+Ep 1680 | steps 840000 | t 1814s | total 33.28 | by: A=10.3 B=10.2 C= 3.5 D= 9.2 | for: A=10.3 B=10.2 C= 3.5 D= 9.3 | rew: A=108.3 B=104.0 C= 36.9 D= 95.5
+Ep 1700 | steps 850000 | t 1835s | total 33.04 | by: A=11.6 B= 7.6 C= 5.5 D= 8.3 | for: A=11.7 B= 7.6 C= 5.4 D= 8.4 | rew: A=121.4 B= 78.4 C= 55.4 D= 85.6
+Ep 1720 | steps 860000 | t 1855s | total 33.33 | by: A=12.2 B= 6.1 C= 5.3 D= 9.7 | for: A=12.3 B= 6.0 C= 5.2 D= 9.8 | rew: A=127.7 B= 63.3 C= 53.5 D= 99.7
+Ep 1740 | steps 870000 | t 1877s | total 32.79 | by: A=10.8 B= 7.1 C= 5.4 D= 9.4 | for: A=10.9 B= 7.1 C= 5.4 D= 9.4 | rew: A=113.1 B= 73.7 C= 56.1 D= 96.4
+Ep 1760 | steps 880000 | t 1899s | total 33.24 | by: A=10.8 B= 8.0 C= 5.6 D= 8.9 | for: A=10.8 B= 8.0 C= 5.6 D= 9.0 | rew: A=111.8 B= 82.0 C= 57.3 D= 91.8
+Ep 1780 | steps 890000 | t 1921s | total 33.78 | by: A=11.2 B= 7.1 C= 6.2 D= 9.2 | for: A=11.2 B= 7.1 C= 6.2 D= 9.2 | rew: A=115.2 B= 73.1 C= 63.6 D= 94.8
+Ep 1800 | steps 900000 | t 1942s | total 33.47 | by: A=12.8 B= 4.4 C= 5.0 D=11.3 | for: A=12.9 B= 4.4 C= 4.9 D=11.3 | rew: A=131.4 B= 45.3 C= 51.0 D=115.9
+Ep 1820 | steps 910000 | t 1964s | total 32.77 | by: A=12.4 B= 3.9 C= 3.7 D=12.8 | for: A=12.4 B= 4.0 C= 3.6 D=12.8 | rew: A=127.3 B= 41.6 C= 38.1 D=130.9
+Ep 1840 | steps 920000 | t 1986s | total 33.46 | by: A=14.5 B= 3.0 C= 4.5 D=11.4 | for: A=14.6 B= 3.0 C= 4.4 D=11.4 | rew: A=148.5 B= 31.9 C= 45.7 D=116.6
+Ep 1860 | steps 930000 | t 2008s | total 32.54 | by: A=10.6 B= 5.1 C= 5.7 D=11.1 | for: A=10.6 B= 5.1 C= 5.7 D=11.1 | rew: A=110.6 B= 53.1 C= 58.4 D=113.0
+Ep 1880 | steps 940000 | t 2027s | total 32.16 | by: A=11.3 B= 5.0 C= 4.9 D=11.0 | for: A=11.3 B= 5.0 C= 5.0 D=10.9 | rew: A=116.1 B= 52.8 C= 50.3 D=111.8
+Ep 1900 | steps 950000 | t 2049s | total 32.05 | by: A=10.8 B= 5.4 C= 5.7 D=10.2 | for: A=10.8 B= 5.4 C= 5.6 D=10.2 | rew: A=112.1 B= 56.8 C= 58.3 D=105.1
+Ep 1920 | steps 960000 | t 2071s | total 31.79 | by: A= 9.0 B= 6.9 C= 6.0 D= 9.9 | for: A= 9.0 B= 6.9 C= 5.9 D= 9.9 | rew: A= 96.4 B= 71.0 C= 61.6 D=101.4
+Ep 1940 | steps 970000 | t 2093s | total 32.78 | by: A= 9.9 B= 5.9 C= 4.8 D=12.2 | for: A= 9.9 B= 5.9 C= 4.8 D=12.2 | rew: A=104.3 B= 61.3 C= 50.0 D=124.6
+Ep 1960 | steps 980000 | t 2115s | total 33.54 | by: A= 9.2 B= 7.3 C= 6.8 D=10.3 | for: A= 9.2 B= 7.3 C= 6.7 D=10.3 | rew: A= 97.5 B= 74.3 C= 70.1 D=105.2
+Ep 1980 | steps 990000 | t 2137s | total 33.33 | by: A=12.7 B= 6.7 C= 6.7 D= 7.2 | for: A=12.7 B= 6.7 C= 6.7 D= 7.2 | rew: A=131.2 B= 69.0 C= 68.7 D= 74.1
+Ep 2000 | steps 1000000 | t 2158s | total 31.59 | by: A=12.9 B= 7.2 C= 5.0 D= 6.5 | for: A=13.0 B= 7.2 C= 4.9 D= 6.5 | rew: A=133.1 B= 74.1 C= 50.9 D= 68.3
+Saved policy for agent A to sweep_results\alpha_000\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_000\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_000\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_000\policy_D.zip
+
+Completed alpha=0.00. Total sweep time so far: 36.0 min
+
+======================================================================
+Sweep run 2/11: shared_alpha = 0.10
+======================================================================
+Training with shared_alpha = 0.10 (self share: 90%, shared: 10%), shaping = True
+Event logs will be written to sweep_results\alpha_010/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  7.67 | by: A= 2.0 B= 2.3 C= 1.3 D= 2.1 | for: A= 1.7 B= 2.6 C= 1.0 D= 2.3 | rew: A= 17.7 B= 25.0 C= 11.1 D= 22.0
+Ep   40 | steps  20000 | t   42s | total 12.95 | by: A= 3.2 B= 4.0 C= 2.1 D= 3.7 | for: A= 3.0 B= 4.2 C= 2.0 D= 3.9 | rew: A= 31.4 B= 40.5 C= 21.4 D= 37.7
+Ep   60 | steps  30000 | t   64s | total 17.24 | by: A= 4.4 B= 6.4 C= 2.6 D= 3.9 | for: A= 4.1 B= 6.6 C= 2.5 D= 4.0 | rew: A= 43.8 B= 63.9 C= 28.6 D= 40.9
+Ep   80 | steps  40000 | t   85s | total 21.84 | by: A= 4.1 B= 8.2 C= 3.6 D= 6.0 | for: A= 4.0 B= 8.3 C= 3.7 D= 5.8 | rew: A= 44.9 B= 80.9 C= 39.8 D= 60.1
+Ep  100 | steps  50000 | t  107s | total 25.24 | by: A= 7.7 B= 6.6 C= 2.8 D= 8.1 | for: A= 7.6 B= 6.8 C= 2.9 D= 8.0 | rew: A= 76.7 B= 69.1 C= 34.6 D= 80.4
+Ep  120 | steps  60000 | t  129s | total 27.68 | by: A= 9.5 B= 6.6 C= 2.2 D= 9.4 | for: A= 9.4 B= 6.7 C= 2.5 D= 9.1 | rew: A= 92.8 B= 70.0 C= 31.3 D= 91.0
+Ep  140 | steps  70000 | t  151s | total 28.92 | by: A= 8.1 B= 8.5 C= 4.0 D= 8.4 | for: A= 8.0 B= 8.5 C= 4.1 D= 8.3 | rew: A= 81.4 B= 86.1 C= 46.4 D= 83.5
+Ep  160 | steps  80000 | t  173s | total 28.80 | by: A= 8.7 B= 7.3 C= 4.6 D= 8.3 | for: A= 8.5 B= 7.4 C= 4.8 D= 8.1 | rew: A= 87.5 B= 75.7 C= 52.7 D= 82.7
+Ep  180 | steps  90000 | t  192s | total 30.57 | by: A= 8.3 B= 8.1 C= 3.5 D=10.6 | for: A= 8.2 B= 8.3 C= 3.7 D=10.4 | rew: A= 83.8 B= 84.0 C= 43.2 D=103.6
+Ep  200 | steps 100000 | t  214s | total 31.67 | by: A=12.0 B= 7.3 C= 5.0 D= 7.4 | for: A=11.9 B= 7.3 C= 5.1 D= 7.3 | rew: A=116.7 B= 76.6 C= 55.7 D= 77.0
+Ep  220 | steps 110000 | t  236s | total 31.49 | by: A=10.7 B= 7.5 C= 5.1 D= 8.2 | for: A=10.6 B= 7.5 C= 5.1 D= 8.2 | rew: A=105.1 B= 78.1 C= 56.2 D= 84.1
+Ep  240 | steps 120000 | t  258s | total 31.93 | by: A=12.6 B= 6.1 C= 6.1 D= 7.1 | for: A=12.6 B= 6.1 C= 6.1 D= 7.1 | rew: A=122.3 B= 65.3 C= 65.2 D= 74.1
+Ep  260 | steps 130000 | t  280s | total 32.59 | by: A=11.9 B= 6.9 C= 7.3 D= 6.4 | for: A=11.9 B= 7.0 C= 7.3 D= 6.4 | rew: A=117.0 B= 73.1 C= 76.0 D= 67.9
+Ep  280 | steps 140000 | t  302s | total 31.62 | by: A=11.8 B= 6.0 C= 6.4 D= 7.5 | for: A=11.8 B= 6.0 C= 6.4 D= 7.5 | rew: A=115.7 B= 64.0 C= 67.0 D= 76.8
+Ep  300 | steps 150000 | t  324s | total 32.75 | by: A=11.7 B= 6.7 C= 4.8 D= 9.5 | for: A=11.7 B= 6.7 C= 4.8 D= 9.5 | rew: A=115.8 B= 71.1 C= 53.3 D= 95.4
+Ep  320 | steps 160000 | t  346s | total 32.19 | by: A=12.2 B= 5.9 C= 5.7 D= 8.4 | for: A=12.2 B= 5.9 C= 5.6 D= 8.5 | rew: A=119.6 B= 64.1 C= 60.8 D= 85.6
+Ep  340 | steps 170000 | t  367s | total 33.04 | by: A=12.6 B= 4.3 C= 5.8 D=10.3 | for: A=12.6 B= 4.4 C= 5.7 D=10.3 | rew: A=123.4 B= 51.3 C= 62.0 D=102.3
+Ep  360 | steps 180000 | t  387s | total 33.62 | by: A=12.5 B= 4.7 C= 4.5 D=12.0 | for: A=12.5 B= 4.6 C= 4.4 D=12.1 | rew: A=123.3 B= 53.6 C= 50.1 D=117.7
+Ep  380 | steps 190000 | t  409s | total 32.91 | by: A=11.7 B= 7.2 C= 4.6 D= 9.4 | for: A=11.7 B= 7.1 C= 4.6 D= 9.4 | rew: A=116.2 B= 75.7 C= 52.1 D= 94.0
+Ep  400 | steps 200000 | t  431s | total 31.98 | by: A= 9.8 B= 7.2 C= 6.3 D= 8.7 | for: A= 9.9 B= 7.2 C= 6.2 D= 8.7 | rew: A= 99.5 B= 75.9 C= 66.5 D= 87.9
+Ep  420 | steps 210000 | t  453s | total 32.82 | by: A= 9.3 B= 8.3 C= 6.1 D= 9.1 | for: A= 9.3 B= 8.3 C= 6.0 D= 9.1 | rew: A= 94.5 B= 85.9 C= 64.3 D= 92.4
+Ep  440 | steps 220000 | t  474s | total 32.93 | by: A=10.3 B= 9.0 C= 6.2 D= 7.5 | for: A=10.3 B= 9.0 C= 6.2 D= 7.5 | rew: A=103.5 B= 91.8 C= 65.7 D= 77.3
+Ep  460 | steps 230000 | t  496s | total 32.65 | by: A=11.3 B= 8.3 C= 5.6 D= 7.5 | for: A=11.2 B= 8.3 C= 5.6 D= 7.5 | rew: A=111.9 B= 85.7 C= 60.9 D= 78.0
+Ep  480 | steps 240000 | t  518s | total 33.02 | by: A= 8.2 B=10.1 C= 7.7 D= 7.0 | for: A= 8.2 B=10.1 C= 7.7 D= 7.0 | rew: A= 88.0 B=101.7 C= 78.1 D= 74.2
+Ep  500 | steps 250000 | t  540s | total 32.66 | by: A= 8.7 B= 9.5 C= 8.5 D= 6.0 | for: A= 8.7 B= 9.5 C= 8.5 D= 6.0 | rew: A= 92.3 B= 96.3 C= 84.7 D= 64.8
+Ep  520 | steps 260000 | t  560s | total 32.69 | by: A= 8.2 B= 9.4 C= 7.2 D= 7.9 | for: A= 8.2 B= 9.4 C= 7.2 D= 7.9 | rew: A= 88.5 B= 94.9 C= 74.5 D= 80.9
+Ep  540 | steps 270000 | t  582s | total 33.05 | by: A= 8.4 B= 8.5 C= 8.2 D= 8.0 | for: A= 8.4 B= 8.5 C= 8.2 D= 8.0 | rew: A= 88.5 B= 87.2 C= 83.5 D= 81.9
+Ep  560 | steps 280000 | t  603s | total 31.84 | by: A= 8.1 B= 8.5 C= 7.9 D= 7.3 | for: A= 8.2 B= 8.5 C= 7.9 D= 7.4 | rew: A= 84.7 B= 85.9 C= 80.7 D= 75.7
+Ep  580 | steps 290000 | t  625s | total 32.57 | by: A= 8.8 B= 9.3 C= 5.6 D= 8.8 | for: A= 8.8 B= 9.3 C= 5.6 D= 8.8 | rew: A= 90.9 B= 94.3 C= 61.3 D= 88.8
+Ep  600 | steps 300000 | t  647s | total 33.28 | by: A= 7.9 B= 9.1 C=10.0 D= 6.3 | for: A= 7.9 B= 9.1 C=10.0 D= 6.3 | rew: A= 82.7 B= 91.5 C= 99.2 D= 67.5
+Ep  620 | steps 310000 | t  669s | total 33.05 | by: A= 7.5 B=10.8 C= 6.4 D= 8.4 | for: A= 7.5 B=10.8 C= 6.4 D= 8.4 | rew: A= 78.8 B=106.8 C= 67.3 D= 85.9
+Ep  640 | steps 320000 | t  691s | total 32.35 | by: A= 7.0 B=13.0 C= 3.8 D= 8.6 | for: A= 7.0 B=13.0 C= 3.8 D= 8.6 | rew: A= 74.1 B=125.5 C= 44.4 D= 86.4
+Ep  660 | steps 330000 | t  712s | total 31.96 | by: A= 9.2 B=11.6 C= 3.3 D= 7.9 | for: A= 9.2 B=11.6 C= 3.3 D= 7.9 | rew: A= 93.9 B=113.3 C= 39.7 D= 80.3
+Ep  680 | steps 340000 | t  734s | total 31.46 | by: A= 9.1 B=10.6 C= 5.4 D= 6.4 | for: A= 9.1 B=10.6 C= 5.4 D= 6.4 | rew: A= 93.5 B=104.0 C= 58.0 D= 67.4
+Ep  700 | steps 350000 | t  754s | total 32.31 | by: A= 8.7 B=10.1 C= 7.0 D= 6.4 | for: A= 8.7 B=10.2 C= 7.0 D= 6.3 | rew: A= 89.6 B=101.5 C= 72.9 D= 67.0
+Ep  720 | steps 360000 | t  776s | total 31.09 | by: A= 9.2 B=10.8 C= 5.8 D= 5.3 | for: A= 9.2 B=11.0 C= 5.8 D= 5.1 | rew: A= 93.0 B=107.2 C= 61.4 D= 55.9
+Ep  740 | steps 370000 | t  798s | total 31.58 | by: A= 7.0 B=11.2 C= 5.4 D= 8.0 | for: A= 7.0 B=11.4 C= 5.5 D= 7.7 | rew: A= 74.2 B=111.8 C= 58.6 D= 78.7
+Ep  760 | steps 380000 | t  819s | total 32.06 | by: A= 5.0 B= 9.9 C= 8.8 D= 8.3 | for: A= 5.0 B=10.0 C= 8.8 D= 8.2 | rew: A= 60.7 B=101.1 C= 88.5 D= 83.0
+Ep  780 | steps 390000 | t  841s | total 32.40 | by: A= 5.3 B=10.8 C= 6.5 D= 9.8 | for: A= 5.3 B=10.9 C= 6.5 D= 9.7 | rew: A= 62.3 B=108.0 C= 68.1 D= 96.8
+Ep  800 | steps 400000 | t  863s | total 32.86 | by: A= 5.7 B= 9.0 C= 6.3 D=11.9 | for: A= 5.7 B= 9.0 C= 6.3 D=11.9 | rew: A= 66.4 B= 92.3 C= 66.3 D=115.9
+Ep  820 | steps 410000 | t  885s | total 32.65 | by: A= 7.3 B=10.3 C= 5.3 D= 9.7 | for: A= 7.3 B=10.3 C= 5.3 D= 9.6 | rew: A= 81.6 B=103.6 C= 58.2 D= 95.9
+Ep  840 | steps 420000 | t  907s | total 33.04 | by: A= 9.5 B= 7.7 C= 7.1 D= 8.8 | for: A= 9.5 B= 7.7 C= 7.1 D= 8.8 | rew: A=101.6 B= 83.9 C= 73.0 D= 88.6
+Ep  860 | steps 430000 | t  927s | total 33.02 | by: A=12.2 B= 7.9 C= 4.5 D= 8.4 | for: A=12.2 B= 7.9 C= 4.6 D= 8.4 | rew: A=122.8 B= 84.5 C= 51.2 D= 85.3
+Ep  880 | steps 440000 | t  949s | total 33.00 | by: A=12.3 B= 7.5 C= 6.3 D= 6.9 | for: A=12.3 B= 7.4 C= 6.4 D= 6.9 | rew: A=124.7 B= 79.5 C= 66.9 D= 71.8
+Ep  900 | steps 450000 | t  971s | total 31.95 | by: A=12.5 B= 7.5 C= 4.8 D= 7.2 | for: A=12.5 B= 7.5 C= 4.9 D= 7.1 | rew: A=124.8 B= 79.9 C= 53.3 D= 72.8
+Ep  920 | steps 460000 | t  993s | total 31.12 | by: A= 8.6 B= 9.1 C= 5.3 D= 8.2 | for: A= 8.6 B= 9.1 C= 5.4 D= 8.1 | rew: A= 93.1 B= 94.8 C= 57.4 D= 81.7
+Ep  940 | steps 470000 | t 1015s | total 32.28 | by: A= 8.5 B= 9.6 C= 4.2 D=10.0 | for: A= 8.5 B= 9.7 C= 4.2 D= 9.8 | rew: A= 92.4 B=101.0 C= 48.3 D= 96.9
+Ep  960 | steps 480000 | t 1037s | total 31.78 | by: A= 8.9 B= 8.4 C= 2.5 D=12.0 | for: A= 8.9 B= 8.4 C= 2.5 D=11.9 | rew: A= 92.8 B= 87.7 C= 33.7 D=115.5
+Ep  980 | steps 490000 | t 1058s | total 33.10 | by: A=12.3 B= 7.7 C= 1.8 D=11.4 | for: A=12.3 B= 7.6 C= 1.8 D=11.4 | rew: A=122.1 B= 80.9 C= 27.5 D=111.0
+Ep 1000 | steps 500000 | t 1080s | total 32.71 | by: A=12.4 B= 6.6 C= 1.9 D=11.8 | for: A=12.4 B= 6.6 C= 1.9 D=11.7 | rew: A=122.6 B= 72.3 C= 28.6 D=114.7
+Ep 1020 | steps 510000 | t 1102s | total 32.42 | by: A=10.5 B= 7.8 C= 2.6 D=11.6 | for: A=10.5 B= 7.7 C= 2.6 D=11.6 | rew: A=107.1 B= 82.7 C= 34.4 D=113.3
+Ep 1040 | steps 520000 | t 1122s | total 32.58 | by: A= 9.3 B= 9.5 C= 2.9 D=10.9 | for: A= 9.3 B= 9.5 C= 3.0 D=10.7 | rew: A= 95.1 B= 96.8 C= 38.9 D=105.9
+Ep 1060 | steps 530000 | t 1144s | total 33.68 | by: A=11.3 B= 9.0 C= 2.6 D=10.8 | for: A=11.3 B= 8.9 C= 2.8 D=10.7 | rew: A=111.7 B= 91.0 C= 36.8 D=106.2
+Ep 1080 | steps 540000 | t 1166s | total 32.97 | by: A= 7.4 B=10.3 C= 5.4 D= 9.9 | for: A= 7.4 B=10.2 C= 5.5 D= 9.9 | rew: A= 77.9 B=102.8 C= 60.6 D= 97.7
+Ep 1100 | steps 550000 | t 1188s | total 33.42 | by: A= 8.4 B= 8.8 C= 5.5 D=10.6 | for: A= 8.4 B= 8.8 C= 5.8 D=10.4 | rew: A= 87.1 B= 90.9 C= 62.9 D=103.1
+Ep 1120 | steps 560000 | t 1210s | total 32.81 | by: A=10.8 B=10.1 C= 4.5 D= 7.4 | for: A=10.8 B=10.1 C= 4.6 D= 7.3 | rew: A=107.5 B=101.2 C= 51.9 D= 75.5
+Ep 1140 | steps 570000 | t 1231s | total 33.20 | by: A=12.3 B= 8.4 C= 3.7 D= 8.8 | for: A=12.3 B= 8.4 C= 3.8 D= 8.8 | rew: A=120.9 B= 85.9 C= 45.0 D= 88.4
+Ep 1160 | steps 580000 | t 1253s | total 33.80 | by: A=11.5 B= 8.7 C= 3.9 D= 9.7 | for: A=11.5 B= 8.7 C= 3.9 D= 9.7 | rew: A=113.5 B= 88.9 C= 46.4 D= 96.9
+Ep 1180 | steps 590000 | t 1275s | total 34.43 | by: A=11.8 B= 8.0 C= 3.8 D=10.8 | for: A=11.9 B= 8.0 C= 3.8 D=10.7 | rew: A=117.1 B= 82.4 C= 45.8 D=106.6
+Ep 1200 | steps 600000 | t 1295s | total 34.35 | by: A=11.1 B= 8.0 C= 5.3 D= 9.9 | for: A=11.1 B= 8.0 C= 5.3 D= 9.9 | rew: A=110.4 B= 82.3 C= 59.0 D= 99.2
+Ep 1220 | steps 610000 | t 1317s | total 35.04 | by: A=11.8 B= 8.6 C= 3.6 D=11.0 | for: A=11.8 B= 8.5 C= 3.6 D=11.0 | rew: A=117.1 B= 87.8 C= 44.1 D=109.1
+Ep 1240 | steps 620000 | t 1338s | total 34.63 | by: A=12.4 B= 6.8 C= 4.9 D=10.6 | for: A=12.4 B= 6.8 C= 4.9 D=10.5 | rew: A=121.9 B= 71.8 C= 55.3 D=105.0
+Ep 1260 | steps 630000 | t 1360s | total 34.73 | by: A=13.3 B= 6.4 C= 2.5 D=12.6 | for: A=13.3 B= 6.4 C= 2.5 D=12.6 | rew: A=129.9 B= 68.1 C= 33.9 D=122.3
+Ep 1280 | steps 640000 | t 1382s | total 33.45 | by: A=11.7 B= 6.3 C= 3.5 D=11.9 | for: A=11.7 B= 6.3 C= 3.5 D=11.9 | rew: A=116.2 B= 67.7 C= 42.6 D=116.0
+Ep 1300 | steps 650000 | t 1404s | total 34.31 | by: A=10.6 B= 8.6 C= 2.6 D=12.5 | for: A=10.6 B= 8.6 C= 2.6 D=12.5 | rew: A=106.0 B= 87.8 C= 35.3 D=122.2
+Ep 1320 | steps 660000 | t 1426s | total 34.41 | by: A=11.2 B= 6.8 C= 4.5 D=12.0 | for: A=11.2 B= 6.8 C= 4.4 D=12.0 | rew: A=111.7 B= 71.5 C= 51.9 D=117.5
+Ep 1340 | steps 670000 | t 1448s | total 34.16 | by: A= 8.0 B= 8.8 C= 5.7 D=11.8 | for: A= 8.0 B= 8.8 C= 5.6 D=11.8 | rew: A= 84.7 B= 90.6 C= 61.5 D=115.5
+Ep 1360 | steps 680000 | t 1470s | total 34.30 | by: A=10.5 B= 7.7 C= 3.9 D=12.2 | for: A=10.5 B= 7.7 C= 3.9 D=12.2 | rew: A=105.8 B= 79.7 C= 46.4 D=119.7
+Ep 1380 | steps 690000 | t 1490s | total 34.03 | by: A=12.3 B= 5.8 C= 4.4 D=11.6 | for: A=12.3 B= 5.8 C= 4.3 D=11.6 | rew: A=121.1 B= 64.0 C= 50.3 D=114.6
+Ep 1400 | steps 700000 | t 1512s | total 34.27 | by: A=13.6 B= 5.7 C= 2.3 D=12.7 | for: A=13.6 B= 5.7 C= 2.3 D=12.7 | rew: A=132.6 B= 62.5 C= 32.1 D=123.8
+Ep 1420 | steps 710000 | t 1534s | total 33.32 | by: A=11.6 B= 4.5 C= 4.1 D=13.1 | for: A=11.6 B= 4.5 C= 4.1 D=13.1 | rew: A=114.5 B= 51.8 C= 47.7 D=127.0
+Ep 1440 | steps 720000 | t 1556s | total 34.26 | by: A=13.7 B= 4.2 C= 4.9 D=11.5 | for: A=13.7 B= 4.1 C= 4.9 D=11.6 | rew: A=133.6 B= 49.3 C= 54.5 D=114.0
+Ep 1460 | steps 730000 | t 1577s | total 33.65 | by: A=12.7 B= 3.9 C= 6.3 D=10.8 | for: A=12.7 B= 3.8 C= 6.3 D=10.8 | rew: A=124.5 B= 47.4 C= 67.2 D=106.3
+Ep 1480 | steps 740000 | t 1599s | total 33.65 | by: A=12.9 B= 5.5 C= 4.9 D=10.4 | for: A=12.9 B= 5.4 C= 4.9 D=10.5 | rew: A=127.5 B= 61.5 C= 54.9 D=103.5
+Ep 1500 | steps 750000 | t 1621s | total 34.14 | by: A=12.2 B= 6.9 C= 5.2 D= 9.9 | for: A=12.2 B= 6.9 C= 5.2 D= 9.9 | rew: A=121.3 B= 73.8 C= 57.5 D= 99.4
+Ep 1520 | steps 760000 | t 1643s | total 33.46 | by: A=11.4 B= 7.8 C= 4.1 D=10.1 | for: A=11.4 B= 7.7 C= 4.1 D=10.2 | rew: A=114.1 B= 81.7 C= 49.3 D=101.8
+Ep 1540 | steps 770000 | t 1663s | total 31.81 | by: A=10.7 B=10.2 C= 3.0 D= 7.9 | for: A=10.6 B=10.1 C= 3.0 D= 8.0 | rew: A=106.7 B=101.4 C= 39.8 D= 82.0
+Ep 1560 | steps 780000 | t 1685s | total 33.47 | by: A=12.7 B= 9.0 C= 4.7 D= 7.0 | for: A=12.7 B= 8.9 C= 4.7 D= 7.1 | rew: A=125.7 B= 91.1 C= 54.6 D= 74.3
+Ep 1580 | steps 790000 | t 1707s | total 34.01 | by: A=11.1 B= 6.6 C= 6.0 D=10.3 | for: A=11.1 B= 6.5 C= 6.0 D=10.4 | rew: A=111.0 B= 70.3 C= 65.2 D=103.3
+Ep 1600 | steps 800000 | t 1728s | total 34.30 | by: A=11.5 B= 5.0 C= 4.0 D=13.9 | for: A=11.5 B= 5.0 C= 4.0 D=13.9 | rew: A=113.4 B= 56.0 C= 48.3 D=133.6
+Ep 1620 | steps 810000 | t 1750s | total 33.32 | by: A=12.1 B= 7.4 C= 2.7 D=11.0 | for: A=12.1 B= 7.4 C= 2.7 D=11.1 | rew: A=118.6 B= 76.8 C= 36.2 D=108.8
+Ep 1640 | steps 820000 | t 1772s | total 34.03 | by: A=11.7 B= 8.9 C= 2.6 D=10.8 | for: A=11.7 B= 8.9 C= 2.6 D=10.8 | rew: A=115.2 B= 90.3 C= 34.8 D=106.8
+Ep 1660 | steps 830000 | t 1794s | total 33.64 | by: A=12.8 B= 5.3 C= 3.3 D=12.3 | for: A=12.8 B= 5.3 C= 3.3 D=12.3 | rew: A=124.6 B= 58.2 C= 40.8 D=119.4
+Ep 1680 | steps 840000 | t 1816s | total 33.48 | by: A=12.4 B= 8.2 C= 3.0 D= 9.8 | for: A=12.5 B= 8.2 C= 2.9 D= 9.9 | rew: A=122.0 B= 84.4 C= 37.2 D= 98.5
+Ep 1700 | steps 850000 | t 1838s | total 33.53 | by: A=11.4 B= 6.8 C= 2.3 D=13.1 | for: A=11.4 B= 6.8 C= 2.3 D=13.1 | rew: A=112.6 B= 71.7 C= 32.1 D=126.3
+Ep 1720 | steps 860000 | t 1857s | total 33.94 | by: A=13.0 B= 5.2 C= 3.2 D=12.5 | for: A=13.0 B= 5.2 C= 3.2 D=12.5 | rew: A=126.4 B= 57.8 C= 40.3 D=122.3
+Ep 1740 | steps 870000 | t 1879s | total 33.51 | by: A=13.5 B= 4.5 C= 3.5 D=12.0 | for: A=13.5 B= 4.5 C= 3.5 D=12.0 | rew: A=131.4 B= 51.7 C= 42.5 D=116.9
+Ep 1760 | steps 880000 | t 1901s | total 33.15 | by: A=10.4 B= 5.9 C= 5.4 D=11.4 | for: A=10.3 B= 5.9 C= 5.5 D=11.4 | rew: A=104.0 B= 63.6 C= 59.9 D=111.6
+Ep 1780 | steps 890000 | t 1922s | total 32.87 | by: A= 9.0 B= 5.2 C= 5.9 D=12.7 | for: A= 9.0 B= 5.2 C= 5.9 D=12.7 | rew: A= 93.3 B= 57.0 C= 64.1 D=123.0
+Ep 1800 | steps 900000 | t 1944s | total 33.31 | by: A=11.1 B= 4.7 C= 4.8 D=12.8 | for: A=11.1 B= 4.7 C= 4.8 D=12.8 | rew: A=110.8 B= 52.9 C= 53.9 D=123.5
+Ep 1820 | steps 910000 | t 1966s | total 33.02 | by: A=11.3 B= 4.4 C= 4.9 D=12.4 | for: A=11.2 B= 4.5 C= 4.9 D=12.4 | rew: A=112.8 B= 52.1 C= 54.8 D=119.4
+Ep 1840 | steps 920000 | t 1988s | total 32.14 | by: A= 9.4 B= 6.2 C= 4.0 D=12.5 | for: A= 9.4 B= 6.2 C= 4.1 D=12.4 | rew: A= 96.1 B= 66.7 C= 47.7 D=120.2
+Ep 1860 | steps 930000 | t 2010s | total 33.18 | by: A=10.2 B= 6.5 C= 3.9 D=12.6 | for: A=10.2 B= 6.5 C= 4.0 D=12.5 | rew: A=102.4 B= 69.3 C= 46.8 D=121.4
+Ep 1880 | steps 940000 | t 2030s | total 33.01 | by: A= 9.4 B= 6.4 C= 4.6 D=12.5 | for: A= 9.4 B= 6.4 C= 4.6 D=12.6 | rew: A= 95.8 B= 68.8 C= 52.0 D=121.6
+Ep 1900 | steps 950000 | t 2052s | total 33.85 | by: A=12.8 B= 7.4 C= 3.7 D= 9.9 | for: A=12.8 B= 7.4 C= 3.7 D= 9.9 | rew: A=124.9 B= 77.1 C= 44.5 D= 99.3
+Ep 1920 | steps 960000 | t 2073s | total 33.97 | by: A=13.3 B= 6.7 C= 2.6 D=11.4 | for: A=13.3 B= 6.7 C= 2.6 D=11.4 | rew: A=128.9 B= 70.8 C= 35.1 D=111.7
+Ep 1940 | steps 970000 | t 2095s | total 33.22 | by: A=12.5 B= 7.5 C= 2.9 D=10.3 | for: A=12.5 B= 7.5 C= 3.0 D=10.2 | rew: A=121.8 B= 78.5 C= 38.3 D=100.9
+Ep 1960 | steps 980000 | t 2117s | total 32.09 | by: A=11.2 B= 6.5 C= 3.6 D=10.7 | for: A=11.2 B= 6.5 C= 3.7 D=10.7 | rew: A=110.0 B= 69.3 C= 43.9 D=105.1
+Ep 1980 | steps 990000 | t 2139s | total 32.04 | by: A=10.5 B= 7.2 C= 2.7 D=11.7 | for: A=10.5 B= 7.3 C= 2.7 D=11.6 | rew: A=103.4 B= 75.8 C= 35.6 D=113.3
+Ep 2000 | steps 1000000 | t 2161s | total 33.17 | by: A=12.6 B= 7.2 C= 1.0 D=12.3 | for: A=12.6 B= 7.3 C= 1.0 D=12.3 | rew: A=122.4 B= 75.7 C= 20.5 D=119.9
+Saved policy for agent A to sweep_results\alpha_010\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_010\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_010\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_010\policy_D.zip
+
+Completed alpha=0.10. Total sweep time so far: 72.0 min
+
+======================================================================
+Sweep run 3/11: shared_alpha = 0.20
+======================================================================
+Training with shared_alpha = 0.20 (self share: 80%, shared: 20%), shaping = True
+Event logs will be written to sweep_results\alpha_020/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.81 | by: A= 1.8 B= 1.2 C= 3.7 D= 2.0 | for: A= 1.7 B= 1.6 C= 3.3 D= 2.2 | rew: A= 18.9 B= 16.9 C= 29.5 D= 22.5
+Ep   40 | steps  20000 | t   42s | total 12.80 | by: A= 3.5 B= 2.6 C= 3.5 D= 3.2 | for: A= 3.6 B= 2.5 C= 3.8 D= 2.8 | rew: A= 36.2 B= 26.8 C= 37.3 D= 29.6
+Ep   60 | steps  30000 | t   64s | total 15.83 | by: A= 4.2 B= 2.7 C= 3.6 D= 5.3 | for: A= 4.1 B= 2.6 C= 4.2 D= 5.0 | rew: A= 42.5 B= 29.7 C= 41.3 D= 48.1
+Ep   80 | steps  40000 | t   86s | total 20.35 | by: A= 5.2 B= 4.1 C= 5.5 D= 5.5 | for: A= 5.2 B= 4.0 C= 5.8 D= 5.4 | rew: A= 54.0 B= 43.7 C= 56.6 D= 54.5
+Ep  100 | steps  50000 | t  107s | total 25.62 | by: A= 8.8 B= 5.6 C= 3.5 D= 7.7 | for: A= 8.8 B= 5.5 C= 3.7 D= 7.6 | rew: A= 84.2 B= 59.4 C= 45.0 D= 75.8
+Ep  120 | steps  60000 | t  129s | total 28.51 | by: A=10.2 B= 7.5 C= 5.6 D= 5.2 | for: A=10.2 B= 7.5 C= 5.7 D= 5.1 | rew: A= 97.5 B= 76.1 C= 62.2 D= 59.4
+Ep  140 | steps  70000 | t  151s | total 29.21 | by: A= 9.5 B= 7.6 C= 7.1 D= 5.0 | for: A= 9.5 B= 7.5 C= 7.2 D= 5.0 | rew: A= 93.4 B= 77.3 C= 73.3 D= 60.3
+Ep  160 | steps  80000 | t  173s | total 30.17 | by: A= 9.3 B=10.7 C= 4.8 D= 5.4 | for: A= 9.1 B=10.7 C= 4.8 D= 5.4 | rew: A= 91.4 B=101.6 C= 56.9 D= 63.2
+Ep  180 | steps  90000 | t  193s | total 31.05 | by: A=10.4 B=11.2 C= 2.9 D= 6.7 | for: A=10.3 B=11.1 C= 2.9 D= 6.7 | rew: A=100.8 B=105.1 C= 42.8 D= 72.5
+Ep  200 | steps 100000 | t  215s | total 31.26 | by: A=10.3 B= 9.9 C= 4.0 D= 7.0 | for: A=10.3 B= 9.9 C= 4.0 D= 7.1 | rew: A= 99.8 B= 95.5 C= 51.3 D= 75.8
+Ep  220 | steps 110000 | t  237s | total 30.89 | by: A= 8.7 B= 9.1 C= 4.7 D= 8.3 | for: A= 8.6 B= 9.2 C= 4.8 D= 8.2 | rew: A= 87.6 B= 90.2 C= 57.1 D= 84.3
+Ep  240 | steps 120000 | t  259s | total 31.11 | by: A=10.7 B= 6.2 C= 6.3 D= 7.9 | for: A=10.7 B= 6.2 C= 6.3 D= 7.9 | rew: A=102.9 B= 68.3 C= 69.3 D= 81.4
+Ep  260 | steps 130000 | t  281s | total 31.96 | by: A=10.5 B= 7.4 C= 6.2 D= 7.8 | for: A=10.5 B= 7.4 C= 6.1 D= 7.9 | rew: A=103.0 B= 78.0 C= 68.3 D= 82.4
+Ep  280 | steps 140000 | t  303s | total 32.21 | by: A= 8.9 B= 7.9 C= 8.9 D= 6.5 | for: A= 9.0 B= 8.0 C= 8.7 D= 6.5 | rew: A= 93.0 B= 82.8 C= 87.8 D= 72.6
+Ep  300 | steps 150000 | t  324s | total 33.09 | by: A= 8.1 B= 7.8 C= 7.5 D= 9.6 | for: A= 8.1 B= 7.9 C= 7.5 D= 9.7 | rew: A= 85.9 B= 82.4 C= 79.2 D= 95.8
+Ep  320 | steps 160000 | t  346s | total 32.81 | by: A= 7.1 B= 9.6 C= 7.7 D= 8.5 | for: A= 7.0 B= 9.5 C= 7.7 D= 8.5 | rew: A= 76.8 B= 95.2 C= 81.3 D= 86.7
+Ep  340 | steps 170000 | t  368s | total 32.95 | by: A= 9.1 B= 9.0 C= 6.3 D= 8.5 | for: A= 9.1 B= 9.0 C= 6.3 D= 8.5 | rew: A= 91.5 B= 91.0 C= 70.1 D= 87.0
+Ep  360 | steps 180000 | t  388s | total 32.74 | by: A= 9.9 B= 7.6 C= 7.2 D= 8.0 | for: A= 9.9 B= 7.6 C= 7.2 D= 8.0 | rew: A= 97.6 B= 81.0 C= 76.5 D= 83.7
+Ep  380 | steps 190000 | t  410s | total 32.95 | by: A=10.6 B= 8.2 C= 5.7 D= 8.4 | for: A=10.6 B= 8.2 C= 5.7 D= 8.4 | rew: A=102.9 B= 84.1 C= 65.4 D= 86.5
+Ep  400 | steps 200000 | t  431s | total 32.81 | by: A= 9.5 B= 8.2 C= 6.9 D= 8.2 | for: A= 9.4 B= 8.2 C= 6.9 D= 8.3 | rew: A= 93.8 B= 84.9 C= 73.8 D= 85.2
+Ep  420 | steps 210000 | t  453s | total 33.05 | by: A= 8.1 B=10.1 C= 3.5 D=11.4 | for: A= 8.0 B=10.1 C= 3.5 D=11.5 | rew: A= 83.4 B= 98.1 C= 48.6 D=108.9
+Ep  440 | steps 220000 | t  475s | total 31.24 | by: A= 7.4 B= 7.8 C= 4.3 D=11.8 | for: A= 7.3 B= 7.8 C= 4.3 D=11.8 | rew: A= 77.5 B= 80.3 C= 53.7 D=109.5
+Ep  460 | steps 230000 | t  497s | total 30.71 | by: A= 7.9 B= 8.3 C= 4.3 D=10.2 | for: A= 7.8 B= 8.3 C= 4.3 D=10.2 | rew: A= 82.0 B= 83.7 C= 53.2 D= 98.4
+Ep  480 | steps 240000 | t  519s | total 31.03 | by: A= 4.8 B=10.2 C= 8.4 D= 7.6 | for: A= 4.8 B=10.2 C= 8.4 D= 7.7 | rew: A= 58.0 B= 97.1 C= 83.4 D= 79.8
+Ep  500 | steps 250000 | t  541s | total 31.23 | by: A= 6.7 B=11.0 C= 5.4 D= 8.1 | for: A= 6.8 B=11.0 C= 5.4 D= 8.1 | rew: A= 72.8 B=103.3 C= 61.6 D= 82.9
+Ep  520 | steps 260000 | t  561s | total 32.24 | by: A= 6.9 B= 8.2 C= 7.8 D= 9.3 | for: A= 7.0 B= 8.2 C= 7.8 D= 9.2 | rew: A= 74.9 B= 83.1 C= 80.8 D= 91.8
+Ep  540 | steps 270000 | t  582s | total 33.17 | by: A= 5.9 B=10.2 C= 7.1 D=10.0 | for: A= 6.1 B=10.2 C= 7.1 D= 9.7 | rew: A= 68.9 B= 99.3 C= 76.1 D= 95.7
+Ep  560 | steps 280000 | t  604s | total 32.12 | by: A= 7.0 B= 7.9 C= 6.5 D=10.7 | for: A= 7.4 B= 7.9 C= 6.5 D=10.3 | rew: A= 77.8 B= 81.2 C= 70.2 D= 98.7
+Ep  580 | steps 290000 | t  626s | total 32.58 | by: A= 5.8 B=10.3 C= 8.8 D= 7.7 | for: A= 6.2 B=10.3 C= 8.8 D= 7.4 | rew: A= 69.5 B= 98.7 C= 87.3 D= 77.7
+Ep  600 | steps 300000 | t  648s | total 31.17 | by: A= 7.1 B=10.2 C= 6.4 D= 7.5 | for: A= 7.6 B=10.2 C= 6.4 D= 7.0 | rew: A= 79.8 B= 97.6 C= 68.8 D= 73.4
+Ep  620 | steps 310000 | t  670s | total 32.64 | by: A= 6.7 B= 9.9 C= 7.3 D= 8.8 | for: A= 8.1 B= 9.9 C= 7.3 D= 7.4 | rew: A= 83.5 B= 96.2 C= 77.1 D= 77.5
+Ep  640 | steps 320000 | t  692s | total 34.81 | by: A= 6.5 B= 7.5 C= 8.9 D=11.9 | for: A= 9.6 B= 7.5 C= 8.9 D= 8.8 | rew: A= 96.4 B= 79.9 C= 90.2 D= 89.0
+Ep  660 | steps 330000 | t  714s | total 34.57 | by: A= 7.3 B= 6.2 C= 7.3 D=13.8 | for: A=10.5 B= 6.2 C= 7.3 D=10.6 | rew: A=101.4 B= 70.1 C= 77.8 D=102.2
+Ep  680 | steps 340000 | t  735s | total 35.00 | by: A= 7.5 B= 8.4 C= 7.0 D=12.1 | for: A=10.6 B= 8.4 C= 7.1 D= 9.0 | rew: A=102.9 B= 86.4 C= 76.3 D= 91.3
+Ep  700 | steps 350000 | t  755s | total 34.74 | by: A= 8.1 B= 7.7 C= 6.9 D=12.1 | for: A=11.4 B= 7.6 C= 6.9 D= 8.9 | rew: A=108.3 B= 80.9 C= 75.1 D= 89.8
+Ep  720 | steps 360000 | t  777s | total 34.90 | by: A= 8.9 B= 7.1 C= 8.7 D=10.3 | for: A=11.4 B= 7.0 C= 8.7 D= 7.8 | rew: A=108.9 B= 76.4 C= 88.2 D= 81.9
+Ep  740 | steps 370000 | t  799s | total 35.11 | by: A=10.7 B= 5.1 C= 8.1 D=11.3 | for: A=13.2 B= 5.0 C= 8.1 D= 8.8 | rew: A=122.2 B= 62.2 C= 84.3 D= 88.9
+Ep  760 | steps 380000 | t  821s | total 35.25 | by: A= 9.4 B= 8.2 C= 6.5 D=11.1 | for: A=12.0 B= 8.1 C= 6.5 D= 8.6 | rew: A=113.8 B= 85.0 C= 72.5 D= 87.4
+Ep  780 | steps 390000 | t  843s | total 35.22 | by: A= 8.4 B= 9.6 C= 6.1 D=11.1 | for: A=11.7 B= 9.6 C= 6.1 D= 7.8 | rew: A=110.7 B= 95.9 C= 69.7 D= 81.7
+Ep  800 | steps 400000 | t  864s | total 36.00 | by: A= 6.4 B= 9.3 C= 5.7 D=14.6 | for: A=11.9 B= 9.4 C= 5.7 D= 9.1 | rew: A=112.5 B= 94.6 C= 66.9 D= 91.7
+Ep  820 | steps 410000 | t  886s | total 36.13 | by: A= 8.7 B=10.1 C= 4.1 D=13.2 | for: A=13.2 B=10.1 C= 4.1 D= 8.7 | rew: A=122.8 B=100.5 C= 54.9 D= 89.0
+Ep  840 | steps 420000 | t  908s | total 37.80 | by: A= 5.9 B= 9.9 C= 6.7 D=15.4 | for: A=12.0 B= 9.9 C= 6.7 D= 9.2 | rew: A=115.5 B= 99.7 C= 75.8 D= 93.9
+Ep  860 | steps 430000 | t  928s | total 38.10 | by: A= 8.1 B= 8.2 C= 8.0 D=13.8 | for: A=13.8 B= 8.2 C= 8.0 D= 8.1 | rew: A=127.9 B= 87.9 C= 86.2 D= 85.3
+Ep  880 | steps 440000 | t  950s | total 38.30 | by: A= 5.8 B= 8.7 C= 7.9 D=15.9 | for: A=11.8 B= 8.7 C= 7.9 D= 9.9 | rew: A=113.3 B= 91.1 C= 85.1 D= 99.5
+Ep  900 | steps 450000 | t  971s | total 36.57 | by: A= 4.7 B= 8.3 C= 8.2 D=15.4 | for: A=10.6 B= 8.3 C= 8.2 D= 9.5 | rew: A=103.0 B= 87.6 C= 86.4 D= 95.4
+Ep  920 | steps 460000 | t  993s | total 36.36 | by: A= 7.3 B= 7.6 C= 6.0 D=15.4 | for: A=12.7 B= 7.6 C= 5.9 D=10.2 | rew: A=119.0 B= 81.7 C= 69.8 D=100.2
+Ep  940 | steps 470000 | t 1015s | total 38.89 | by: A= 6.5 B=10.7 C= 3.5 D=18.2 | for: A=13.4 B=10.6 C= 3.5 D=11.3 | rew: A=126.3 B=106.2 C= 52.8 D=109.7
+Ep  960 | steps 480000 | t 1037s | total 36.66 | by: A= 6.2 B= 9.5 C= 5.4 D=15.5 | for: A=11.7 B= 9.5 C= 5.3 D=10.1 | rew: A=112.9 B= 97.3 C= 64.5 D= 99.8
+Ep  980 | steps 490000 | t 1059s | total 37.35 | by: A= 7.0 B= 8.1 C= 4.7 D=17.5 | for: A=12.8 B= 8.1 C= 4.7 D=11.7 | rew: A=121.2 B= 86.4 C= 61.4 D=112.2
+Ep 1000 | steps 500000 | t 1081s | total 36.93 | by: A= 6.9 B= 8.1 C= 5.8 D=16.1 | for: A=12.5 B= 8.1 C= 5.8 D=10.6 | rew: A=118.3 B= 86.1 C= 68.4 D=103.5
+Ep 1020 | steps 510000 | t 1103s | total 37.69 | by: A= 8.1 B= 7.2 C= 5.3 D=17.1 | for: A=14.0 B= 7.2 C= 5.3 D=11.2 | rew: A=130.2 B= 79.9 C= 65.5 D=108.7
+Ep 1040 | steps 520000 | t 1123s | total 38.33 | by: A= 7.8 B= 9.9 C= 5.8 D=14.8 | for: A=13.7 B=10.0 C= 5.8 D= 8.8 | rew: A=127.3 B=101.1 C= 70.0 D= 92.4
+Ep 1060 | steps 530000 | t 1144s | total 38.05 | by: A= 8.0 B=10.3 C= 4.0 D=15.7 | for: A=13.9 B=10.3 C= 4.0 D= 9.7 | rew: A=129.2 B=103.3 C= 56.4 D= 98.3
+Ep 1080 | steps 540000 | t 1166s | total 35.71 | by: A=11.8 B= 8.1 C= 4.2 D=11.6 | for: A=15.3 B= 8.1 C= 4.2 D= 8.1 | rew: A=138.4 B= 85.4 C= 55.4 D= 85.4
+Ep 1100 | steps 550000 | t 1188s | total 38.18 | by: A= 9.1 B= 8.6 C= 4.4 D=16.1 | for: A=15.0 B= 8.6 C= 4.4 D=10.2 | rew: A=138.4 B= 90.7 C= 58.4 D=102.0
+Ep 1120 | steps 560000 | t 1210s | total 37.41 | by: A=10.3 B= 8.2 C= 4.8 D=14.2 | for: A=14.7 B= 8.2 C= 4.7 D= 9.8 | rew: A=135.3 B= 87.7 C= 61.1 D= 97.8
+Ep 1140 | steps 570000 | t 1232s | total 36.95 | by: A=11.2 B= 8.0 C= 3.6 D=14.1 | for: A=15.6 B= 8.0 C= 3.6 D= 9.7 | rew: A=142.2 B= 85.7 C= 53.0 D= 96.9
+Ep 1160 | steps 580000 | t 1254s | total 36.88 | by: A=11.4 B= 7.0 C= 2.8 D=15.7 | for: A=16.0 B= 7.0 C= 2.8 D=11.2 | rew: A=144.9 B= 77.8 C= 46.1 D=107.6
+Ep 1180 | steps 590000 | t 1276s | total 36.15 | by: A=12.1 B= 4.0 C= 5.3 D=14.8 | for: A=16.1 B= 4.0 C= 5.3 D=10.8 | rew: A=145.4 B= 54.7 C= 63.7 D=104.4
+Ep 1200 | steps 600000 | t 1296s | total 34.39 | by: A=11.1 B= 3.9 C= 7.5 D=12.0 | for: A=15.1 B= 3.9 C= 7.5 D= 8.0 | rew: A=136.5 B= 53.1 C= 78.9 D= 82.8
+Ep 1220 | steps 610000 | t 1318s | total 34.43 | by: A=10.6 B= 5.4 C= 8.9 D= 9.6 | for: A=13.3 B= 5.4 C= 8.9 D= 6.8 | rew: A=123.6 B= 63.9 C= 89.8 D= 74.1
+Ep 1240 | steps 620000 | t 1340s | total 34.93 | by: A=10.4 B= 7.1 C= 8.0 D= 9.5 | for: A=13.0 B= 7.0 C= 8.0 D= 6.9 | rew: A=122.5 B= 76.5 C= 83.6 D= 75.4
+Ep 1260 | steps 630000 | t 1362s | total 36.61 | by: A= 7.5 B= 7.9 C= 7.0 D=14.2 | for: A=12.3 B= 7.8 C= 7.0 D= 9.5 | rew: A=118.3 B= 83.6 C= 77.4 D= 95.4
+Ep 1280 | steps 640000 | t 1384s | total 35.19 | by: A= 7.7 B= 7.2 C= 7.2 D=13.2 | for: A=12.4 B= 7.2 C= 7.1 D= 8.5 | rew: A=117.1 B= 77.2 C= 77.6 D= 87.2
+Ep 1300 | steps 650000 | t 1406s | total 36.22 | by: A= 8.0 B= 7.6 C= 6.3 D=14.3 | for: A=13.5 B= 7.6 C= 6.2 D= 9.0 | rew: A=125.6 B= 81.0 C= 71.6 D= 91.6
+Ep 1320 | steps 660000 | t 1427s | total 35.96 | by: A= 8.9 B= 7.1 C= 7.0 D=12.9 | for: A=13.3 B= 7.1 C= 7.0 D= 8.6 | rew: A=124.8 B= 77.5 C= 76.7 D= 88.8
+Ep 1340 | steps 670000 | t 1449s | total 37.89 | by: A= 6.8 B= 5.5 C= 7.0 D=18.5 | for: A=13.9 B= 5.5 C= 7.0 D=11.5 | rew: A=130.0 B= 66.7 C= 78.5 D=110.7
+Ep 1360 | steps 680000 | t 1471s | total 36.86 | by: A= 5.1 B= 6.7 C= 7.3 D=17.8 | for: A=12.1 B= 6.8 C= 7.2 D=10.8 | rew: A=115.9 B= 75.6 C= 79.5 D=104.9
+Ep 1380 | steps 690000 | t 1491s | total 34.21 | by: A= 5.7 B= 5.2 C= 6.5 D=16.9 | for: A=12.1 B= 5.2 C= 6.5 D=10.4 | rew: A=114.8 B= 62.5 C= 72.4 D=101.1
+Ep 1400 | steps 700000 | t 1513s | total 37.01 | by: A= 4.7 B= 8.1 C= 8.3 D=15.9 | for: A=11.1 B= 8.1 C= 8.3 D= 9.5 | rew: A=108.2 B= 85.7 C= 87.7 D= 95.9
+Ep 1420 | steps 710000 | t 1535s | total 39.74 | by: A= 9.6 B=10.3 C= 5.0 D=14.9 | for: A=13.0 B=10.3 C= 5.0 D=11.5 | rew: A=123.3 B=104.1 C= 64.4 D=112.3
+Ep 1440 | steps 720000 | t 1557s | total 39.94 | by: A= 9.6 B= 9.1 C= 5.9 D=15.4 | for: A=12.9 B= 9.1 C= 5.8 D=12.1 | rew: A=122.4 B= 95.2 C= 71.2 D=117.0
+Ep 1460 | steps 730000 | t 1578s | total 39.33 | by: A=11.6 B= 7.3 C= 6.1 D=14.3 | for: A=12.8 B= 7.4 C= 6.1 D=13.1 | rew: A=121.4 B= 81.8 C= 71.7 D=123.8
+Ep 1480 | steps 740000 | t 1600s | total 38.91 | by: A= 7.7 B= 6.9 C= 8.1 D=16.1 | for: A=11.2 B= 6.8 C= 8.1 D=12.8 | rew: A=109.2 B= 77.8 C= 86.8 D=121.5
+Ep 1500 | steps 750000 | t 1622s | total 39.19 | by: A=10.1 B= 7.6 C= 4.7 D=16.7 | for: A=13.6 B= 7.6 C= 4.7 D=13.3 | rew: A=127.0 B= 84.3 C= 61.8 D=125.2
+Ep 1520 | steps 760000 | t 1644s | total 37.53 | by: A= 9.1 B= 8.1 C= 5.5 D=14.8 | for: A=11.6 B= 8.1 C= 5.5 D=12.4 | rew: A=110.7 B= 86.6 C= 66.6 D=117.3
+Ep 1540 | steps 770000 | t 1664s | total 38.47 | by: A= 9.5 B= 9.5 C= 3.6 D=15.9 | for: A=12.6 B= 9.5 C= 3.6 D=12.9 | rew: A=118.7 B= 97.0 C= 53.3 D=121.3
+Ep 1560 | steps 780000 | t 1686s | total 40.83 | by: A=12.0 B=12.2 C= 2.8 D=13.9 | for: A=13.1 B=12.2 C= 2.7 D=12.8 | rew: A=124.0 B=119.3 C= 48.3 D=122.1
+Ep 1580 | steps 790000 | t 1708s | total 39.64 | by: A=13.2 B=11.2 C= 4.2 D=11.1 | for: A=12.6 B=11.1 C= 4.2 D=11.7 | rew: A=120.1 B=110.3 C= 58.8 D=113.2
+Ep 1600 | steps 800000 | t 1730s | total 38.76 | by: A=10.8 B= 9.1 C= 6.0 D=12.9 | for: A=11.6 B= 8.9 C= 6.0 D=12.2 | rew: A=112.2 B= 94.1 C= 71.2 D=116.7
+Ep 1620 | steps 810000 | t 1751s | total 40.70 | by: A=12.1 B=12.3 C= 5.9 D=10.4 | for: A=12.3 B=11.3 C= 5.9 D=11.2 | rew: A=118.7 B=112.9 C= 71.8 D=110.2
+Ep 1640 | steps 820000 | t 1773s | total 37.62 | by: A= 9.3 B= 9.0 C= 7.9 D=11.4 | for: A=10.6 B= 7.9 C= 7.9 D=11.2 | rew: A=104.3 B= 86.1 C= 84.7 D=108.4
+Ep 1660 | steps 830000 | t 1795s | total 40.83 | by: A=10.2 B=12.2 C= 6.6 D=11.8 | for: A=11.9 B=10.8 C= 6.5 D=11.6 | rew: A=115.7 B=109.0 C= 76.9 D=113.0
+Ep 1680 | steps 840000 | t 1817s | total 41.74 | by: A= 9.5 B=13.0 C= 7.1 D=12.1 | for: A=12.2 B=11.0 C= 7.0 D=11.5 | rew: A=118.6 B=109.9 C= 81.0 D=113.5
+Ep 1700 | steps 850000 | t 1839s | total 40.02 | by: A=11.4 B=11.2 C= 7.5 D= 9.9 | for: A=11.7 B= 9.1 C= 7.4 D=11.8 | rew: A=113.6 B= 94.9 C= 82.9 D=114.8
+Ep 1720 | steps 860000 | t 1858s | total 40.67 | by: A= 9.8 B=11.2 C= 7.5 D=12.1 | for: A=10.4 B= 9.7 C= 7.5 D=13.1 | rew: A=105.0 B= 99.6 C= 83.8 D=124.5
+Ep 1740 | steps 870000 | t 1880s | total 38.67 | by: A= 8.9 B=10.0 C= 7.7 D=12.1 | for: A=10.2 B= 8.2 C= 7.6 D=12.6 | rew: A=102.7 B= 87.1 C= 83.4 D=119.4
+Ep 1760 | steps 880000 | t 1902s | total 39.44 | by: A= 6.2 B=11.7 C= 8.4 D=13.1 | for: A=10.4 B= 8.8 C= 8.3 D=11.9 | rew: A=104.2 B= 92.0 C= 89.0 D=115.1
+Ep 1780 | steps 890000 | t 1924s | total 38.68 | by: A= 9.9 B= 8.3 C= 6.5 D=13.9 | for: A=11.8 B= 7.3 C= 6.4 D=13.2 | rew: A=114.0 B= 81.2 C= 75.1 D=123.8
+Ep 1800 | steps 900000 | t 1946s | total 36.99 | by: A= 7.6 B= 4.4 C= 8.7 D=16.3 | for: A=10.8 B= 4.0 C= 8.6 D=13.6 | rew: A=105.3 B= 55.3 C= 90.1 D=126.0
+Ep 1820 | steps 910000 | t 1968s | total 37.84 | by: A= 9.4 B= 6.7 C= 5.8 D=16.0 | for: A=12.1 B= 6.2 C= 5.8 D=13.7 | rew: A=115.3 B= 72.6 C= 69.1 D=127.3
+Ep 1840 | steps 920000 | t 1990s | total 37.65 | by: A= 9.0 B= 5.6 C= 5.6 D=17.5 | for: A=12.0 B= 5.3 C= 5.6 D=14.8 | rew: A=114.5 B= 65.3 C= 67.8 D=134.7
+Ep 1860 | steps 930000 | t 2012s | total 38.29 | by: A= 9.1 B= 4.1 C= 7.0 D=18.1 | for: A=13.1 B= 3.4 C= 7.0 D=14.8 | rew: A=123.4 B= 51.9 C= 78.3 D=135.5
+Ep 1880 | steps 940000 | t 2033s | total 39.23 | by: A=12.8 B= 5.3 C= 7.0 D=14.1 | for: A=12.9 B= 5.1 C= 7.0 D=14.3 | rew: A=122.2 B= 64.9 C= 78.7 D=132.4
+Ep 1900 | steps 950000 | t 2057s | total 38.91 | by: A=13.1 B= 4.8 C= 8.2 D=12.9 | for: A=13.3 B= 3.8 C= 8.1 D=13.7 | rew: A=124.9 B= 55.4 C= 87.2 D=127.5
+Ep 1920 | steps 960000 | t 2080s | total 41.22 | by: A=13.0 B= 9.3 C= 8.9 D=10.0 | for: A=13.4 B= 7.0 C= 8.8 D=12.0 | rew: A=127.6 B= 80.2 C= 93.9 D=116.6
+Ep 1940 | steps 970000 | t 2102s | total 41.40 | by: A=10.2 B= 8.0 C= 8.7 D=14.5 | for: A=13.5 B= 5.9 C= 8.7 D=13.3 | rew: A=128.8 B= 71.6 C= 92.9 D=126.9
+Ep 1960 | steps 980000 | t 2124s | total 40.04 | by: A=13.7 B= 5.7 C= 8.1 D=12.5 | for: A=13.5 B= 4.6 C= 8.1 D=13.9 | rew: A=127.5 B= 61.5 C= 87.6 D=130.5
+Ep 1980 | steps 990000 | t 2146s | total 38.34 | by: A=14.7 B= 6.7 C= 4.0 D=13.0 | for: A=14.2 B= 5.7 C= 4.0 D=14.4 | rew: A=131.4 B= 69.4 C= 56.5 D=132.5
+Ep 2000 | steps 1000000 | t 2168s | total 40.37 | by: A=18.8 B= 7.5 C= 4.8 D= 9.3 | for: A=14.9 B= 6.6 C= 4.8 D=14.1 | rew: A=138.3 B= 76.6 C= 63.2 D=131.5
+Saved policy for agent A to sweep_results\alpha_020\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_020\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_020\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_020\policy_D.zip
+
+Completed alpha=0.20. Total sweep time so far: 108.2 min
+
+======================================================================
+Sweep run 4/11: shared_alpha = 0.30
+======================================================================
+Training with shared_alpha = 0.30 (self share: 70%, shared: 30%), shaping = True
+Event logs will be written to sweep_results\alpha_030/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  7.95 | by: A= 2.2 B= 1.7 C= 2.2 D= 1.8 | for: A= 2.0 B= 2.0 C= 1.9 D= 2.1 | rew: A= 20.6 B= 18.9 C= 18.9 D= 20.4
+Ep   40 | steps  20000 | t   42s | total 12.54 | by: A= 2.3 B= 3.3 C= 3.7 D= 3.2 | for: A= 2.2 B= 3.3 C= 3.5 D= 3.5 | rew: A= 26.7 B= 33.2 C= 33.0 D= 35.3
+Ep   60 | steps  30000 | t   64s | total 15.41 | by: A= 4.2 B= 3.3 C= 4.0 D= 4.0 | for: A= 3.7 B= 3.5 C= 3.9 D= 4.4 | rew: A= 39.8 B= 37.2 C= 38.5 D= 43.3
+Ep   80 | steps  40000 | t   85s | total 19.97 | by: A= 4.3 B= 4.8 C= 5.8 D= 5.1 | for: A= 4.0 B= 5.0 C= 5.9 D= 5.1 | rew: A= 46.8 B= 52.0 C= 56.0 D= 53.5
+Ep  100 | steps  50000 | t  107s | total 23.47 | by: A= 4.5 B= 5.3 C= 6.9 D= 6.8 | for: A= 4.3 B= 5.4 C= 7.1 D= 6.7 | rew: A= 53.1 B= 57.6 C= 67.4 D= 66.5
+Ep  120 | steps  60000 | t  129s | total 27.88 | by: A= 7.5 B= 5.9 C= 6.7 D= 7.9 | for: A= 7.4 B= 6.0 C= 6.7 D= 7.8 | rew: A= 75.7 B= 66.1 C= 69.4 D= 77.5
+Ep  140 | steps  70000 | t  151s | total 28.68 | by: A= 9.0 B= 6.8 C= 6.2 D= 6.7 | for: A= 8.9 B= 6.9 C= 6.2 D= 6.7 | rew: A= 86.1 B= 71.6 C= 67.9 D= 70.6
+Ep  160 | steps  80000 | t  173s | total 30.09 | by: A= 8.8 B= 7.6 C= 6.5 D= 7.2 | for: A= 8.8 B= 7.6 C= 6.5 D= 7.2 | rew: A= 87.5 B= 78.3 C= 71.2 D= 75.3
+Ep  180 | steps  90000 | t  193s | total 31.66 | by: A=10.2 B= 6.4 C= 7.2 D= 7.8 | for: A=10.0 B= 6.5 C= 7.3 D= 7.8 | rew: A= 96.8 B= 73.4 C= 77.3 D= 81.4
+Ep  200 | steps 100000 | t  215s | total 32.35 | by: A=11.0 B= 4.1 C= 8.9 D= 8.4 | for: A=10.9 B= 4.1 C= 9.0 D= 8.4 | rew: A=102.8 B= 59.5 C= 88.0 D= 85.3
+Ep  220 | steps 110000 | t  237s | total 32.73 | by: A= 9.2 B= 5.7 C= 8.9 D= 9.0 | for: A= 9.2 B= 5.6 C= 8.9 D= 9.0 | rew: A= 93.1 B= 69.2 C= 88.5 D= 89.3
+Ep  240 | steps 120000 | t  259s | total 32.09 | by: A= 9.2 B= 6.3 C= 7.0 D= 9.6 | for: A= 9.1 B= 6.2 C= 7.1 D= 9.6 | rew: A= 91.9 B= 72.4 C= 76.2 D= 92.8
+Ep  260 | steps 130000 | t  281s | total 32.76 | by: A= 9.3 B= 9.2 C= 6.1 D= 8.1 | for: A= 9.2 B= 9.3 C= 6.1 D= 8.1 | rew: A= 92.6 B= 91.2 C= 71.2 D= 84.2
+Ep  280 | steps 140000 | t  303s | total 32.95 | by: A= 8.8 B= 6.5 C= 7.8 D= 9.9 | for: A= 8.7 B= 6.5 C= 7.9 D= 9.9 | rew: A= 90.0 B= 75.2 C= 82.0 D= 94.6
+Ep  300 | steps 150000 | t  325s | total 33.08 | by: A= 9.7 B= 5.1 C= 7.9 D=10.3 | for: A= 9.7 B= 5.2 C= 8.0 D=10.3 | rew: A= 95.1 B= 67.1 C= 82.2 D= 97.2
+Ep  320 | steps 160000 | t  347s | total 31.40 | by: A= 8.8 B= 5.7 C= 6.8 D=10.1 | for: A= 8.6 B= 5.9 C= 6.8 D=10.1 | rew: A= 87.8 B= 69.0 C= 74.2 D= 93.7
+Ep  340 | steps 170000 | t  369s | total 32.95 | by: A=10.2 B= 6.2 C= 8.7 D= 7.9 | for: A=10.2 B= 6.4 C= 8.6 D= 7.8 | rew: A= 97.4 B= 73.3 C= 86.5 D= 81.8
+Ep  360 | steps 180000 | t  388s | total 34.11 | by: A=11.5 B= 4.9 C=10.4 D= 7.2 | for: A=11.5 B= 5.0 C=10.5 D= 7.2 | rew: A=107.1 B= 66.1 C= 99.0 D= 79.4
+Ep  380 | steps 190000 | t  410s | total 34.67 | by: A=10.1 B= 6.5 C= 7.1 D=10.9 | for: A=10.1 B= 6.6 C= 7.1 D=10.8 | rew: A= 99.0 B= 76.6 C= 79.3 D=102.1
+Ep  400 | steps 200000 | t  432s | total 34.84 | by: A=11.3 B= 6.6 C= 7.2 D= 9.7 | for: A=11.2 B= 6.7 C= 7.2 D= 9.7 | rew: A=106.1 B= 77.3 C= 80.1 D= 95.0
+Ep  420 | steps 210000 | t  454s | total 35.05 | by: A=12.4 B= 7.2 C= 5.9 D= 9.5 | for: A=12.4 B= 7.3 C= 6.0 D= 9.5 | rew: A=112.9 B= 80.6 C= 72.2 D= 93.8
+Ep  440 | steps 220000 | t  476s | total 34.53 | by: A= 7.5 B=10.7 C= 7.8 D= 8.6 | for: A= 7.5 B=10.7 C= 7.8 D= 8.6 | rew: A= 82.1 B=101.3 C= 82.6 D= 88.0
+Ep  460 | steps 230000 | t  498s | total 34.48 | by: A= 6.9 B= 8.0 C= 8.7 D=10.9 | for: A= 6.9 B= 8.0 C= 8.7 D=10.9 | rew: A= 78.9 B= 84.2 C= 88.6 D=101.6
+Ep  480 | steps 240000 | t  520s | total 34.24 | by: A= 7.8 B= 8.7 C= 5.8 D=11.9 | for: A= 7.8 B= 8.7 C= 5.8 D=11.9 | rew: A= 84.5 B= 88.2 C= 71.0 D=108.0
+Ep  500 | steps 250000 | t  542s | total 34.46 | by: A= 9.6 B= 7.9 C= 4.9 D=12.0 | for: A= 9.6 B= 7.9 C= 5.0 D=12.0 | rew: A= 95.4 B= 84.0 C= 65.9 D=109.5
+Ep  520 | steps 260000 | t  562s | total 34.33 | by: A= 8.9 B= 8.3 C= 7.4 D= 9.7 | for: A= 8.9 B= 8.2 C= 7.4 D= 9.8 | rew: A= 90.9 B= 86.1 C= 80.7 D= 95.7
+Ep  540 | steps 270000 | t  584s | total 34.74 | by: A=10.9 B= 9.4 C= 6.8 D= 7.6 | for: A=10.9 B= 9.4 C= 6.9 D= 7.7 | rew: A=103.3 B= 93.1 C= 78.1 D= 83.5
+Ep  560 | steps 280000 | t  606s | total 35.10 | by: A= 9.6 B=10.0 C= 9.3 D= 6.2 | for: A= 9.6 B=10.0 C= 9.3 D= 6.2 | rew: A= 96.0 B= 97.4 C= 93.4 D= 74.2
+Ep  580 | steps 290000 | t  628s | total 35.44 | by: A=14.0 B= 7.2 C= 6.7 D= 7.5 | for: A=14.0 B= 7.2 C= 6.7 D= 7.5 | rew: A=122.6 B= 80.2 C= 77.6 D= 82.6
+Ep  600 | steps 300000 | t  650s | total 34.89 | by: A=12.2 B=10.2 C= 4.2 D= 8.2 | for: A=12.2 B=10.2 C= 4.3 D= 8.2 | rew: A=111.2 B= 98.3 C= 62.1 D= 86.1
+Ep  620 | steps 310000 | t  671s | total 35.00 | by: A=12.9 B= 9.0 C= 4.8 D= 8.3 | for: A=12.9 B= 9.0 C= 4.8 D= 8.2 | rew: A=116.7 B= 91.3 C= 66.1 D= 86.7
+Ep  640 | steps 320000 | t  693s | total 35.15 | by: A=11.4 B=10.7 C= 5.6 D= 7.4 | for: A=11.4 B=10.7 C= 5.6 D= 7.4 | rew: A=107.5 B=102.0 C= 71.0 D= 81.5
+Ep  660 | steps 330000 | t  715s | total 34.26 | by: A=14.0 B=11.4 C= 4.1 D= 4.7 | for: A=14.0 B=11.4 C= 4.1 D= 4.7 | rew: A=121.9 B=105.1 C= 60.0 D= 63.9
+Ep  680 | steps 340000 | t  737s | total 34.92 | by: A=13.2 B= 8.1 C= 4.8 D= 8.9 | for: A=13.2 B= 8.1 C= 4.8 D= 8.8 | rew: A=117.8 B= 86.1 C= 65.0 D= 90.0
+Ep  700 | steps 350000 | t  757s | total 34.78 | by: A=11.2 B= 9.8 C= 4.5 D= 9.4 | for: A=11.4 B= 9.5 C= 4.5 D= 9.4 | rew: A=105.9 B= 94.1 C= 63.1 D= 93.5
+Ep  720 | steps 360000 | t  779s | total 34.70 | by: A=11.1 B= 7.9 C= 6.9 D= 8.8 | for: A=11.4 B= 7.6 C= 6.9 D= 8.8 | rew: A=106.0 B= 81.8 C= 78.3 D= 89.7
+Ep  740 | steps 370000 | t  801s | total 34.96 | by: A=12.2 B= 5.0 C= 8.4 D= 9.3 | for: A=12.4 B= 4.8 C= 8.4 D= 9.3 | rew: A=112.1 B= 66.2 C= 87.2 D= 93.1
+Ep  760 | steps 380000 | t  823s | total 34.57 | by: A= 8.5 B= 6.7 C=10.5 D= 8.9 | for: A= 8.5 B= 6.6 C=10.5 D= 8.9 | rew: A= 88.5 B= 76.4 C= 99.8 D= 90.3
+Ep  780 | steps 390000 | t  845s | total 34.70 | by: A= 7.6 B= 8.5 C= 9.9 D= 8.7 | for: A= 8.0 B= 8.2 C= 9.9 D= 8.6 | rew: A= 85.5 B= 86.2 C= 95.9 D= 88.5
+Ep  800 | steps 400000 | t  867s | total 34.09 | by: A= 9.0 B= 9.1 C= 7.3 D= 8.7 | for: A= 9.2 B= 8.8 C= 7.4 D= 8.7 | rew: A= 91.8 B= 89.6 C= 79.8 D= 88.2
+Ep  820 | steps 410000 | t  889s | total 32.85 | by: A= 7.5 B= 7.1 C= 8.6 D= 9.6 | for: A= 7.5 B= 7.1 C= 8.7 D= 9.5 | rew: A= 81.4 B= 77.4 C= 86.5 D= 92.3
+Ep  840 | steps 420000 | t  911s | total 33.56 | by: A= 7.3 B= 9.1 C= 9.7 D= 7.5 | for: A= 7.3 B= 9.0 C= 9.7 D= 7.5 | rew: A= 80.9 B= 90.4 C= 93.5 D= 80.3
+Ep  860 | steps 430000 | t  930s | total 33.13 | by: A= 6.5 B= 8.1 C= 9.1 D= 9.4 | for: A= 6.5 B= 8.1 C= 9.1 D= 9.4 | rew: A= 76.5 B= 85.6 C= 88.8 D= 92.4
+Ep  880 | steps 440000 | t  952s | total 33.33 | by: A= 5.7 B= 8.1 C= 9.8 D= 9.7 | for: A= 5.6 B= 8.2 C= 9.8 D= 9.7 | rew: A= 71.3 B= 85.8 C= 93.8 D= 94.7
+Ep  900 | steps 450000 | t  974s | total 33.97 | by: A= 7.0 B= 9.0 C= 6.4 D=11.6 | for: A= 6.9 B= 9.1 C= 6.4 D=11.6 | rew: A= 79.9 B= 91.6 C= 73.6 D=106.4
+Ep  920 | steps 460000 | t  996s | total 32.96 | by: A= 8.2 B=10.2 C= 3.3 D=11.3 | for: A= 8.1 B=10.3 C= 3.3 D=11.2 | rew: A= 84.5 B= 97.3 C= 53.5 D=103.1
+Ep  940 | steps 470000 | t 1018s | total 33.49 | by: A= 7.3 B=10.2 C= 5.9 D=10.1 | for: A= 7.3 B=10.2 C= 5.9 D=10.1 | rew: A= 81.3 B= 97.6 C= 69.6 D= 96.2
+Ep  960 | steps 480000 | t 1040s | total 34.07 | by: A= 7.7 B=10.2 C= 7.4 D= 8.7 | for: A= 7.7 B=10.3 C= 7.4 D= 8.6 | rew: A= 83.8 B= 98.6 C= 80.1 D= 87.8
+Ep  980 | steps 490000 | t 1062s | total 33.54 | by: A= 8.6 B=10.7 C= 5.0 D= 9.3 | for: A= 8.5 B=10.8 C= 5.0 D= 9.2 | rew: A= 87.0 B=100.7 C= 65.1 D= 90.7
+Ep 1000 | steps 500000 | t 1084s | total 33.91 | by: A= 9.1 B=10.8 C= 4.7 D= 9.3 | for: A= 9.0 B=10.9 C= 4.7 D= 9.3 | rew: A= 90.9 B=101.4 C= 63.4 D= 91.5
+Ep 1020 | steps 510000 | t 1106s | total 33.20 | by: A= 9.2 B=10.4 C= 7.6 D= 5.9 | for: A= 9.0 B=10.6 C= 7.7 D= 5.9 | rew: A= 90.4 B= 99.0 C= 80.6 D= 70.7
+Ep 1040 | steps 520000 | t 1126s | total 33.21 | by: A= 8.8 B=11.9 C= 8.2 D= 4.3 | for: A= 8.5 B=12.1 C= 8.2 D= 4.3 | rew: A= 87.7 B=108.3 C= 84.0 D= 60.9
+Ep 1060 | steps 530000 | t 1148s | total 30.75 | by: A=11.2 B=11.2 C= 4.3 D= 4.0 | for: A=11.0 B=11.5 C= 4.3 D= 4.0 | rew: A= 98.9 B=102.1 C= 57.5 D= 56.7
+Ep 1080 | steps 540000 | t 1170s | total 31.95 | by: A=10.7 B= 9.6 C= 3.8 D= 7.9 | for: A=10.5 B= 9.8 C= 3.8 D= 7.8 | rew: A= 97.7 B= 92.9 C= 55.6 D= 81.4
+Ep 1100 | steps 550000 | t 1192s | total 33.27 | by: A= 6.9 B=10.0 C= 6.8 D= 9.6 | for: A= 6.8 B=10.1 C= 6.8 D= 9.6 | rew: A= 76.8 B= 95.7 C= 75.4 D= 92.4
+Ep 1120 | steps 560000 | t 1214s | total 33.49 | by: A=10.5 B= 8.8 C= 7.4 D= 6.8 | for: A=10.4 B= 8.9 C= 7.4 D= 6.8 | rew: A= 98.9 B= 89.0 C= 79.4 D= 76.0
+Ep 1140 | steps 570000 | t 1236s | total 34.32 | by: A=11.2 B= 9.2 C= 7.3 D= 6.6 | for: A=11.1 B= 9.3 C= 7.3 D= 6.6 | rew: A=104.4 B= 92.4 C= 79.6 D= 76.6
+Ep 1160 | steps 580000 | t 1258s | total 33.98 | by: A=11.3 B= 8.4 C= 6.5 D= 7.8 | for: A=11.2 B= 8.5 C= 6.5 D= 7.8 | rew: A=103.9 B= 87.2 C= 74.7 D= 82.9
+Ep 1180 | steps 590000 | t 1279s | total 33.52 | by: A=10.2 B=11.0 C= 6.8 D= 5.6 | for: A=10.1 B=11.0 C= 6.8 D= 5.6 | rew: A= 97.1 B=101.9 C= 75.5 D= 68.9
+Ep 1200 | steps 600000 | t 1299s | total 32.81 | by: A=10.3 B= 8.6 C= 9.0 D= 4.8 | for: A=10.2 B= 8.6 C= 9.1 D= 4.8 | rew: A= 96.8 B= 87.7 C= 89.3 D= 64.1
+Ep 1220 | steps 610000 | t 1321s | total 33.12 | by: A= 9.9 B= 8.4 C= 9.2 D= 5.5 | for: A= 9.9 B= 8.5 C= 9.3 D= 5.5 | rew: A= 94.7 B= 86.8 C= 90.9 D= 68.4
+Ep 1240 | steps 620000 | t 1343s | total 33.70 | by: A=12.0 B= 8.1 C= 7.9 D= 5.7 | for: A=12.0 B= 8.1 C= 7.9 D= 5.7 | rew: A=108.2 B= 84.7 C= 83.9 D= 69.3
+Ep 1260 | steps 630000 | t 1365s | total 33.51 | by: A= 9.6 B=11.4 C= 8.4 D= 4.1 | for: A= 9.4 B=11.6 C= 8.4 D= 4.1 | rew: A= 94.3 B=105.0 C= 85.9 D= 59.8
+Ep 1280 | steps 640000 | t 1387s | total 33.15 | by: A= 9.6 B=13.1 C= 7.6 D= 2.8 | for: A= 9.5 B=13.2 C= 7.6 D= 2.7 | rew: A= 95.3 B=114.6 C= 80.3 D= 52.5
+Ep 1300 | steps 650000 | t 1409s | total 33.37 | by: A=10.2 B=12.5 C= 7.2 D= 3.4 | for: A=10.2 B=12.6 C= 7.2 D= 3.4 | rew: A= 98.7 B=111.6 C= 78.0 D= 56.7
+Ep 1320 | steps 660000 | t 1430s | total 32.89 | by: A=11.2 B=11.1 C= 5.5 D= 5.0 | for: A=11.0 B=11.4 C= 5.5 D= 5.0 | rew: A=103.0 B=103.0 C= 66.8 D= 64.9
+Ep 1340 | steps 670000 | t 1452s | total 33.27 | by: A=10.9 B= 9.8 C= 4.3 D= 8.2 | for: A=10.7 B=10.1 C= 4.3 D= 8.2 | rew: A=101.0 B= 95.3 C= 60.1 D= 84.4
+Ep 1360 | steps 680000 | t 1474s | total 33.81 | by: A=10.7 B=11.6 C= 4.9 D= 6.6 | for: A=10.6 B=11.7 C= 4.9 D= 6.6 | rew: A=100.9 B=105.4 C= 64.4 D= 75.5
+Ep 1380 | steps 690000 | t 1494s | total 33.71 | by: A= 9.5 B=10.3 C= 5.4 D= 8.5 | for: A= 9.5 B=10.3 C= 5.4 D= 8.5 | rew: A= 93.8 B= 97.0 C= 67.1 D= 86.3
+Ep 1400 | steps 700000 | t 1516s | total 33.74 | by: A= 7.8 B= 9.2 C= 6.6 D=10.2 | for: A= 7.8 B= 9.2 C= 6.6 D=10.1 | rew: A= 83.4 B= 90.9 C= 75.1 D= 95.8
+Ep 1420 | steps 710000 | t 1538s | total 32.53 | by: A= 9.9 B=10.0 C= 4.6 D= 8.1 | for: A=10.0 B=10.0 C= 4.6 D= 7.9 | rew: A= 95.2 B= 94.2 C= 61.8 D= 81.7
+Ep 1440 | steps 720000 | t 1560s | total 33.30 | by: A=11.1 B=12.4 C= 5.2 D= 4.5 | for: A=11.2 B=12.4 C= 5.2 D= 4.4 | rew: A=103.4 B=109.8 C= 66.0 D= 61.4
+Ep 1460 | steps 730000 | t 1581s | total 33.72 | by: A= 8.7 B=11.8 C= 5.2 D= 8.0 | for: A= 9.3 B=11.3 C= 5.2 D= 7.9 | rew: A= 92.3 B=103.4 C= 65.7 D= 83.4
+Ep 1480 | steps 740000 | t 1603s | total 33.65 | by: A=10.0 B= 9.4 C= 5.7 D= 8.6 | for: A=10.6 B= 9.0 C= 5.6 D= 8.5 | rew: A= 99.4 B= 89.4 C= 68.8 D= 86.4
+Ep 1500 | steps 750000 | t 1625s | total 33.62 | by: A= 9.7 B=10.6 C= 4.7 D= 8.6 | for: A=11.8 B= 9.2 C= 4.6 D= 8.1 | rew: A=106.4 B= 89.8 C= 62.9 D= 84.3
+Ep 1520 | steps 760000 | t 1647s | total 35.24 | by: A=10.5 B=11.7 C= 4.3 D= 8.8 | for: A=12.9 B= 9.8 C= 4.3 D= 8.3 | rew: A=114.4 B= 95.8 C= 62.3 D= 86.7
+Ep 1540 | steps 770000 | t 1667s | total 35.00 | by: A=11.4 B=12.8 C= 3.8 D= 7.0 | for: A=13.8 B=10.6 C= 3.7 D= 6.9 | rew: A=120.1 B=100.2 C= 58.9 D= 77.5
+Ep 1560 | steps 780000 | t 1688s | total 35.43 | by: A=11.3 B=12.7 C= 4.3 D= 7.2 | for: A=14.1 B=10.0 C= 4.2 D= 7.1 | rew: A=122.0 B= 97.3 C= 62.1 D= 78.9
+Ep 1580 | steps 790000 | t 1710s | total 34.59 | by: A= 9.8 B=12.4 C= 5.3 D= 7.1 | for: A=12.7 B= 9.6 C= 5.3 D= 7.0 | rew: A=112.5 B= 94.1 C= 67.3 D= 78.5
+Ep 1600 | steps 800000 | t 1732s | total 33.79 | by: A=11.7 B=11.4 C= 3.4 D= 7.3 | for: A=14.3 B= 8.8 C= 3.4 D= 7.2 | rew: A=121.8 B= 87.7 C= 55.5 D= 78.4
+Ep 1620 | steps 810000 | t 1754s | total 33.92 | by: A=10.8 B=12.4 C= 3.9 D= 6.8 | for: A=13.9 B= 9.6 C= 3.9 D= 6.5 | rew: A=118.8 B= 93.0 C= 58.5 D= 74.3
+Ep 1640 | steps 820000 | t 1776s | total 33.57 | by: A=11.5 B=12.5 C= 3.7 D= 5.9 | for: A=13.8 B=10.4 C= 3.7 D= 5.7 | rew: A=118.2 B= 97.2 C= 57.4 D= 68.8
+Ep 1660 | steps 830000 | t 1798s | total 32.09 | by: A=11.9 B=11.7 C= 3.6 D= 4.9 | for: A=13.4 B=10.2 C= 3.6 D= 4.8 | rew: A=114.5 B= 94.9 C= 55.6 D= 61.9
+Ep 1680 | steps 840000 | t 1820s | total 33.59 | by: A= 9.4 B=13.4 C= 4.4 D= 6.4 | for: A=11.7 B=11.3 C= 4.4 D= 6.2 | rew: A=105.8 B=102.6 C= 61.5 D= 72.0
+Ep 1700 | steps 850000 | t 1842s | total 34.56 | by: A= 6.3 B=14.0 C= 5.8 D= 8.5 | for: A= 9.7 B=11.2 C= 5.8 D= 7.8 | rew: A= 94.6 B=103.6 C= 70.6 D= 83.0
+Ep 1720 | steps 860000 | t 1861s | total 35.20 | by: A= 6.3 B=14.4 C= 5.7 D= 8.8 | for: A=10.6 B=10.7 C= 5.7 D= 8.2 | rew: A=100.6 B=101.0 C= 71.4 D= 87.3
+Ep 1740 | steps 870000 | t 1883s | total 36.24 | by: A= 6.1 B=17.7 C= 6.8 D= 5.6 | for: A=10.9 B=13.1 C= 6.8 D= 5.4 | rew: A=103.3 B=116.7 C= 79.6 D= 70.8
+Ep 1760 | steps 880000 | t 1905s | total 36.99 | by: A= 4.8 B=18.2 C= 4.1 D=10.0 | for: A=11.6 B=12.4 C= 4.1 D= 8.9 | rew: A=108.3 B=112.6 C= 63.3 D= 93.0
+Ep 1780 | steps 890000 | t 1927s | total 37.23 | by: A= 6.5 B=15.9 C= 4.3 D=10.5 | for: A=12.4 B=10.8 C= 4.3 D= 9.7 | rew: A=113.8 B=103.3 C= 64.7 D= 97.2
+Ep 1800 | steps 900000 | t 1949s | total 37.50 | by: A= 4.5 B=17.8 C= 4.5 D=10.7 | for: A=11.9 B=11.1 C= 4.6 D= 9.9 | rew: A=110.9 B=105.3 C= 65.6 D= 99.1
+Ep 1820 | steps 910000 | t 1971s | total 38.43 | by: A= 4.8 B=17.5 C= 5.3 D=10.9 | for: A=12.8 B=11.6 C= 5.3 D= 8.7 | rew: A=117.8 B=109.2 C= 71.6 D= 92.8
+Ep 1840 | steps 920000 | t 1993s | total 38.07 | by: A= 6.0 B=14.0 C= 5.9 D=12.3 | for: A=12.9 B= 9.3 C= 5.8 D=10.1 | rew: A=117.7 B= 94.7 C= 74.9 D=100.0
+Ep 1860 | steps 930000 | t 2015s | total 38.44 | by: A= 5.5 B=13.4 C= 5.2 D=14.3 | for: A=12.4 B= 8.4 C= 5.2 D=12.4 | rew: A=115.5 B= 90.0 C= 71.3 D=114.7
+Ep 1880 | steps 940000 | t 2035s | total 36.26 | by: A=10.9 B=12.1 C= 3.0 D=10.2 | for: A=15.1 B= 9.4 C= 3.0 D= 8.7 | rew: A=129.5 B= 93.9 C= 55.5 D= 90.0
+Ep 1900 | steps 950000 | t 2057s | total 35.81 | by: A=11.0 B=11.8 C= 4.3 D= 8.7 | for: A=15.1 B= 9.2 C= 4.3 D= 7.3 | rew: A=129.5 B= 92.6 C= 62.5 D= 81.2
+Ep 1920 | steps 960000 | t 2078s | total 36.54 | by: A= 9.2 B=12.7 C= 4.0 D=10.6 | for: A=14.8 B=10.5 C= 4.1 D= 7.2 | rew: A=127.6 B=101.0 C= 62.8 D= 80.7
+Ep 1940 | steps 970000 | t 2100s | total 36.40 | by: A= 7.9 B=11.3 C= 3.0 D=14.2 | for: A=14.2 B= 9.8 C= 3.0 D= 9.4 | rew: A=123.5 B= 96.2 C= 55.8 D= 94.6
+Ep 1960 | steps 980000 | t 2122s | total 37.78 | by: A= 7.2 B=10.6 C= 3.8 D=16.2 | for: A=14.1 B= 9.4 C= 3.8 D=10.4 | rew: A=124.9 B= 95.0 C= 62.3 D=101.5
+Ep 1980 | steps 990000 | t 2144s | total 37.98 | by: A= 8.5 B=11.9 C= 4.6 D=12.9 | for: A=14.5 B= 9.7 C= 4.6 D= 9.1 | rew: A=127.3 B= 97.2 C= 67.0 D= 94.0
+Ep 2000 | steps 1000000 | t 2166s | total 38.90 | by: A= 8.0 B=13.3 C= 4.6 D=13.0 | for: A=15.0 B=10.3 C= 4.6 D= 9.1 | rew: A=131.2 B=101.4 C= 67.9 D= 94.2
+Saved policy for agent A to sweep_results\alpha_030\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_030\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_030\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_030\policy_D.zip
+
+Completed alpha=0.30. Total sweep time so far: 144.3 min
+
+======================================================================
+Sweep run 5/11: shared_alpha = 0.40
+======================================================================
+Training with shared_alpha = 0.40 (self share: 60%, shared: 40%), shaping = True
+Event logs will be written to sweep_results\alpha_040/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  7.11 | by: A= 2.1 B= 1.2 C= 1.5 D= 2.3 | for: A= 1.7 B= 1.8 C= 1.2 D= 2.4 | rew: A= 17.5 B= 18.4 C= 14.8 D= 21.1
+Ep   40 | steps  20000 | t   42s | total 12.62 | by: A= 2.5 B= 3.8 C= 2.8 D= 3.5 | for: A= 2.6 B= 3.7 C= 2.9 D= 3.3 | rew: A= 30.6 B= 34.6 C= 31.2 D= 34.5
+Ep   60 | steps  30000 | t   64s | total 17.98 | by: A= 3.5 B= 5.2 C= 4.4 D= 4.9 | for: A= 3.5 B= 5.2 C= 4.4 D= 4.9 | rew: A= 42.9 B= 49.4 C= 44.8 D= 50.5
+Ep   80 | steps  40000 | t   85s | total 23.27 | by: A= 2.7 B= 8.3 C= 4.0 D= 8.2 | for: A= 2.6 B= 8.4 C= 4.0 D= 8.2 | rew: A= 45.8 B= 72.9 C= 50.6 D= 72.6
+Ep  100 | steps  50000 | t  108s | total 25.81 | by: A= 4.2 B= 9.0 C= 4.8 D= 7.9 | for: A= 3.9 B= 9.1 C= 4.7 D= 8.0 | rew: A= 55.4 B= 79.7 C= 58.1 D= 74.9
+Ep  120 | steps  60000 | t  129s | total 27.83 | by: A= 6.6 B= 9.9 C= 5.2 D= 6.1 | for: A= 6.4 B=10.1 C= 5.1 D= 6.2 | rew: A= 69.6 B= 87.1 C= 62.8 D= 68.6
+Ep  140 | steps  70000 | t  151s | total 28.87 | by: A= 6.4 B= 9.2 C= 7.6 D= 5.6 | for: A= 6.3 B= 9.3 C= 7.6 D= 5.7 | rew: A= 70.2 B= 84.4 C= 75.6 D= 67.9
+Ep  160 | steps  80000 | t  173s | total 29.22 | by: A= 7.5 B= 7.5 C= 7.2 D= 7.1 | for: A= 7.5 B= 7.5 C= 7.1 D= 7.1 | rew: A= 76.3 B= 76.5 C= 73.9 D= 74.8
+Ep  180 | steps  90000 | t  193s | total 29.25 | by: A= 8.0 B= 9.6 C= 5.7 D= 5.9 | for: A= 8.0 B= 9.6 C= 5.7 D= 5.9 | rew: A= 79.7 B= 87.2 C= 67.0 D= 69.1
+Ep  200 | steps 100000 | t  215s | total 30.84 | by: A= 9.1 B=10.5 C= 6.7 D= 4.6 | for: A= 9.2 B=10.5 C= 6.6 D= 4.5 | rew: A= 86.9 B= 93.2 C= 73.6 D= 64.2
+Ep  220 | steps 110000 | t  237s | total 31.74 | by: A= 9.3 B= 9.7 C= 7.7 D= 5.1 | for: A= 9.4 B= 9.7 C= 7.6 D= 5.1 | rew: A= 89.1 B= 90.1 C= 79.5 D= 68.2
+Ep  240 | steps 120000 | t  259s | total 31.39 | by: A= 9.7 B= 8.9 C= 4.9 D= 7.9 | for: A= 9.8 B= 8.8 C= 4.9 D= 7.9 | rew: A= 90.4 B= 85.8 C= 66.4 D= 80.5
+Ep  260 | steps 130000 | t  281s | total 31.68 | by: A=11.1 B= 9.3 C= 2.4 D= 8.9 | for: A=11.3 B= 9.3 C= 2.4 D= 8.7 | rew: A= 97.4 B= 88.1 C= 54.3 D= 84.8
+Ep  280 | steps 140000 | t  303s | total 31.54 | by: A=12.2 B= 6.0 C= 2.4 D=10.9 | for: A=12.4 B= 6.0 C= 2.4 D=10.8 | rew: A=102.2 B= 72.2 C= 53.8 D= 95.0
+Ep  300 | steps 150000 | t  325s | total 31.97 | by: A=12.6 B= 8.1 C= 3.1 D= 8.2 | for: A=12.7 B= 8.1 C= 3.1 D= 8.1 | rew: A=104.5 B= 83.3 C= 57.5 D= 82.7
+Ep  320 | steps 160000 | t  347s | total 30.77 | by: A=12.3 B= 8.8 C= 4.2 D= 5.5 | for: A=12.3 B= 8.8 C= 4.2 D= 5.5 | rew: A=100.9 B= 86.6 C= 61.4 D= 67.9
+Ep  340 | steps 170000 | t  368s | total 31.36 | by: A=11.8 B= 9.5 C= 3.8 D= 6.3 | for: A=11.9 B= 9.5 C= 3.7 D= 6.2 | rew: A=100.8 B= 90.6 C= 60.1 D= 72.8
+Ep  360 | steps 180000 | t  388s | total 32.28 | by: A=10.5 B= 9.5 C= 4.8 D= 7.5 | for: A=10.5 B= 9.6 C= 4.6 D= 7.6 | rew: A= 96.5 B= 91.9 C= 65.7 D= 80.0
+Ep  380 | steps 190000 | t  410s | total 32.77 | by: A=12.1 B= 9.0 C= 4.7 D= 7.0 | for: A=12.1 B= 9.0 C= 4.6 D= 7.0 | rew: A=104.1 B= 90.0 C= 66.5 D= 78.0
+Ep  400 | steps 200000 | t  432s | total 32.90 | by: A=12.6 B=10.8 C= 3.9 D= 5.5 | for: A=12.6 B=10.8 C= 3.9 D= 5.6 | rew: A=106.5 B= 98.8 C= 63.0 D= 71.1
+Ep  420 | steps 210000 | t  454s | total 32.49 | by: A=11.7 B= 9.6 C= 2.8 D= 8.4 | for: A=11.7 B= 9.5 C= 2.8 D= 8.5 | rew: A=100.8 B= 91.0 C= 57.4 D= 84.7
+Ep  440 | steps 220000 | t  476s | total 32.23 | by: A=10.7 B=10.6 C= 2.7 D= 8.3 | for: A=10.5 B=10.7 C= 2.6 D= 8.4 | rew: A= 94.6 B= 95.5 C= 56.0 D= 84.1
+Ep  460 | steps 230000 | t  498s | total 32.47 | by: A= 9.3 B= 8.9 C= 4.7 D= 9.6 | for: A= 9.1 B= 9.0 C= 4.6 D= 9.7 | rew: A= 88.4 B= 87.7 C= 66.2 D= 90.8
+Ep  480 | steps 240000 | t  520s | total 32.32 | by: A=11.5 B= 9.4 C= 3.5 D= 8.0 | for: A=11.3 B= 9.6 C= 3.4 D= 8.0 | rew: A= 98.2 B= 90.2 C= 60.3 D= 82.6
+Ep  500 | steps 250000 | t  542s | total 33.09 | by: A= 9.7 B=10.2 C= 4.4 D= 8.8 | for: A= 9.6 B=10.3 C= 4.3 D= 8.8 | rew: A= 91.3 B= 94.6 C= 65.7 D= 88.0
+Ep  520 | steps 260000 | t  562s | total 33.33 | by: A=11.5 B= 8.0 C= 4.5 D= 9.2 | for: A=11.5 B= 8.0 C= 4.5 D= 9.3 | rew: A=100.6 B= 84.3 C= 66.1 D= 90.3
+Ep  540 | steps 270000 | t  583s | total 33.17 | by: A=13.3 B=10.3 C= 4.5 D= 4.9 | for: A=13.3 B=10.3 C= 4.5 D= 5.0 | rew: A=109.2 B= 95.9 C= 66.2 D= 69.2
+Ep  560 | steps 280000 | t  605s | total 33.56 | by: A=12.7 B=10.1 C= 5.3 D= 5.6 | for: A=12.7 B=10.0 C= 5.2 D= 5.7 | rew: A=107.1 B= 94.8 C= 70.2 D= 72.9
+Ep  580 | steps 290000 | t  627s | total 32.79 | by: A=13.1 B= 7.0 C= 5.5 D= 7.2 | for: A=13.1 B= 7.0 C= 5.4 D= 7.2 | rew: A=108.1 B= 78.6 C= 70.4 D= 79.4
+Ep  600 | steps 300000 | t  649s | total 32.24 | by: A=13.1 B= 7.0 C= 5.7 D= 6.4 | for: A=13.1 B= 7.0 C= 5.7 D= 6.4 | rew: A=107.5 B= 77.6 C= 70.9 D= 74.9
+Ep  620 | steps 310000 | t  671s | total 32.56 | by: A=14.1 B= 6.2 C= 3.5 D= 8.8 | for: A=14.1 B= 6.1 C= 3.5 D= 8.9 | rew: A=111.7 B= 73.8 C= 60.8 D= 87.1
+Ep  640 | steps 320000 | t  693s | total 33.06 | by: A=11.3 B= 6.2 C= 5.7 D= 9.9 | for: A=11.3 B= 6.1 C= 5.7 D=10.0 | rew: A= 99.0 B= 74.3 C= 71.5 D= 92.6
+Ep  660 | steps 330000 | t  715s | total 32.58 | by: A=11.6 B= 6.1 C= 7.0 D= 7.9 | for: A=11.5 B= 6.1 C= 7.0 D= 7.9 | rew: A=100.3 B= 73.9 C= 77.1 D= 82.8
+Ep  680 | steps 340000 | t  737s | total 32.84 | by: A=11.5 B= 4.9 C= 7.9 D= 8.5 | for: A=11.6 B= 4.9 C= 7.9 D= 8.5 | rew: A=101.0 B= 67.7 C= 81.9 D= 86.1
+Ep  700 | steps 350000 | t  757s | total 32.00 | by: A=11.7 B= 4.6 C= 8.2 D= 7.5 | for: A=11.7 B= 4.6 C= 8.2 D= 7.5 | rew: A=100.4 B= 65.7 C= 82.1 D= 79.9
+Ep  720 | steps 360000 | t  779s | total 32.39 | by: A=13.1 B= 5.9 C= 4.3 D= 9.2 | for: A=13.1 B= 5.9 C= 4.3 D= 9.2 | rew: A=107.0 B= 71.9 C= 64.3 D= 88.4
+Ep  740 | steps 370000 | t  801s | total 31.90 | by: A=12.6 B= 6.0 C= 4.4 D= 8.8 | for: A=12.6 B= 6.0 C= 4.4 D= 8.8 | rew: A=104.6 B= 72.5 C= 64.3 D= 85.7
+Ep  760 | steps 380000 | t  823s | total 32.34 | by: A=13.4 B= 4.3 C= 4.8 D= 9.8 | for: A=12.8 B= 4.3 C= 5.3 D= 9.8 | rew: A=105.5 B= 64.6 C= 69.4 D= 91.4
+Ep  780 | steps 390000 | t  844s | total 35.37 | by: A=15.9 B= 3.1 C= 4.4 D=11.9 | for: A=12.3 B= 3.1 C= 8.0 D=11.9 | rew: A=106.8 B= 62.8 C= 85.8 D=105.2
+Ep  800 | steps 400000 | t  866s | total 36.77 | by: A=15.6 B= 4.5 C= 4.7 D=11.9 | for: A=11.0 B= 4.5 C= 9.4 D=11.9 | rew: A=101.4 B= 71.2 C= 93.8 D=106.9
+Ep  820 | steps 410000 | t  888s | total 38.61 | by: A=16.9 B= 7.2 C= 3.5 D=10.9 | for: A=10.4 B= 7.2 C=10.0 D=10.9 | rew: A=101.7 B= 86.2 C= 99.3 D=105.1
+Ep  840 | steps 420000 | t  910s | total 37.95 | by: A=17.3 B= 6.8 C= 5.0 D= 8.8 | for: A=10.8 B= 6.8 C=11.5 D= 8.8 | rew: A=102.3 B= 83.6 C=106.1 D= 94.1
+Ep  860 | steps 430000 | t  930s | total 37.34 | by: A=15.7 B= 7.0 C= 5.7 D= 8.9 | for: A= 9.3 B= 7.0 C=12.2 D= 8.9 | rew: A= 94.7 B= 83.7 C=108.0 D= 93.4
+Ep  880 | steps 440000 | t  952s | total 36.17 | by: A=11.9 B= 6.6 C= 8.1 D= 9.6 | for: A= 7.2 B= 6.5 C=12.9 D= 9.5 | rew: A= 83.6 B= 80.3 C=110.0 D= 94.7
+Ep  900 | steps 450000 | t  974s | total 36.80 | by: A=13.4 B= 6.2 C= 5.4 D=11.8 | for: A= 7.6 B= 6.2 C=11.2 D=11.8 | rew: A= 86.0 B= 79.7 C=103.1 D=106.2
+Ep  920 | steps 460000 | t  996s | total 39.10 | by: A=17.0 B= 7.7 C= 5.2 D= 9.2 | for: A= 9.9 B= 7.6 C=12.4 D= 9.2 | rew: A= 99.4 B= 88.9 C=111.5 D= 97.5
+Ep  940 | steps 470000 | t 1018s | total 37.88 | by: A=14.9 B= 6.5 C= 6.9 D= 9.5 | for: A= 9.2 B= 6.6 C=12.7 D= 9.5 | rew: A= 94.8 B= 82.4 C=111.3 D= 97.0
+Ep  960 | steps 480000 | t 1040s | total 37.43 | by: A=15.9 B= 6.5 C= 4.9 D=10.1 | for: A= 9.2 B= 6.5 C=11.7 D=10.1 | rew: A= 94.0 B= 81.5 C=105.7 D= 99.5
+Ep  980 | steps 490000 | t 1062s | total 38.18 | by: A=15.7 B= 6.1 C= 5.8 D=10.7 | for: A= 9.0 B= 6.0 C=12.5 D=10.7 | rew: A= 94.3 B= 80.2 C=110.5 D=103.8
+Ep 1000 | steps 500000 | t 1084s | total 39.43 | by: A=17.9 B= 6.8 C= 5.2 D= 9.5 | for: A= 9.8 B= 6.7 C=13.4 D= 9.5 | rew: A= 99.4 B= 85.4 C=116.4 D= 99.8
+Ep 1020 | steps 510000 | t 1105s | total 38.74 | by: A=17.1 B= 7.8 C= 5.8 D= 8.0 | for: A= 9.8 B= 7.5 C=13.4 D= 8.0 | rew: A= 99.0 B= 88.2 C=115.6 D= 91.2
+Ep 1040 | steps 520000 | t 1125s | total 38.09 | by: A=16.9 B= 7.9 C= 5.7 D= 7.6 | for: A= 9.9 B= 7.7 C=12.8 D= 7.6 | rew: A= 98.7 B= 89.2 C=111.7 D= 88.5
+Ep 1060 | steps 530000 | t 1147s | total 39.81 | by: A=19.4 B= 8.1 C= 4.7 D= 7.6 | for: A=11.1 B= 7.9 C=13.2 D= 7.6 | rew: A=106.5 B= 92.0 C=115.6 D= 90.8
+Ep 1080 | steps 540000 | t 1169s | total 41.67 | by: A=22.4 B= 7.6 C= 3.9 D= 7.7 | for: A=12.6 B= 7.5 C=13.8 D= 7.8 | rew: A=115.7 B= 92.5 C=121.1 D= 94.1
+Ep 1100 | steps 550000 | t 1191s | total 40.77 | by: A=19.1 B= 9.8 C= 3.8 D= 8.1 | for: A=10.5 B= 9.7 C=12.5 D= 8.1 | rew: A=105.7 B=101.5 C=113.7 D= 94.0
+Ep 1120 | steps 560000 | t 1213s | total 40.66 | by: A=19.0 B= 8.3 C= 4.4 D= 8.9 | for: A=10.5 B= 8.0 C=13.2 D= 9.0 | rew: A=105.2 B= 93.3 C=116.8 D= 98.2
+Ep 1140 | steps 570000 | t 1235s | total 41.69 | by: A=22.5 B= 9.1 C= 3.5 D= 6.6 | for: A=13.2 B= 8.7 C=13.2 D= 6.6 | rew: A=118.9 B= 97.6 C=118.2 D= 88.7
+Ep 1160 | steps 580000 | t 1257s | total 40.50 | by: A=20.6 B= 8.7 C= 4.6 D= 6.7 | for: A=12.4 B= 7.9 C=13.5 D= 6.7 | rew: A=113.6 B= 93.1 C=118.4 D= 87.4
+Ep 1180 | steps 590000 | t 1279s | total 42.15 | by: A=21.6 B= 8.6 C= 3.9 D= 8.0 | for: A=13.5 B= 7.1 C=13.4 D= 8.1 | rew: A=121.2 B= 91.6 C=119.6 D= 95.8
+Ep 1200 | steps 600000 | t 1298s | total 42.65 | by: A=22.6 B=11.0 C= 2.7 D= 6.4 | for: A=14.3 B= 8.9 C=13.0 D= 6.4 | rew: A=125.1 B=100.0 C=118.5 D= 88.6
+Ep 1220 | steps 610000 | t 1320s | total 36.92 | by: A=18.6 B= 8.4 C= 4.9 D= 5.1 | for: A=12.3 B= 7.2 C=12.3 D= 5.1 | rew: A=108.6 B= 85.6 C=107.0 D= 74.6
+Ep 1240 | steps 620000 | t 1342s | total 37.28 | by: A=16.0 B=11.9 C= 5.6 D= 3.7 | for: A=11.8 B= 8.7 C=13.0 D= 3.7 | rew: A=106.5 B= 92.5 C=111.6 D= 69.6
+Ep 1260 | steps 630000 | t 1364s | total 40.25 | by: A=20.2 B=13.0 C= 4.0 D= 3.1 | for: A=13.5 B= 9.7 C=13.9 D= 3.1 | rew: A=118.5 B=100.5 C=119.8 D= 70.0
+Ep 1280 | steps 640000 | t 1386s | total 42.47 | by: A=21.4 B=12.9 C= 1.9 D= 6.3 | for: A=13.6 B= 9.8 C=12.7 D= 6.3 | rew: A=122.0 B=104.2 C=116.4 D= 88.1
+Ep 1300 | steps 650000 | t 1408s | total 41.77 | by: A=19.1 B=13.3 C= 2.8 D= 6.5 | for: A=13.3 B= 9.5 C=12.5 D= 6.5 | rew: A=119.0 B=101.3 C=114.6 D= 88.4
+Ep 1320 | steps 660000 | t 1430s | total 41.91 | by: A=21.4 B=11.5 C= 2.3 D= 6.7 | for: A=13.8 B= 8.5 C=13.0 D= 6.7 | rew: A=121.6 B= 96.4 C=117.2 D= 89.4
+Ep 1340 | steps 670000 | t 1452s | total 42.84 | by: A=18.8 B=15.1 C= 2.1 D= 6.8 | for: A=14.0 B=10.1 C=12.0 D= 6.8 | rew: A=124.1 B=105.6 C=114.0 D= 91.1
+Ep 1360 | steps 680000 | t 1474s | total 40.53 | by: A=16.9 B=14.6 C= 2.0 D= 7.0 | for: A=13.1 B= 9.4 C=11.0 D= 7.0 | rew: A=116.1 B= 98.4 C=106.3 D= 88.4
+Ep 1380 | steps 690000 | t 1493s | total 41.48 | by: A=15.7 B=17.0 C= 2.8 D= 6.0 | for: A=13.4 B=10.3 C=11.7 D= 6.0 | rew: A=119.4 B=104.5 C=110.9 D= 84.6
+Ep 1400 | steps 700000 | t 1515s | total 40.95 | by: A=16.6 B=14.7 C= 3.7 D= 5.9 | for: A=13.3 B= 9.3 C=12.3 D= 5.9 | rew: A=118.0 B= 99.4 C=113.4 D= 84.0
+Ep 1420 | steps 710000 | t 1537s | total 42.84 | by: A=19.2 B=16.2 C= 2.3 D= 5.1 | for: A=14.1 B=11.0 C=12.6 D= 5.1 | rew: A=124.0 B=109.5 C=117.2 D= 82.8
+Ep 1440 | steps 720000 | t 1559s | total 41.78 | by: A=15.9 B=16.8 C= 4.8 D= 4.3 | for: A=13.3 B=11.1 C=13.1 D= 4.3 | rew: A=119.2 B=107.9 C=118.1 D= 76.8
+Ep 1460 | steps 730000 | t 1581s | total 43.35 | by: A=18.1 B=17.0 C= 3.9 D= 4.3 | for: A=14.6 B=10.9 C=13.5 D= 4.3 | rew: A=126.9 B=109.3 C=121.7 D= 79.8
+Ep 1480 | steps 740000 | t 1603s | total 40.89 | by: A=13.8 B=13.9 C= 5.6 D= 7.6 | for: A=12.3 B= 9.2 C=11.9 D= 7.5 | rew: A=113.1 B= 98.6 C=111.3 D= 91.7
+Ep 1500 | steps 750000 | t 1624s | total 40.35 | by: A=17.0 B=12.7 C= 4.1 D= 6.5 | for: A=12.5 B= 9.9 C=11.5 D= 6.5 | rew: A=113.7 B=101.4 C=109.2 D= 86.4
+Ep 1520 | steps 760000 | t 1646s | total 41.30 | by: A=20.2 B=10.0 C= 2.7 D= 8.3 | for: A=13.8 B= 8.4 C=10.7 D= 8.3 | rew: A=121.4 B= 95.8 C=106.0 D= 96.4
+Ep 1540 | steps 770000 | t 1666s | total 41.16 | by: A=17.8 B=11.4 C= 3.8 D= 8.2 | for: A=11.6 B=10.1 C=11.3 D= 8.2 | rew: A=110.5 B=104.1 C=108.6 D= 95.0
+Ep 1560 | steps 780000 | t 1688s | total 40.93 | by: A=19.0 B=10.7 C= 4.6 D= 6.6 | for: A=12.1 B= 9.7 C=12.5 D= 6.6 | rew: A=112.7 B=102.0 C=113.9 D= 87.3
+Ep 1580 | steps 790000 | t 1710s | total 41.74 | by: A=19.1 B=12.8 C= 3.5 D= 6.4 | for: A=12.1 B=11.4 C=11.8 D= 6.4 | rew: A=113.6 B=110.7 C=111.3 D= 87.4
+Ep 1600 | steps 800000 | t 1732s | total 41.24 | by: A=20.5 B= 8.8 C= 4.0 D= 8.0 | for: A=12.5 B= 8.0 C=12.7 D= 8.0 | rew: A=115.0 B= 94.2 C=115.3 D= 94.4
+Ep 1620 | steps 810000 | t 1754s | total 42.99 | by: A=20.8 B=11.7 C= 2.6 D= 7.9 | for: A=13.6 B= 9.9 C=11.7 D= 7.9 | rew: A=122.1 B=105.1 C=112.5 D= 96.3
+Ep 1640 | steps 820000 | t 1776s | total 44.60 | by: A=21.3 B=13.3 C= 1.8 D= 8.2 | for: A=14.5 B=10.6 C=11.3 D= 8.2 | rew: A=128.9 B=110.6 C=113.2 D=100.0
+Ep 1660 | steps 830000 | t 1798s | total 44.00 | by: A=21.2 B=11.4 C= 2.3 D= 9.1 | for: A=13.5 B= 9.5 C=11.9 D= 9.1 | rew: A=123.0 B=104.6 C=115.1 D=103.5
+Ep 1680 | steps 840000 | t 1820s | total 43.49 | by: A=17.0 B=13.1 C= 1.8 D=11.6 | for: A=13.3 B= 9.6 C= 9.0 D=11.6 | rew: A=121.3 B=104.4 C=100.7 D=114.4
+Ep 1700 | steps 850000 | t 1841s | total 41.75 | by: A=18.1 B=12.5 C= 3.3 D= 7.8 | for: A=12.3 B=10.5 C=11.1 D= 7.8 | rew: A=114.3 B=106.6 C=108.8 D= 94.5
+Ep 1720 | steps 860000 | t 1861s | total 41.43 | by: A=20.0 B=10.4 C= 2.0 D= 9.0 | for: A=12.6 B= 8.8 C=11.1 D= 9.0 | rew: A=115.1 B= 98.1 C=108.6 D= 99.7
+Ep 1740 | steps 870000 | t 1883s | total 40.78 | by: A=16.8 B=14.0 C= 2.4 D= 7.7 | for: A=12.2 B=11.1 C= 9.9 D= 7.6 | rew: A=112.9 B=108.5 C=101.8 D= 92.0
+Ep 1760 | steps 880000 | t 1905s | total 41.50 | by: A=17.0 B=14.3 C= 2.9 D= 7.3 | for: A=12.8 B=10.7 C=10.7 D= 7.2 | rew: A=116.9 B=107.6 C=106.6 D= 91.2
+Ep 1780 | steps 890000 | t 1927s | total 43.88 | by: A=16.8 B=15.3 C= 2.5 D= 9.3 | for: A=14.0 B=10.6 C=10.0 D= 9.3 | rew: A=125.8 B=109.8 C=106.2 D=103.8
+Ep 1800 | steps 900000 | t 1949s | total 43.61 | by: A=17.9 B=15.9 C= 3.5 D= 6.3 | for: A=13.3 B=12.4 C=11.6 D= 6.3 | rew: A=121.9 B=118.0 C=113.3 D= 89.7
+Ep 1820 | steps 910000 | t 1971s | total 42.35 | by: A=16.8 B=15.0 C= 4.0 D= 6.5 | for: A=13.4 B=11.4 C=11.2 D= 6.4 | rew: A=121.0 B=111.1 C=109.6 D= 88.6
+Ep 1840 | steps 920000 | t 1993s | total 41.40 | by: A=18.6 B=14.9 C= 2.2 D= 5.7 | for: A=13.5 B=11.3 C=10.9 D= 5.7 | rew: A=120.0 B=109.4 C=107.0 D= 83.6
+Ep 1860 | steps 930000 | t 2015s | total 43.22 | by: A=15.3 B=19.8 C= 2.0 D= 6.1 | for: A=14.6 B=13.2 C= 9.3 D= 6.1 | rew: A=127.2 B=120.6 C=101.9 D= 87.4
+Ep 1880 | steps 940000 | t 2035s | total 43.12 | by: A=16.2 B=17.3 C= 3.1 D= 6.5 | for: A=14.4 B=11.9 C=10.4 D= 6.4 | rew: A=126.5 B=115.1 C=107.0 D= 89.2
+Ep 1900 | steps 950000 | t 2057s | total 43.48 | by: A=15.1 B=17.6 C= 3.1 D= 7.6 | for: A=14.2 B=11.7 C=10.1 D= 7.6 | rew: A=125.5 B=113.7 C=106.0 D= 95.5
+Ep 1920 | steps 960000 | t 2078s | total 44.01 | by: A=17.6 B=16.4 C= 3.8 D= 6.2 | for: A=14.8 B=11.2 C=11.9 D= 6.1 | rew: A=129.0 B=112.4 C=115.4 D= 88.9
+Ep 1940 | steps 970000 | t 2100s | total 43.63 | by: A=21.7 B=12.6 C= 3.7 D= 5.6 | for: A=15.4 B= 8.8 C=13.8 D= 5.6 | rew: A=131.8 B=101.0 C=123.9 D= 85.6
+Ep 1960 | steps 980000 | t 2122s | total 44.49 | by: A=19.5 B=15.8 C= 2.8 D= 6.4 | for: A=15.7 B= 9.8 C=12.7 D= 6.2 | rew: A=133.8 B=106.6 C=120.8 D= 89.5
+Ep 1980 | steps 990000 | t 2144s | total 42.91 | by: A=15.6 B=16.9 C= 2.4 D= 8.0 | for: A=14.5 B=10.3 C=10.5 D= 7.6 | rew: A=126.6 B=106.4 C=107.6 D= 93.9
+Ep 2000 | steps 1000000 | t 2166s | total 43.16 | by: A=15.3 B=17.2 C= 2.8 D= 7.9 | for: A=14.3 B=10.8 C=10.7 D= 7.4 | rew: A=125.2 B=108.5 C=108.7 D= 94.3
+Saved policy for agent A to sweep_results\alpha_040\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_040\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_040\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_040\policy_D.zip
+
+Completed alpha=0.40. Total sweep time so far: 180.4 min
+
+======================================================================
+Sweep run 6/11: shared_alpha = 0.50
+======================================================================
+Training with shared_alpha = 0.50 (self share: 50%, shared: 50%), shaping = True
+Event logs will be written to sweep_results\alpha_050/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.19 | by: A= 2.2 B= 1.9 C= 2.4 D= 1.7 | for: A= 2.0 B= 2.2 C= 1.9 D= 2.0 | rew: A= 20.5 B= 20.9 C= 20.1 D= 21.1
+Ep   40 | steps  20000 | t   42s | total 11.30 | by: A= 1.9 B= 3.3 C= 4.0 D= 2.1 | for: A= 1.8 B= 3.1 C= 4.0 D= 2.4 | rew: A= 25.5 B= 30.1 C= 32.1 D= 28.7
+Ep   60 | steps  30000 | t   64s | total 17.17 | by: A= 3.5 B= 5.0 C= 6.1 D= 2.6 | for: A= 3.4 B= 4.9 C= 6.2 D= 2.7 | rew: A= 42.4 B= 46.6 C= 51.0 D= 41.1
+Ep   80 | steps  40000 | t   86s | total 21.03 | by: A= 4.4 B= 6.3 C= 6.0 D= 4.4 | for: A= 4.2 B= 6.2 C= 6.0 D= 4.6 | rew: A= 53.5 B= 57.8 C= 58.0 D= 53.8
+Ep  100 | steps  50000 | t  107s | total 25.38 | by: A= 3.9 B= 7.3 C= 8.4 D= 5.7 | for: A= 3.6 B= 7.4 C= 8.6 D= 5.8 | rew: A= 60.8 B= 69.0 C= 73.4 D= 65.1
+Ep  120 | steps  60000 | t  129s | total 27.16 | by: A= 5.4 B= 5.5 C= 8.7 D= 7.6 | for: A= 5.1 B= 5.7 C= 8.9 D= 7.6 | rew: A= 68.5 B= 66.3 C= 78.0 D= 74.7
+Ep  140 | steps  70000 | t  151s | total 29.49 | by: A= 6.7 B= 3.4 C=11.1 D= 8.3 | for: A= 6.5 B= 3.5 C=11.2 D= 8.2 | rew: A= 76.6 B= 63.5 C= 89.3 D= 80.1
+Ep  160 | steps  80000 | t  173s | total 30.52 | by: A= 6.8 B= 4.2 C=12.2 D= 7.2 | for: A= 6.7 B= 4.3 C=12.3 D= 7.2 | rew: A= 78.8 B= 67.4 C= 94.7 D= 77.5
+Ep  180 | steps  90000 | t  193s | total 32.02 | by: A= 6.8 B= 3.1 C=11.9 D=10.3 | for: A= 6.7 B= 3.1 C=12.0 D=10.2 | rew: A= 81.4 B= 66.0 C= 95.2 D= 90.7
+Ep  200 | steps 100000 | t  215s | total 32.62 | by: A= 5.6 B= 4.2 C=10.2 D=12.5 | for: A= 5.6 B= 4.3 C=10.3 D=12.5 | rew: A= 76.7 B= 70.9 C= 90.7 D= 98.9
+Ep  220 | steps 110000 | t  237s | total 32.90 | by: A= 3.9 B= 7.8 C= 9.1 D=12.1 | for: A= 3.9 B= 7.8 C= 9.2 D=12.0 | rew: A= 70.9 B= 82.8 C= 86.9 D= 98.2
+Ep  240 | steps 120000 | t  259s | total 32.43 | by: A= 6.3 B= 6.7 C= 7.1 D=12.4 | for: A= 6.3 B= 6.8 C= 7.2 D=12.2 | rew: A= 77.9 B= 78.8 C= 79.1 D= 98.5
+Ep  260 | steps 130000 | t  281s | total 32.40 | by: A= 7.4 B= 6.2 C= 8.2 D=10.6 | for: A= 7.4 B= 6.2 C= 8.2 D=10.6 | rew: A= 82.1 B= 76.3 C= 82.8 D= 93.3
+Ep  280 | steps 140000 | t  303s | total 32.99 | by: A= 5.5 B= 8.7 C= 8.0 D=10.8 | for: A= 5.5 B= 8.7 C= 8.0 D=10.8 | rew: A= 76.0 B= 86.0 C= 83.5 D= 94.9
+Ep  300 | steps 150000 | t  325s | total 33.19 | by: A= 5.0 B= 7.0 C= 7.1 D=14.2 | for: A= 4.9 B= 7.0 C= 7.1 D=14.2 | rew: A= 74.1 B= 80.4 C= 80.6 D=105.8
+Ep  320 | steps 160000 | t  347s | total 32.78 | by: A= 6.4 B= 7.4 C= 7.0 D=12.0 | for: A= 6.3 B= 7.5 C= 7.1 D=11.9 | rew: A= 79.3 B= 81.5 C= 80.1 D= 97.8
+Ep  340 | steps 170000 | t  368s | total 33.40 | by: A= 6.4 B= 9.4 C= 6.1 D=11.5 | for: A= 6.4 B= 9.4 C= 6.1 D=11.5 | rew: A= 81.5 B= 89.3 C= 77.6 D= 97.4
+Ep  360 | steps 180000 | t  388s | total 33.66 | by: A= 6.5 B= 7.4 C= 7.8 D=12.0 | for: A= 6.4 B= 7.4 C= 7.9 D=12.0 | rew: A= 82.0 B= 82.5 C= 84.1 D= 99.0
+Ep  380 | steps 190000 | t  410s | total 32.86 | by: A= 6.0 B= 7.5 C= 8.2 D=11.2 | for: A= 5.9 B= 7.5 C= 8.3 D=11.2 | rew: A= 79.1 B= 81.3 C= 83.7 D= 95.8
+Ep  400 | steps 200000 | t  432s | total 33.70 | by: A= 7.1 B= 9.2 C= 7.2 D=10.2 | for: A= 7.1 B= 9.2 C= 7.2 D=10.2 | rew: A= 84.0 B= 88.6 C= 81.4 D= 93.0
+Ep  420 | steps 210000 | t  454s | total 33.57 | by: A= 7.7 B= 6.6 C= 7.8 D=11.4 | for: A= 7.7 B= 6.6 C= 7.8 D=11.4 | rew: A= 85.1 B= 80.1 C= 83.4 D= 97.0
+Ep  440 | steps 220000 | t  476s | total 33.47 | by: A= 5.7 B= 7.4 C= 9.7 D=10.7 | for: A= 5.6 B= 7.4 C= 9.7 D=10.8 | rew: A= 78.2 B= 82.3 C= 90.1 D= 94.2
+Ep  460 | steps 230000 | t  498s | total 34.37 | by: A= 9.3 B= 5.2 C= 9.0 D=10.9 | for: A= 9.3 B= 5.2 C= 9.0 D=10.9 | rew: A= 91.1 B= 76.8 C= 89.3 D= 96.2
+Ep  480 | steps 240000 | t  520s | total 34.50 | by: A=11.0 B= 4.9 C= 7.7 D=10.9 | for: A=11.0 B= 4.9 C= 7.8 D=10.9 | rew: A= 98.0 B= 75.3 C= 85.4 D= 96.3
+Ep  500 | steps 250000 | t  542s | total 34.01 | by: A=11.8 B= 3.3 C= 7.9 D=11.0 | for: A=11.8 B= 3.4 C= 7.9 D=10.9 | rew: A= 99.2 B= 69.1 C= 85.0 D= 95.3
+Ep  520 | steps 260000 | t  562s | total 34.42 | by: A= 9.0 B= 5.9 C= 7.9 D=11.6 | for: A= 9.0 B= 5.9 C= 7.9 D=11.6 | rew: A= 93.1 B= 78.7 C= 86.0 D= 99.1
+Ep  540 | steps 270000 | t  584s | total 35.16 | by: A= 8.8 B= 3.9 C= 8.4 D=14.1 | for: A= 8.8 B= 4.0 C= 8.4 D=14.0 | rew: A= 93.2 B= 73.6 C= 88.6 D=108.4
+Ep  560 | steps 280000 | t  606s | total 34.95 | by: A= 9.2 B= 3.8 C= 9.6 D=12.3 | for: A= 9.2 B= 3.9 C= 9.7 D=12.3 | rew: A= 94.7 B= 72.6 C= 92.5 D=102.4
+Ep  580 | steps 290000 | t  628s | total 34.80 | by: A= 9.9 B= 3.7 C= 9.5 D=11.7 | for: A= 9.8 B= 3.7 C= 9.5 D=11.7 | rew: A= 95.1 B= 72.2 C= 91.8 D= 99.8
+Ep  600 | steps 300000 | t  649s | total 34.93 | by: A=10.1 B= 5.1 C= 9.6 D=10.1 | for: A=10.1 B= 5.1 C= 9.6 D=10.1 | rew: A= 96.9 B= 77.2 C= 92.3 D= 94.8
+Ep  620 | steps 310000 | t  671s | total 35.31 | by: A= 8.5 B= 5.8 C= 9.2 D=11.8 | for: A= 8.5 B= 5.7 C= 9.2 D=11.8 | rew: A= 91.5 B= 80.5 C= 91.5 D=100.9
+Ep  640 | steps 320000 | t  693s | total 34.71 | by: A= 7.1 B= 4.7 C= 9.7 D=13.2 | for: A= 7.1 B= 4.8 C= 9.7 D=13.2 | rew: A= 86.1 B= 75.5 C= 92.3 D=105.3
+Ep  660 | steps 330000 | t  715s | total 34.56 | by: A=11.4 B= 4.1 C= 5.0 D=14.1 | for: A=11.4 B= 4.0 C= 5.0 D=14.2 | rew: A= 99.0 B= 72.8 C= 75.7 D=107.7
+Ep  680 | steps 340000 | t  737s | total 35.24 | by: A=10.9 B= 5.5 C= 8.0 D=10.8 | for: A=10.9 B= 5.5 C= 8.0 D=10.8 | rew: A= 98.3 B= 79.6 C= 87.3 D= 96.9
+Ep  700 | steps 350000 | t  757s | total 34.86 | by: A=10.0 B= 5.9 C= 7.1 D=11.8 | for: A=10.0 B= 5.9 C= 7.1 D=11.8 | rew: A= 95.5 B= 80.9 C= 84.2 D= 99.7
+Ep  720 | steps 360000 | t  779s | total 34.72 | by: A=12.5 B= 7.4 C= 6.6 D= 8.1 | for: A=12.6 B= 7.4 C= 6.6 D= 8.2 | rew: A=104.2 B= 85.8 C= 81.9 D= 87.5
+Ep  740 | steps 370000 | t  801s | total 35.16 | by: A=11.2 B= 6.6 C= 8.2 D= 9.2 | for: A=11.2 B= 6.6 C= 8.2 D= 9.2 | rew: A=100.0 B= 83.2 C= 87.7 D= 92.2
+Ep  760 | steps 380000 | t  823s | total 35.38 | by: A=12.3 B= 5.1 C= 6.5 D=11.5 | for: A=12.3 B= 5.1 C= 6.5 D=11.5 | rew: A=103.2 B= 78.2 C= 82.7 D=100.0
+Ep  780 | steps 390000 | t  845s | total 35.71 | by: A=11.4 B= 6.4 C= 6.3 D=11.6 | for: A=11.4 B= 6.4 C= 6.4 D=11.6 | rew: A=100.9 B= 83.0 C= 82.7 D=100.4
+Ep  800 | steps 400000 | t  867s | total 35.89 | by: A=11.6 B= 6.3 C= 5.3 D=12.7 | for: A=11.6 B= 6.3 C= 5.4 D=12.7 | rew: A=102.6 B= 82.6 C= 79.0 D=104.7
+Ep  820 | steps 410000 | t  888s | total 35.65 | by: A=10.7 B= 5.2 C= 8.4 D=11.4 | for: A=10.6 B= 5.2 C= 8.4 D=11.4 | rew: A= 99.3 B= 78.8 C= 89.1 D=100.2
+Ep  840 | steps 420000 | t  910s | total 34.91 | by: A= 8.2 B= 6.0 C= 9.0 D=11.6 | for: A= 8.2 B= 6.0 C= 9.1 D=11.6 | rew: A= 90.2 B= 80.3 C= 90.6 D= 99.2
+Ep  860 | steps 430000 | t  930s | total 34.52 | by: A= 6.7 B= 7.1 C= 9.0 D=11.7 | for: A= 6.7 B= 7.2 C= 9.0 D=11.6 | rew: A= 84.8 B= 83.6 C= 89.9 D= 99.4
+Ep  880 | steps 440000 | t  952s | total 34.72 | by: A= 8.9 B= 5.3 C= 8.4 D=12.1 | for: A= 8.9 B= 5.3 C= 8.3 D=12.1 | rew: A= 91.5 B= 77.7 C= 88.0 D=100.9
+Ep  900 | steps 450000 | t  974s | total 35.33 | by: A= 8.3 B= 6.8 C= 8.7 D=11.5 | for: A= 8.2 B= 6.9 C= 8.7 D=11.5 | rew: A= 90.5 B= 84.3 C= 89.7 D= 99.7
+Ep  920 | steps 460000 | t  996s | total 34.50 | by: A=10.5 B= 6.7 C= 6.8 D=10.5 | for: A=10.4 B= 6.7 C= 6.9 D=10.5 | rew: A= 97.4 B= 82.3 C= 81.8 D= 95.9
+Ep  940 | steps 470000 | t 1018s | total 33.98 | by: A= 8.9 B= 9.9 C= 6.9 D= 8.3 | for: A= 8.9 B= 9.9 C= 6.9 D= 8.3 | rew: A= 91.7 B= 92.7 C= 81.6 D= 87.5
+Ep  960 | steps 480000 | t 1039s | total 33.57 | by: A=10.4 B= 8.8 C= 5.3 D= 9.1 | for: A=10.4 B= 8.8 C= 5.3 D= 9.1 | rew: A= 94.4 B= 88.3 C= 75.5 D= 88.5
+Ep  980 | steps 490000 | t 1061s | total 34.70 | by: A=10.0 B= 6.5 C= 8.3 D= 9.9 | for: A=10.0 B= 6.5 C= 8.3 D= 9.9 | rew: A= 94.7 B= 81.9 C= 87.3 D= 93.6
+Ep 1000 | steps 500000 | t 1083s | total 35.26 | by: A=10.4 B= 6.3 C= 7.0 D=11.7 | for: A=10.4 B= 6.2 C= 7.0 D=11.7 | rew: A= 96.4 B= 81.9 C= 83.9 D=100.4
+Ep 1020 | steps 510000 | t 1105s | total 35.12 | by: A=10.9 B= 5.8 C= 6.6 D=11.9 | for: A=10.9 B= 5.8 C= 6.6 D=11.9 | rew: A= 97.5 B= 79.9 C= 82.2 D=100.5
+Ep 1040 | steps 520000 | t 1125s | total 35.05 | by: A=12.0 B= 4.8 C= 9.0 D= 9.3 | for: A=12.0 B= 4.7 C= 9.0 D= 9.3 | rew: A=101.8 B= 76.1 C= 89.8 D= 91.8
+Ep 1060 | steps 530000 | t 1147s | total 34.45 | by: A=11.3 B= 6.3 C= 8.7 D= 8.2 | for: A=11.3 B= 6.3 C= 8.7 D= 8.1 | rew: A= 98.7 B= 80.4 C= 88.4 D= 87.4
+Ep 1080 | steps 540000 | t 1168s | total 34.84 | by: A= 9.8 B= 7.2 C=11.0 D= 7.0 | for: A= 9.8 B= 7.2 C=11.0 D= 7.0 | rew: A= 95.7 B= 83.7 C= 95.9 D= 84.1
+Ep 1100 | steps 550000 | t 1190s | total 35.64 | by: A=10.7 B= 5.7 C=10.0 D= 9.1 | for: A=10.7 B= 5.7 C=10.0 D= 9.1 | rew: A= 99.1 B= 80.4 C= 94.3 D= 92.7
+Ep 1120 | steps 560000 | t 1212s | total 36.18 | by: A=10.7 B= 6.6 C=10.9 D= 7.9 | for: A=10.7 B= 6.6 C=10.9 D= 7.9 | rew: A=100.8 B= 84.4 C= 98.3 D= 89.8
+Ep 1140 | steps 570000 | t 1234s | total 36.00 | by: A= 9.3 B= 7.1 C= 8.3 D=11.3 | for: A= 9.3 B= 7.1 C= 8.3 D=11.3 | rew: A= 95.4 B= 85.5 C= 89.3 D=100.7
+Ep 1160 | steps 580000 | t 1256s | total 36.31 | by: A= 6.7 B= 8.1 C= 6.5 D=15.0 | for: A= 6.7 B= 8.1 C= 6.5 D=15.0 | rew: A= 86.3 B= 89.5 C= 83.8 D=113.9
+Ep 1180 | steps 590000 | t 1277s | total 35.80 | by: A=10.1 B= 6.6 C= 4.7 D=14.4 | for: A=10.1 B= 6.6 C= 4.7 D=14.4 | rew: A= 96.4 B= 83.7 C= 76.7 D=110.4
+Ep 1200 | steps 600000 | t 1297s | total 35.24 | by: A=10.9 B= 6.7 C= 5.4 D=12.2 | for: A=10.9 B= 6.7 C= 5.4 D=12.2 | rew: A= 98.3 B= 83.3 C= 78.6 D=103.0
+Ep 1220 | steps 610000 | t 1319s | total 35.04 | by: A=12.7 B= 5.9 C= 7.3 D= 9.1 | for: A=12.8 B= 5.9 C= 7.2 D= 9.1 | rew: A=104.5 B= 80.2 C= 84.7 D= 91.5
+Ep 1240 | steps 620000 | t 1341s | total 36.03 | by: A=12.8 B= 6.0 C= 7.4 D= 9.8 | for: A=12.8 B= 6.0 C= 7.4 D= 9.8 | rew: A=106.7 B= 82.9 C= 87.3 D= 94.8
+Ep 1260 | steps 630000 | t 1363s | total 34.87 | by: A=11.2 B= 8.5 C= 6.6 D= 8.6 | for: A=11.2 B= 8.4 C= 6.6 D= 8.6 | rew: A= 99.5 B= 89.8 C= 82.7 D= 89.8
+Ep 1280 | steps 640000 | t 1384s | total 35.59 | by: A=10.4 B= 8.7 C= 8.4 D= 8.0 | for: A=10.4 B= 8.7 C= 8.4 D= 8.1 | rew: A= 98.3 B= 91.3 C= 89.4 D= 88.6
+Ep 1300 | steps 650000 | t 1406s | total 35.46 | by: A= 9.9 B=10.5 C= 5.9 D= 9.2 | for: A= 9.8 B=10.5 C= 5.9 D= 9.2 | rew: A= 96.8 B= 97.3 C= 81.5 D= 92.5
+Ep 1320 | steps 660000 | t 1428s | total 35.81 | by: A=10.3 B= 7.6 C= 6.4 D=11.6 | for: A=10.2 B= 7.6 C= 6.5 D=11.6 | rew: A= 97.9 B= 87.3 C= 84.2 D=101.6
+Ep 1340 | steps 670000 | t 1450s | total 36.05 | by: A= 6.4 B= 8.2 C= 8.3 D=13.1 | for: A= 6.3 B= 8.2 C= 8.4 D=13.1 | rew: A= 85.9 B= 89.7 C= 91.0 D=107.4
+Ep 1360 | steps 680000 | t 1472s | total 36.37 | by: A= 8.4 B= 7.8 C= 7.4 D=12.7 | for: A= 8.4 B= 7.8 C= 7.5 D=12.7 | rew: A= 92.9 B= 88.8 C= 88.8 D=106.9
+Ep 1380 | steps 690000 | t 1492s | total 36.00 | by: A= 7.6 B= 7.8 C= 9.7 D=10.9 | for: A= 7.6 B= 7.9 C= 9.6 D=10.9 | rew: A= 89.0 B= 88.0 C= 95.9 D= 99.7
+Ep 1400 | steps 700000 | t 1514s | total 36.22 | by: A= 6.9 B= 9.8 C=11.0 D= 8.5 | for: A= 6.9 B= 9.8 C=10.9 D= 8.5 | rew: A= 86.3 B= 95.1 C= 99.7 D= 91.7
+Ep 1420 | steps 710000 | t 1536s | total 36.24 | by: A= 7.7 B= 8.2 C=11.9 D= 8.3 | for: A= 7.7 B= 8.3 C=11.9 D= 8.3 | rew: A= 89.7 B= 90.0 C=102.8 D= 91.1
+Ep 1440 | steps 720000 | t 1558s | total 36.54 | by: A= 8.1 B= 8.2 C= 8.0 D=12.2 | for: A= 8.1 B= 8.2 C= 8.0 D=12.2 | rew: A= 92.7 B= 90.8 C= 89.9 D=104.4
+Ep 1460 | steps 730000 | t 1580s | total 36.32 | by: A= 9.3 B= 6.5 C=11.3 D= 9.1 | for: A= 9.3 B= 6.5 C=11.3 D= 9.1 | rew: A= 96.0 B= 84.2 C=100.7 D= 94.0
+Ep 1480 | steps 740000 | t 1602s | total 36.51 | by: A=10.7 B= 5.2 C= 9.5 D=11.1 | for: A=10.7 B= 5.2 C= 9.5 D=11.1 | rew: A=100.5 B= 79.9 C= 95.0 D=100.4
+Ep 1500 | steps 750000 | t 1624s | total 36.57 | by: A=10.9 B= 6.5 C= 8.8 D=10.3 | for: A=10.9 B= 6.5 C= 8.8 D=10.3 | rew: A=102.2 B= 84.2 C= 92.4 D= 98.0
+Ep 1520 | steps 760000 | t 1645s | total 36.64 | by: A= 9.4 B= 4.1 C= 9.6 D=13.6 | for: A= 9.3 B= 4.1 C= 9.6 D=13.6 | rew: A= 96.2 B= 75.9 C= 95.1 D=109.6
+Ep 1540 | steps 770000 | t 1665s | total 36.57 | by: A=11.5 B= 5.3 C= 8.6 D=11.2 | for: A=11.5 B= 5.3 C= 8.6 D=11.2 | rew: A=105.1 B= 79.6 C= 92.3 D=101.0
+Ep 1560 | steps 780000 | t 1687s | total 36.82 | by: A=12.3 B= 5.3 C= 9.5 D= 9.7 | for: A=12.3 B= 5.3 C= 9.5 D= 9.7 | rew: A=109.4 B= 80.3 C= 95.7 D= 96.2
+Ep 1580 | steps 790000 | t 1709s | total 36.74 | by: A=11.4 B= 6.1 C= 8.1 D=11.0 | for: A=11.4 B= 6.2 C= 8.2 D=11.0 | rew: A=104.9 B= 83.4 C= 91.1 D=101.1
+Ep 1600 | steps 800000 | t 1731s | total 36.34 | by: A=11.2 B= 6.1 C=10.2 D= 8.8 | for: A=11.2 B= 6.1 C=10.2 D= 8.8 | rew: A=103.7 B= 82.9 C= 97.4 D= 92.6
+Ep 1620 | steps 810000 | t 1753s | total 36.70 | by: A=11.6 B= 8.6 C= 8.2 D= 8.3 | for: A=11.6 B= 8.5 C= 8.2 D= 8.4 | rew: A=104.5 B= 91.7 C= 91.2 D= 92.0
+Ep 1640 | steps 820000 | t 1774s | total 36.27 | by: A=11.3 B= 5.7 C=11.1 D= 8.2 | for: A=11.3 B= 5.7 C=11.0 D= 8.2 | rew: A=101.5 B= 81.4 C= 99.8 D= 90.8
+Ep 1660 | steps 830000 | t 1796s | total 36.58 | by: A=13.0 B= 5.5 C=11.0 D= 7.2 | for: A=13.0 B= 5.4 C=10.9 D= 7.2 | rew: A=108.4 B= 80.7 C= 99.7 D= 88.3
+Ep 1680 | steps 840000 | t 1818s | total 35.32 | by: A=10.5 B= 8.3 C=10.0 D= 6.6 | for: A=10.5 B= 8.2 C=10.0 D= 6.5 | rew: A=100.5 B= 87.8 C= 94.9 D= 83.9
+Ep 1700 | steps 850000 | t 1839s | total 34.68 | by: A=10.4 B=10.5 C= 7.0 D= 6.8 | for: A=10.4 B=10.5 C= 7.0 D= 6.8 | rew: A=100.2 B= 94.0 C= 83.7 D= 84.2
+Ep 1720 | steps 860000 | t 1859s | total 35.52 | by: A= 9.1 B= 7.7 C= 9.0 D= 9.8 | for: A= 9.1 B= 7.7 C= 9.0 D= 9.7 | rew: A= 94.9 B= 86.5 C= 91.2 D= 95.1
+Ep 1740 | steps 870000 | t 1880s | total 35.63 | by: A=10.1 B= 5.6 C= 9.7 D=10.2 | for: A=10.1 B= 5.6 C= 9.7 D=10.2 | rew: A= 97.5 B= 79.4 C= 94.3 D= 96.6
+Ep 1760 | steps 880000 | t 1902s | total 33.66 | by: A=11.0 B= 4.6 C= 7.8 D=10.3 | for: A=11.1 B= 4.6 C= 7.8 D=10.3 | rew: A= 98.4 B= 73.4 C= 84.2 D= 93.6
+Ep 1780 | steps 890000 | t 1923s | total 33.71 | by: A=10.8 B= 6.0 C= 6.3 D=10.7 | for: A=10.8 B= 5.9 C= 6.2 D=10.8 | rew: A= 98.0 B= 78.2 C= 79.3 D= 96.6
+Ep 1800 | steps 900000 | t 1945s | total 34.06 | by: A= 8.6 B= 7.3 C= 7.9 D=10.3 | for: A= 8.6 B= 7.3 C= 7.9 D=10.3 | rew: A= 95.9 B= 83.2 C= 85.3 D= 96.8
+Ep 1820 | steps 910000 | t 1966s | total 34.41 | by: A=10.6 B= 8.9 C= 6.1 D= 8.8 | for: A=10.6 B= 8.9 C= 6.1 D= 8.8 | rew: A=100.6 B= 89.7 C= 80.3 D= 91.0
+Ep 1840 | steps 920000 | t 1988s | total 34.59 | by: A=12.5 B= 6.8 C= 4.4 D=10.9 | for: A=12.5 B= 6.7 C= 4.4 D=10.9 | rew: A=106.4 B= 82.0 C= 74.7 D= 97.7
+Ep 1860 | steps 930000 | t 2010s | total 34.58 | by: A=11.3 B= 7.1 C= 5.8 D=10.4 | for: A=11.3 B= 7.1 C= 5.8 D=10.4 | rew: A=104.4 B= 83.4 C= 79.4 D= 95.6
+Ep 1880 | steps 940000 | t 2029s | total 34.72 | by: A= 9.4 B= 8.8 C= 7.6 D= 8.9 | for: A= 9.5 B= 8.8 C= 7.6 D= 8.9 | rew: A= 98.8 B= 89.0 C= 85.7 D= 91.3
+Ep 1900 | steps 950000 | t 2051s | total 35.10 | by: A= 9.4 B= 9.0 C= 7.4 D= 9.2 | for: A= 9.5 B= 9.0 C= 7.4 D= 9.2 | rew: A= 98.0 B= 90.7 C= 86.2 D= 92.7
+Ep 1920 | steps 960000 | t 2073s | total 35.62 | by: A=10.0 B= 8.1 C= 6.0 D=11.5 | for: A=10.0 B= 8.0 C= 6.0 D=11.6 | rew: A= 99.3 B= 89.0 C= 81.5 D=100.7
+Ep 1940 | steps 970000 | t 2095s | total 35.40 | by: A=10.4 B= 8.3 C= 7.7 D= 9.0 | for: A=10.4 B= 8.3 C= 7.7 D= 9.1 | rew: A= 98.5 B= 89.1 C= 86.6 D= 91.7
+Ep 1960 | steps 980000 | t 2116s | total 35.50 | by: A= 7.8 B=11.1 C= 8.8 D= 7.8 | for: A= 7.8 B=11.1 C= 8.8 D= 7.8 | rew: A= 89.7 B= 98.4 C= 90.6 D= 87.1
+Ep 1980 | steps 990000 | t 2138s | total 35.56 | by: A=12.5 B= 8.4 C= 7.8 D= 6.9 | for: A=12.5 B= 8.4 C= 7.8 D= 6.9 | rew: A=104.6 B= 89.4 C= 86.7 D= 84.1
+Ep 2000 | steps 1000000 | t 2160s | total 34.74 | by: A=11.2 B= 7.7 C= 8.1 D= 7.7 | for: A=11.3 B= 7.7 C= 8.0 D= 7.7 | rew: A= 99.2 B= 85.6 C= 86.2 D= 85.5
+Saved policy for agent A to sweep_results\alpha_050\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_050\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_050\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_050\policy_D.zip
+
+Completed alpha=0.50. Total sweep time so far: 216.4 min
+
+======================================================================
+Sweep run 7/11: shared_alpha = 0.60
+======================================================================
+Training with shared_alpha = 0.60 (self share: 40%, shared: 60%), shaping = True
+Event logs will be written to sweep_results\alpha_060/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   19s | total  7.25 | by: A= 1.6 B= 1.6 C= 2.1 D= 1.9 | for: A= 1.3 B= 1.8 C= 1.8 D= 2.4 | rew: A= 17.4 B= 18.2 C= 17.1 D= 19.6
+Ep   40 | steps  20000 | t   41s | total 12.41 | by: A= 2.1 B= 3.2 C= 4.0 D= 3.1 | for: A= 2.2 B= 2.7 C= 4.0 D= 3.5 | rew: A= 32.0 B= 30.1 C= 33.5 D= 34.0
+Ep   60 | steps  30000 | t   63s | total 16.73 | by: A= 3.7 B= 4.4 C= 4.5 D= 4.1 | for: A= 3.4 B= 4.0 C= 4.8 D= 4.6 | rew: A= 42.8 B= 43.7 C= 44.5 D= 44.4
+Ep   80 | steps  40000 | t   84s | total 20.78 | by: A= 3.6 B= 5.5 C= 5.5 D= 6.1 | for: A= 3.6 B= 5.1 C= 5.8 D= 6.2 | rew: A= 52.3 B= 54.4 C= 54.8 D= 56.2
+Ep  100 | steps  50000 | t  106s | total 24.28 | by: A= 4.4 B= 5.8 C= 5.2 D= 8.8 | for: A= 4.5 B= 5.5 C= 5.4 D= 8.9 | rew: A= 61.6 B= 62.3 C= 61.1 D= 69.9
+Ep  120 | steps  60000 | t  128s | total 26.12 | by: A= 4.7 B= 6.6 C= 7.0 D= 7.8 | for: A= 4.6 B= 6.5 C= 7.2 D= 7.8 | rew: A= 67.4 B= 68.3 C= 68.2 D= 72.6
+Ep  140 | steps  70000 | t  149s | total 28.62 | by: A= 6.4 B= 6.3 C= 6.3 D= 9.7 | for: A= 6.4 B= 6.1 C= 6.4 D= 9.7 | rew: A= 74.8 B= 73.0 C= 71.3 D= 80.5
+Ep  160 | steps  80000 | t  171s | total 28.86 | by: A= 5.3 B= 6.8 C= 6.9 D=10.0 | for: A= 5.8 B= 6.2 C= 7.0 D= 9.9 | rew: A= 73.5 B= 73.1 C= 73.6 D= 80.6
+Ep  180 | steps  90000 | t  191s | total 30.49 | by: A= 7.2 B= 6.0 C= 6.8 D=10.5 | for: A= 7.3 B= 5.7 C= 7.0 D=10.5 | rew: A= 79.3 B= 74.6 C= 76.6 D= 84.9
+Ep  200 | steps 100000 | t  212s | total 31.74 | by: A= 5.7 B= 6.9 C=10.2 D= 9.0 | for: A= 5.5 B= 6.8 C=10.2 D= 9.2 | rew: A= 77.6 B= 79.2 C= 86.1 D= 84.7
+Ep  220 | steps 110000 | t  234s | total 32.37 | by: A= 5.2 B= 6.5 C= 9.9 D=10.8 | for: A= 5.2 B= 6.4 C= 9.9 D=10.8 | rew: A= 78.6 B= 79.9 C= 86.6 D= 89.5
+Ep  240 | steps 120000 | t  256s | total 32.04 | by: A= 4.6 B= 6.5 C= 9.9 D=11.1 | for: A= 4.5 B= 6.5 C=10.0 D=11.0 | rew: A= 76.9 B= 80.0 C= 86.4 D= 89.7
+Ep  260 | steps 130000 | t  277s | total 32.94 | by: A= 4.1 B= 7.1 C=10.7 D=11.1 | for: A= 4.0 B= 7.1 C=10.6 D=11.2 | rew: A= 77.4 B= 82.5 C= 89.4 D= 91.5
+Ep  280 | steps 140000 | t  299s | total 33.28 | by: A= 5.3 B= 7.4 C=10.8 D= 9.7 | for: A= 5.1 B= 7.4 C=10.8 D= 9.9 | rew: A= 79.6 B= 83.6 C= 90.3 D= 89.2
+Ep  300 | steps 150000 | t  320s | total 33.50 | by: A= 4.2 B= 7.1 C=10.4 D=11.9 | for: A= 4.2 B= 7.0 C=10.3 D=11.9 | rew: A= 78.6 B= 83.4 C= 90.0 D= 93.7
+Ep  320 | steps 160000 | t  342s | total 32.79 | by: A= 6.1 B= 5.6 C= 9.6 D=11.4 | for: A= 5.9 B= 5.7 C= 9.7 D=11.5 | rew: A= 81.2 B= 79.6 C= 87.9 D= 91.6
+Ep  340 | steps 170000 | t  364s | total 32.82 | by: A= 6.7 B= 4.6 C=11.1 D=10.4 | for: A= 6.6 B= 4.6 C=11.1 D=10.4 | rew: A= 82.0 B= 77.6 C= 90.7 D= 89.5
+Ep  360 | steps 180000 | t  383s | total 32.51 | by: A= 7.7 B= 6.4 C= 7.9 D=10.5 | for: A= 7.5 B= 6.4 C= 7.9 D=10.7 | rew: A= 82.7 B= 80.7 C= 83.1 D= 89.4
+Ep  380 | steps 190000 | t  405s | total 32.85 | by: A= 7.8 B= 7.7 C= 8.0 D= 9.3 | for: A= 7.7 B= 7.7 C= 8.1 D= 9.4 | rew: A= 84.0 B= 83.8 C= 84.1 D= 86.9
+Ep  400 | steps 200000 | t  427s | total 33.44 | by: A= 7.2 B= 8.9 C= 8.0 D= 9.4 | for: A= 7.1 B= 8.9 C= 8.0 D= 9.4 | rew: A= 84.0 B= 87.4 C= 85.1 D= 87.6
+Ep  420 | steps 210000 | t  448s | total 33.69 | by: A=10.3 B= 6.8 C= 8.1 D= 8.5 | for: A=10.3 B= 6.7 C= 8.1 D= 8.6 | rew: A= 90.8 B= 83.3 C= 85.8 D= 86.8
+Ep  440 | steps 220000 | t  470s | total 33.66 | by: A= 8.7 B= 6.6 C= 8.8 D= 9.5 | for: A= 8.7 B= 6.5 C= 8.9 D= 9.5 | rew: A= 87.9 B= 82.3 C= 87.2 D= 88.9
+Ep  460 | steps 230000 | t  492s | total 34.21 | by: A= 7.5 B= 4.5 C= 9.9 D=12.4 | for: A= 7.6 B= 4.5 C= 9.9 D=12.3 | rew: A= 86.7 B= 79.5 C= 90.6 D= 96.1
+Ep  480 | steps 240000 | t  513s | total 33.61 | by: A=10.6 B= 6.1 C= 8.3 D= 8.7 | for: A=10.6 B= 6.1 C= 8.2 D= 8.7 | rew: A= 91.6 B= 81.3 C= 86.5 D= 86.8
+Ep  500 | steps 250000 | t  535s | total 33.27 | by: A= 7.9 B= 6.4 C= 9.9 D= 9.1 | for: A= 8.0 B= 6.3 C= 9.9 D= 9.1 | rew: A= 85.9 B= 81.1 C= 89.4 D= 86.7
+Ep  520 | steps 260000 | t  555s | total 33.67 | by: A= 7.3 B= 6.7 C= 8.7 D=11.0 | for: A= 7.3 B= 6.7 C= 8.7 D=11.0 | rew: A= 84.8 B= 82.7 C= 86.9 D= 92.0
+Ep  540 | steps 270000 | t  576s | total 33.93 | by: A= 6.2 B= 6.1 C= 9.6 D=12.0 | for: A= 6.2 B= 6.1 C= 9.6 D=12.0 | rew: A= 82.9 B= 82.3 C= 89.3 D= 94.8
+Ep  560 | steps 280000 | t  598s | total 34.68 | by: A=10.9 B= 5.2 C= 8.5 D=10.1 | for: A=10.9 B= 5.2 C= 8.5 D=10.1 | rew: A= 94.0 B= 81.7 C= 88.5 D= 92.2
+Ep  580 | steps 290000 | t  620s | total 32.14 | by: A= 9.6 B= 7.6 C= 7.0 D= 8.0 | for: A= 9.6 B= 7.5 C= 7.0 D= 8.0 | rew: A= 86.6 B= 81.5 C= 80.2 D= 82.3
+Ep  600 | steps 300000 | t  641s | total 33.64 | by: A=12.3 B= 7.0 C= 7.4 D= 7.0 | for: A=12.3 B= 7.0 C= 7.4 D= 7.0 | rew: A= 94.6 B= 82.9 C= 84.1 D= 83.1
+Ep  620 | steps 310000 | t  663s | total 34.48 | by: A=10.4 B= 6.2 C= 7.9 D=10.0 | for: A=10.6 B= 6.0 C= 7.9 D=10.0 | rew: A= 92.7 B= 82.2 C= 86.3 D= 91.1
+Ep  640 | steps 320000 | t  685s | total 33.65 | by: A=10.2 B= 8.8 C= 6.7 D= 7.9 | for: A=10.3 B= 8.7 C= 6.7 D= 8.0 | rew: A= 90.5 B= 86.1 C= 82.4 D= 84.9
+Ep  660 | steps 330000 | t  706s | total 34.06 | by: A=10.9 B= 7.8 C= 5.7 D= 9.6 | for: A=10.9 B= 7.8 C= 5.7 D= 9.7 | rew: A= 93.5 B= 85.8 C= 81.5 D= 89.4
+Ep  680 | steps 340000 | t  728s | total 34.19 | by: A=10.7 B= 8.9 C= 5.9 D= 8.7 | for: A=10.7 B= 8.9 C= 5.9 D= 8.7 | rew: A= 93.2 B= 88.0 C= 81.6 D= 87.5
+Ep  700 | steps 350000 | t  748s | total 34.06 | by: A=10.7 B= 9.7 C= 5.7 D= 8.0 | for: A=10.6 B= 9.7 C= 5.7 D= 8.1 | rew: A= 93.3 B= 89.5 C= 81.1 D= 86.3
+Ep  720 | steps 360000 | t  770s | total 34.67 | by: A=10.3 B= 8.1 C= 5.1 D=11.2 | for: A=10.3 B= 8.1 C= 5.1 D=11.2 | rew: A= 93.0 B= 87.1 C= 80.9 D= 93.8
+Ep  740 | steps 370000 | t  791s | total 34.82 | by: A=12.2 B= 7.8 C= 4.4 D=10.4 | for: A=12.2 B= 7.8 C= 4.4 D=10.4 | rew: A= 97.4 B= 87.0 C= 80.1 D= 92.3
+Ep  760 | steps 380000 | t  813s | total 33.74 | by: A=11.6 B= 7.6 C= 7.4 D= 7.1 | for: A=11.6 B= 7.7 C= 7.4 D= 7.1 | rew: A= 94.1 B= 84.6 C= 84.7 D= 82.8
+Ep  780 | steps 390000 | t  834s | total 33.95 | by: A=12.0 B= 7.7 C= 7.7 D= 6.5 | for: A=12.0 B= 7.7 C= 7.7 D= 6.5 | rew: A= 95.9 B= 85.7 C= 85.9 D= 82.3
+Ep  800 | steps 400000 | t  856s | total 33.30 | by: A= 7.6 B=10.5 C= 7.7 D= 7.5 | for: A= 7.9 B=10.2 C= 7.7 D= 7.5 | rew: A= 85.9 B= 89.1 C= 84.7 D= 83.6
+Ep  820 | steps 410000 | t  878s | total 34.04 | by: A= 9.8 B= 9.3 C=10.1 D= 4.8 | for: A=10.3 B= 8.9 C=10.1 D= 4.8 | rew: A= 91.7 B= 87.7 C= 90.9 D= 78.8
+Ep  840 | steps 420000 | t  900s | total 34.13 | by: A= 8.2 B=10.9 C= 8.6 D= 6.5 | for: A= 8.8 B=10.3 C= 8.6 D= 6.5 | rew: A= 89.1 B= 91.1 C= 88.2 D= 83.0
+Ep  860 | steps 430000 | t  919s | total 34.37 | by: A=10.7 B= 9.3 C= 6.2 D= 8.1 | for: A=11.9 B= 8.1 C= 6.2 D= 8.2 | rew: A= 95.8 B= 86.5 C= 83.0 D= 87.1
+Ep  880 | steps 440000 | t  941s | total 34.09 | by: A=10.3 B= 8.3 C= 7.5 D= 8.0 | for: A=11.4 B= 7.2 C= 7.5 D= 8.0 | rew: A= 93.7 B= 84.1 C= 85.1 D= 86.0
+Ep  900 | steps 450000 | t  962s | total 34.33 | by: A= 8.1 B= 8.1 C=11.0 D= 7.1 | for: A= 9.2 B= 7.0 C=11.0 D= 7.1 | rew: A= 89.4 B= 83.8 C= 93.5 D= 84.7
+Ep  920 | steps 460000 | t  984s | total 34.69 | by: A= 9.6 B= 6.4 C=11.5 D= 7.2 | for: A=10.3 B= 5.6 C=11.5 D= 7.3 | rew: A= 92.6 B= 81.8 C= 95.1 D= 85.4
+Ep  940 | steps 470000 | t 1005s | total 34.52 | by: A=10.1 B= 4.7 C=12.4 D= 7.3 | for: A=10.5 B= 4.2 C=12.4 D= 7.3 | rew: A= 92.9 B= 79.0 C= 96.1 D= 85.5
+Ep  960 | steps 480000 | t 1027s | total 34.21 | by: A=10.3 B= 7.9 C= 9.2 D= 6.7 | for: A=10.7 B= 7.5 C= 9.2 D= 6.7 | rew: A= 92.3 B= 84.7 C= 89.0 D= 83.9
+Ep  980 | steps 490000 | t 1049s | total 33.73 | by: A= 7.7 B= 7.3 C=10.7 D= 8.0 | for: A= 8.0 B= 7.0 C=10.7 D= 8.0 | rew: A= 85.7 B= 82.6 C= 90.9 D= 85.5
+Ep 1000 | steps 500000 | t 1070s | total 34.13 | by: A= 9.0 B= 5.5 C= 9.0 D=10.6 | for: A= 9.3 B= 5.3 C= 9.0 D=10.6 | rew: A= 89.6 B= 80.5 C= 87.9 D= 91.5
+Ep 1020 | steps 510000 | t 1092s | total 33.44 | by: A= 9.6 B= 7.9 C= 7.3 D= 8.7 | for: A= 9.8 B= 7.7 C= 7.3 D= 8.7 | rew: A= 89.4 B= 84.0 C= 83.4 D= 85.8
+Ep 1040 | steps 520000 | t 1111s | total 33.95 | by: A=10.1 B= 6.4 C= 7.5 D=10.0 | for: A=10.2 B= 6.3 C= 7.5 D=10.0 | rew: A= 91.2 B= 82.7 C= 85.0 D= 90.0
+Ep 1060 | steps 530000 | t 1133s | total 33.67 | by: A= 9.7 B= 7.7 C= 5.9 D=10.4 | for: A= 9.8 B= 7.6 C= 5.9 D=10.4 | rew: A= 89.9 B= 84.8 C= 80.8 D= 90.1
+Ep 1080 | steps 540000 | t 1155s | total 32.34 | by: A= 8.3 B= 7.3 C= 6.3 D=10.4 | for: A= 8.3 B= 7.2 C= 6.4 D=10.4 | rew: A= 84.6 B= 82.3 C= 78.6 D= 87.5
+Ep 1100 | steps 550000 | t 1177s | total 33.16 | by: A= 8.1 B= 7.3 C= 8.6 D= 9.2 | for: A= 8.1 B= 7.2 C= 8.6 D= 9.2 | rew: A= 86.9 B= 84.2 C= 84.8 D= 86.8
+Ep 1120 | steps 560000 | t 1198s | total 33.79 | by: A=10.4 B= 7.5 C= 7.8 D= 8.1 | for: A=10.3 B= 7.4 C= 7.9 D= 8.1 | rew: A= 91.7 B= 84.6 C= 85.0 D= 85.5
+Ep 1140 | steps 570000 | t 1220s | total 33.60 | by: A= 9.8 B= 8.8 C= 8.0 D= 6.9 | for: A= 9.8 B= 8.8 C= 8.1 D= 6.9 | rew: A= 90.2 B= 86.8 C= 85.6 D= 83.0
+Ep 1160 | steps 580000 | t 1242s | total 34.53 | by: A=10.0 B= 7.7 C= 9.3 D= 7.5 | for: A=10.0 B= 7.8 C= 9.4 D= 7.4 | rew: A= 92.5 B= 87.3 C= 89.7 D= 85.9
+Ep 1180 | steps 590000 | t 1263s | total 34.29 | by: A=10.6 B= 8.2 C= 9.2 D= 6.2 | for: A=10.6 B= 8.2 C= 9.3 D= 6.2 | rew: A= 93.0 B= 87.0 C= 89.3 D= 82.7
+Ep 1200 | steps 600000 | t 1283s | total 34.31 | by: A= 7.6 B= 9.3 C=10.3 D= 7.2 | for: A= 7.6 B= 9.2 C=10.3 D= 7.1 | rew: A= 86.9 B= 89.1 C= 91.8 D= 84.8
+Ep 1220 | steps 610000 | t 1304s | total 33.40 | by: A= 8.0 B=10.2 C= 8.5 D= 6.6 | for: A= 8.0 B=10.2 C= 8.5 D= 6.6 | rew: A= 85.8 B= 89.6 C= 85.7 D= 81.8
+Ep 1240 | steps 620000 | t 1326s | total 33.32 | by: A= 8.1 B=10.1 C= 8.3 D= 6.9 | for: A= 8.3 B= 9.9 C= 8.3 D= 6.9 | rew: A= 85.3 B= 88.7 C= 85.2 D= 82.2
+Ep 1260 | steps 630000 | t 1348s | total 33.76 | by: A= 7.7 B=10.1 C=10.2 D= 5.7 | for: A= 7.9 B= 9.9 C=10.2 D= 5.7 | rew: A= 85.1 B= 89.0 C= 90.4 D= 80.7
+Ep 1280 | steps 640000 | t 1369s | total 33.14 | by: A= 6.3 B= 8.7 C=10.3 D= 7.9 | for: A= 6.4 B= 8.6 C=10.3 D= 7.8 | rew: A= 81.5 B= 85.3 C= 89.4 D= 83.8
+Ep 1300 | steps 650000 | t 1391s | total 32.96 | by: A= 7.4 B= 9.6 C= 9.5 D= 6.5 | for: A= 7.4 B= 9.6 C= 9.4 D= 6.4 | rew: A= 84.1 B= 87.7 C= 86.8 D= 80.5
+Ep 1320 | steps 660000 | t 1413s | total 33.47 | by: A= 5.4 B= 8.9 C= 9.6 D= 9.6 | for: A= 5.4 B= 8.9 C= 9.6 D= 9.6 | rew: A= 80.7 B= 87.7 C= 87.6 D= 88.2
+Ep 1340 | steps 670000 | t 1434s | total 33.74 | by: A= 7.4 B= 9.5 C= 7.9 D= 9.0 | for: A= 7.5 B= 9.5 C= 7.9 D= 9.0 | rew: A= 84.7 B= 89.0 C= 84.7 D= 86.7
+Ep 1360 | steps 680000 | t 1456s | total 33.74 | by: A= 8.7 B= 9.6 C= 8.4 D= 7.1 | for: A= 8.7 B= 9.6 C= 8.4 D= 7.1 | rew: A= 87.5 B= 88.9 C= 85.8 D= 83.3
+Ep 1380 | steps 690000 | t 1475s | total 34.17 | by: A= 8.5 B= 9.7 C= 9.6 D= 6.4 | for: A= 8.2 B= 9.7 C= 9.6 D= 6.7 | rew: A= 87.3 B= 89.7 C= 89.3 D= 83.3
+Ep 1400 | steps 700000 | t 1497s | total 34.63 | by: A=10.1 B= 9.2 C= 8.7 D= 6.6 | for: A= 9.5 B= 9.2 C= 8.7 D= 7.2 | rew: A= 90.6 B= 89.8 C= 88.6 D= 85.2
+Ep 1420 | steps 710000 | t 1519s | total 34.19 | by: A= 9.5 B= 7.4 C=10.4 D= 6.9 | for: A= 8.7 B= 7.3 C=10.4 D= 7.7 | rew: A= 88.0 B= 84.9 C= 91.4 D= 85.7
+Ep 1440 | steps 720000 | t 1540s | total 33.73 | by: A= 7.4 B= 9.0 C= 9.6 D= 7.7 | for: A= 6.9 B= 9.0 C= 9.6 D= 8.2 | rew: A= 83.3 B= 87.4 C= 88.6 D= 85.8
+Ep 1460 | steps 730000 | t 1562s | total 34.54 | by: A=10.0 B= 8.0 C=11.4 D= 5.2 | for: A= 9.6 B= 7.9 C=11.4 D= 5.7 | rew: A= 90.4 B= 86.9 C= 93.6 D= 81.8
+Ep 1480 | steps 740000 | t 1583s | total 34.01 | by: A= 7.8 B= 6.5 C=10.1 D= 9.6 | for: A= 7.5 B= 6.5 C=10.1 D= 9.9 | rew: A= 85.0 B= 83.0 C= 90.0 D= 89.8
+Ep 1500 | steps 750000 | t 1605s | total 32.26 | by: A= 8.0 B= 8.7 C= 5.8 D= 9.7 | for: A= 7.5 B= 8.8 C= 5.8 D=10.2 | rew: A= 82.0 B= 83.8 C= 77.4 D= 87.2
+Ep 1520 | steps 760000 | t 1627s | total 33.53 | by: A= 8.0 B= 9.4 C= 6.4 D= 9.7 | for: A= 7.5 B= 9.4 C= 6.4 D=10.2 | rew: A= 85.1 B= 88.3 C= 81.2 D= 90.0
+Ep 1540 | steps 770000 | t 1646s | total 33.80 | by: A= 7.2 B= 9.6 C= 6.1 D=10.9 | for: A= 6.9 B= 9.6 C= 6.1 D=11.2 | rew: A= 84.5 B= 89.3 C= 81.7 D= 92.7
+Ep 1560 | steps 780000 | t 1668s | total 33.41 | by: A= 8.8 B= 8.6 C= 7.7 D= 8.3 | for: A= 8.7 B= 8.6 C= 7.7 D= 8.5 | rew: A= 86.8 B= 86.1 C= 84.0 D= 86.0
+Ep 1580 | steps 790000 | t 1690s | total 32.78 | by: A= 8.8 B= 5.8 C=10.2 D= 7.9 | for: A= 8.8 B= 5.8 C=10.2 D= 8.0 | rew: A= 85.7 B= 78.7 C= 88.2 D= 83.0
+Ep 1600 | steps 800000 | t 1711s | total 33.46 | by: A= 9.4 B= 6.0 C=10.3 D= 7.8 | for: A= 9.5 B= 5.8 C=10.3 D= 7.9 | rew: A= 89.2 B= 79.9 C= 89.7 D= 84.2
+Ep 1620 | steps 810000 | t 1732s | total 34.16 | by: A=10.1 B= 4.3 C=11.3 D= 8.4 | for: A=10.2 B= 4.1 C=11.3 D= 8.4 | rew: A= 91.3 B= 78.1 C= 93.3 D= 86.8
+Ep 1640 | steps 820000 | t 1754s | total 34.08 | by: A= 8.0 B= 9.1 C=10.5 D= 6.4 | for: A= 8.3 B= 8.8 C=10.5 D= 6.4 | rew: A= 87.4 B= 88.0 C= 91.7 D= 83.1
+Ep 1660 | steps 830000 | t 1776s | total 33.45 | by: A= 8.8 B= 8.8 C=10.9 D= 4.9 | for: A= 8.9 B= 8.6 C=10.9 D= 5.0 | rew: A= 87.6 B= 86.1 C= 91.4 D= 78.0
+Ep 1680 | steps 840000 | t 1797s | total 34.18 | by: A= 7.8 B= 8.2 C=11.4 D= 6.7 | for: A= 7.8 B= 8.1 C=11.5 D= 6.9 | rew: A= 87.3 B= 86.8 C= 93.7 D= 83.7
+Ep 1700 | steps 850000 | t 1819s | total 32.78 | by: A= 8.6 B= 8.5 C= 7.3 D= 8.5 | for: A= 8.5 B= 8.3 C= 7.3 D= 8.6 | rew: A= 85.0 B= 84.3 C= 81.8 D= 84.9
+Ep 1720 | steps 860000 | t 1838s | total 32.35 | by: A=10.0 B= 9.0 C= 6.9 D= 6.4 | for: A= 9.9 B= 9.0 C= 6.9 D= 6.6 | rew: A= 87.3 B= 84.5 C= 80.1 D= 79.8
+Ep 1740 | steps 870000 | t 1860s | total 33.44 | by: A= 7.2 B= 8.8 C=10.7 D= 6.7 | for: A= 7.3 B= 8.7 C=10.7 D= 6.7 | rew: A= 84.7 B= 86.2 C= 90.5 D= 82.6
+Ep 1760 | steps 880000 | t 1882s | total 34.44 | by: A= 5.8 B= 7.3 C=11.6 D= 9.8 | for: A= 6.2 B= 6.9 C=11.5 D= 9.8 | rew: A= 84.7 B= 85.0 C= 94.0 D= 90.3
+Ep 1780 | steps 890000 | t 1903s | total 35.71 | by: A= 7.9 B= 8.8 C= 9.6 D= 9.5 | for: A= 9.5 B= 7.1 C= 9.6 D= 9.5 | rew: A= 92.6 B= 87.4 C= 92.9 D= 92.3
+Ep 1800 | steps 900000 | t 1925s | total 36.59 | by: A= 6.9 B=11.6 C= 7.2 D=10.9 | for: A=10.8 B= 7.7 C= 7.2 D=10.9 | rew: A= 97.5 B= 90.2 C= 89.5 D= 97.2
+Ep 1820 | steps 910000 | t 1947s | total 34.76 | by: A= 6.0 B=11.0 C= 7.5 D=10.2 | for: A= 9.4 B= 7.5 C= 7.6 D=10.2 | rew: A= 90.8 B= 86.5 C= 86.7 D= 92.2
+Ep 1840 | steps 920000 | t 1968s | total 35.63 | by: A= 9.0 B= 9.6 C= 8.2 D= 8.8 | for: A=12.0 B= 6.6 C= 8.2 D= 8.8 | rew: A= 99.1 B= 86.1 C= 89.5 D= 91.3
+Ep 1860 | steps 930000 | t 1990s | total 35.76 | by: A= 8.0 B= 6.9 C= 9.7 D=11.1 | for: A=10.1 B= 4.8 C= 9.7 D=11.2 | rew: A= 95.8 B= 82.4 C= 94.2 D= 97.1
+Ep 1880 | steps 940000 | t 2009s | total 35.80 | by: A= 6.8 B= 6.7 C=11.2 D=11.1 | for: A= 9.0 B= 4.4 C=11.3 D=11.1 | rew: A= 92.4 B= 82.6 C= 96.6 D= 96.7
+Ep 1900 | steps 950000 | t 2031s | total 36.92 | by: A= 7.4 B=10.1 C= 7.8 D=11.7 | for: A=10.9 B= 6.5 C= 7.8 D=11.8 | rew: A= 98.1 B= 88.5 C= 91.3 D=100.2
+Ep 1920 | steps 960000 | t 2053s | total 36.42 | by: A= 9.8 B= 6.4 C= 8.1 D=12.2 | for: A=12.0 B= 4.1 C= 8.1 D=12.2 | rew: A= 99.2 B= 82.0 C= 90.9 D= 99.8
+Ep 1940 | steps 970000 | t 2074s | total 37.82 | by: A= 8.1 B= 9.7 C= 9.7 D=10.4 | for: A=11.7 B= 6.0 C= 9.7 D=10.5 | rew: A=100.8 B= 88.8 C= 97.1 D= 98.7
+Ep 1960 | steps 980000 | t 2096s | total 37.63 | by: A= 5.6 B=11.1 C=11.6 D= 9.3 | for: A= 9.9 B= 6.8 C=11.6 D= 9.3 | rew: A= 96.3 B= 90.2 C=100.6 D= 96.0
+Ep 1980 | steps 990000 | t 2118s | total 36.56 | by: A= 6.9 B= 6.7 C=12.0 D=11.0 | for: A= 9.0 B= 4.6 C=11.9 D=11.0 | rew: A= 93.0 B= 83.6 C= 99.6 D= 97.5
+Ep 2000 | steps 1000000 | t 2139s | total 36.66 | by: A= 7.1 B= 8.8 C= 9.8 D=11.0 | for: A= 9.9 B= 6.0 C= 9.8 D=11.0 | rew: A= 94.9 B= 87.3 C= 96.3 D= 97.7
+Saved policy for agent A to sweep_results\alpha_060\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_060\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_060\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_060\policy_D.zip
+
+Completed alpha=0.60. Total sweep time so far: 252.0 min
+
+======================================================================
+Sweep run 8/11: shared_alpha = 0.70
+======================================================================
+Training with shared_alpha = 0.70 (self share: 30%, shared: 70%), shaping = True
+Event logs will be written to sweep_results\alpha_070/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.97 | by: A= 2.8 B= 1.8 C= 2.3 D= 2.0 | for: A= 2.2 B= 2.3 C= 1.8 D= 2.6 | rew: A= 23.2 B= 22.3 C= 22.6 D= 23.5
+Ep   40 | steps  20000 | t   41s | total 13.36 | by: A= 2.6 B= 4.5 C= 3.9 D= 2.4 | for: A= 2.2 B= 4.6 C= 3.6 D= 3.0 | rew: A= 35.9 B= 34.7 C= 35.4 D= 36.8
+Ep   60 | steps  30000 | t   63s | total 16.87 | by: A= 3.5 B= 4.7 C= 3.7 D= 4.9 | for: A= 3.1 B= 4.9 C= 3.5 D= 5.3 | rew: A= 45.7 B= 44.1 C= 44.6 D= 45.4
+Ep   80 | steps  40000 | t   85s | total 20.02 | by: A= 3.0 B= 5.6 C= 4.6 D= 6.9 | for: A= 2.8 B= 5.6 C= 4.5 D= 7.1 | rew: A= 52.5 B= 53.1 C= 53.0 D= 54.7
+Ep  100 | steps  50000 | t  107s | total 23.02 | by: A= 3.2 B= 6.6 C= 6.4 D= 6.8 | for: A= 3.0 B= 6.6 C= 6.4 D= 7.0 | rew: A= 59.8 B= 59.9 C= 61.0 D= 62.3
+Ep  120 | steps  60000 | t  128s | total 25.04 | by: A= 2.5 B= 7.3 C= 9.0 D= 6.4 | for: A= 2.3 B= 7.4 C= 8.9 D= 6.4 | rew: A= 64.5 B= 66.3 C= 67.6 D= 66.8
+Ep  140 | steps  70000 | t  150s | total 27.19 | by: A= 2.3 B= 6.8 C=10.5 D= 7.6 | for: A= 2.1 B= 7.1 C=10.3 D= 7.7 | rew: A= 69.9 B= 70.5 C= 73.6 D= 73.0
+Ep  160 | steps  80000 | t  171s | total 27.96 | by: A= 2.0 B= 7.6 C=10.9 D= 7.6 | for: A= 1.7 B= 7.8 C=10.8 D= 7.7 | rew: A= 70.7 B= 73.6 C= 75.8 D= 74.0
+Ep  180 | steps  90000 | t  191s | total 30.35 | by: A= 2.2 B= 8.6 C=12.5 D= 7.0 | for: A= 2.2 B= 8.5 C=12.4 D= 7.3 | rew: A= 75.6 B= 80.3 C= 82.4 D= 78.2
+Ep  200 | steps 100000 | t  213s | total 29.72 | by: A= 2.1 B= 7.7 C=12.3 D= 7.6 | for: A= 2.1 B= 7.8 C=12.2 D= 7.6 | rew: A= 75.2 B= 77.3 C= 81.0 D= 77.0
+Ep  220 | steps 110000 | t  235s | total 30.04 | by: A= 2.7 B= 8.3 C=12.0 D= 7.1 | for: A= 2.5 B= 8.4 C=12.0 D= 7.2 | rew: A= 76.7 B= 78.9 C= 81.6 D= 77.6
+Ep  240 | steps 120000 | t  256s | total 29.47 | by: A= 1.7 B= 8.1 C=11.5 D= 8.2 | for: A= 1.7 B= 8.2 C=11.4 D= 8.2 | rew: A= 74.3 B= 76.9 C= 80.4 D= 77.2
+Ep  260 | steps 130000 | t  278s | total 31.53 | by: A= 1.5 B= 7.7 C=13.4 D= 8.9 | for: A= 1.4 B= 7.9 C=13.4 D= 8.9 | rew: A= 80.1 B= 80.6 C= 87.3 D= 82.6
+Ep  280 | steps 140000 | t  300s | total 31.12 | by: A= 1.5 B= 7.4 C=12.5 D= 9.7 | for: A= 1.4 B= 7.6 C=12.5 D= 9.6 | rew: A= 78.8 B= 79.3 C= 85.5 D= 83.2
+Ep  300 | steps 150000 | t  321s | total 33.19 | by: A= 1.3 B= 6.8 C=13.0 D=12.1 | for: A= 1.2 B= 6.9 C=13.0 D=12.1 | rew: A= 82.4 B= 84.3 C= 90.0 D= 88.9
+Ep  320 | steps 160000 | t  343s | total 33.15 | by: A= 2.3 B= 5.9 C=14.9 D=10.1 | for: A= 2.3 B= 6.0 C=14.8 D=10.1 | rew: A= 83.1 B= 83.3 C= 91.4 D= 87.6
+Ep  340 | steps 170000 | t  365s | total 33.74 | by: A= 2.4 B= 7.5 C=14.4 D= 9.4 | for: A= 2.4 B= 7.6 C=14.3 D= 9.4 | rew: A= 84.6 B= 86.0 C= 92.0 D= 88.3
+Ep  360 | steps 180000 | t  384s | total 34.17 | by: A= 2.8 B= 6.4 C=13.5 D=11.4 | for: A= 2.7 B= 6.5 C=13.6 D=11.4 | rew: A= 84.4 B= 86.8 C= 92.0 D= 91.1
+Ep  380 | steps 190000 | t  406s | total 34.27 | by: A= 1.9 B= 9.5 C=13.9 D= 9.0 | for: A= 1.8 B= 9.6 C=13.9 D= 9.0 | rew: A= 83.4 B= 89.1 C= 92.2 D= 88.6
+Ep  400 | steps 200000 | t  427s | total 34.30 | by: A= 2.7 B= 8.1 C=12.9 D=10.6 | for: A= 2.5 B= 8.2 C=12.9 D=10.7 | rew: A= 83.8 B= 87.5 C= 91.9 D= 89.6
+Ep  420 | steps 210000 | t  449s | total 34.64 | by: A= 1.5 B= 6.4 C=13.6 D=13.2 | for: A= 1.4 B= 6.4 C=13.6 D=13.2 | rew: A= 83.1 B= 87.0 C= 92.9 D= 92.4
+Ep  440 | steps 220000 | t  471s | total 34.31 | by: A= 1.8 B= 6.4 C=15.4 D=10.8 | for: A= 1.8 B= 6.4 C=15.3 D=10.8 | rew: A= 82.9 B= 86.2 C= 93.8 D= 89.7
+Ep  460 | steps 230000 | t  492s | total 33.65 | by: A= 2.2 B= 5.0 C=15.8 D=10.7 | for: A= 2.2 B= 5.0 C=15.7 D=10.7 | rew: A= 81.4 B= 83.8 C= 92.9 D= 88.7
+Ep  480 | steps 240000 | t  514s | total 33.52 | by: A= 2.4 B= 7.9 C=15.9 D= 7.4 | for: A= 2.4 B= 8.0 C=15.9 D= 7.4 | rew: A= 81.2 B= 85.7 C= 92.2 D= 85.5
+Ep  500 | steps 250000 | t  536s | total 33.01 | by: A= 1.4 B= 8.3 C=14.0 D= 9.3 | for: A= 1.5 B= 8.3 C=14.0 D= 9.3 | rew: A= 79.4 B= 84.6 C= 89.7 D= 85.3
+Ep  520 | steps 260000 | t  556s | total 33.87 | by: A= 0.7 B= 9.3 C=13.6 D=10.3 | for: A= 0.8 B= 9.3 C=13.5 D=10.3 | rew: A= 81.8 B= 87.0 C= 91.0 D= 88.1
+Ep  540 | steps 270000 | t  577s | total 34.15 | by: A= 1.8 B= 9.3 C=13.8 D= 9.3 | for: A= 1.9 B= 9.3 C=13.7 D= 9.3 | rew: A= 84.4 B= 88.2 C= 92.9 D= 88.3
+Ep  560 | steps 280000 | t  599s | total 34.19 | by: A= 1.9 B= 8.8 C=14.3 D= 9.3 | for: A= 1.8 B= 8.8 C=14.2 D= 9.3 | rew: A= 84.3 B= 88.0 C= 92.6 D= 89.2
+Ep  580 | steps 290000 | t  621s | total 34.23 | by: A= 2.8 B= 7.1 C=14.7 D= 9.6 | for: A= 2.7 B= 7.1 C=14.7 D= 9.7 | rew: A= 84.5 B= 87.0 C= 93.5 D= 88.8
+Ep  600 | steps 300000 | t  642s | total 34.34 | by: A= 2.0 B= 5.9 C=14.7 D=11.8 | for: A= 1.9 B= 5.9 C=14.7 D=11.8 | rew: A= 84.2 B= 85.7 C= 93.4 D= 90.7
+Ep  620 | steps 310000 | t  664s | total 34.13 | by: A= 1.5 B= 7.2 C=13.8 D=11.7 | for: A= 1.5 B= 7.2 C=13.8 D=11.6 | rew: A= 83.4 B= 86.5 C= 92.1 D= 90.5
+Ep  640 | steps 320000 | t  686s | total 34.57 | by: A= 2.3 B= 8.3 C=11.8 D=12.2 | for: A= 2.2 B= 8.4 C=11.8 D=12.2 | rew: A= 85.1 B= 88.4 C= 91.6 D= 92.0
+Ep  660 | steps 330000 | t  707s | total 34.98 | by: A= 1.7 B= 9.2 C=12.9 D=11.1 | for: A= 1.7 B= 9.2 C=12.9 D=11.2 | rew: A= 85.2 B= 90.0 C= 93.4 D= 91.6
+Ep  680 | steps 340000 | t  729s | total 35.45 | by: A= 1.5 B= 6.6 C=14.6 D=12.7 | for: A= 1.5 B= 6.6 C=14.5 D=12.8 | rew: A= 86.0 B= 89.0 C= 96.0 D= 93.9
+Ep  700 | steps 350000 | t  749s | total 35.28 | by: A= 2.5 B= 6.3 C=14.0 D=12.6 | for: A= 2.5 B= 6.3 C=14.0 D=12.6 | rew: A= 86.6 B= 88.5 C= 94.9 D= 93.2
+Ep  720 | steps 360000 | t  770s | total 34.06 | by: A= 3.7 B= 8.6 C=12.1 D= 9.7 | for: A= 3.6 B= 8.7 C=12.0 D= 9.8 | rew: A= 84.6 B= 87.9 C= 90.9 D= 87.9
+Ep  740 | steps 370000 | t  792s | total 34.91 | by: A= 2.4 B= 8.5 C=13.9 D=10.0 | for: A= 2.4 B= 8.6 C=13.9 D=10.0 | rew: A= 86.0 B= 89.3 C= 94.1 D= 90.8
+Ep  760 | steps 380000 | t  814s | total 35.04 | by: A= 2.0 B= 8.2 C=15.3 D= 9.6 | for: A= 2.0 B= 8.2 C=15.3 D= 9.5 | rew: A= 85.8 B= 89.5 C= 95.4 D= 90.6
+Ep  780 | steps 390000 | t  835s | total 34.70 | by: A= 1.3 B= 9.3 C=14.6 D= 9.5 | for: A= 1.3 B= 9.3 C=14.6 D= 9.5 | rew: A= 84.9 B= 90.0 C= 93.9 D= 90.5
+Ep  800 | steps 400000 | t  857s | total 34.79 | by: A= 1.4 B=10.0 C=14.0 D= 9.4 | for: A= 1.4 B= 9.9 C=14.1 D= 9.4 | rew: A= 85.5 B= 90.0 C= 94.6 D= 90.5
+Ep  820 | steps 410000 | t  878s | total 34.73 | by: A= 1.3 B= 7.7 C=14.7 D=11.0 | for: A= 1.3 B= 7.8 C=14.8 D=10.9 | rew: A= 85.4 B= 88.9 C= 94.6 D= 90.4
+Ep  840 | steps 420000 | t  900s | total 34.79 | by: A= 0.9 B= 8.5 C=13.6 D=11.8 | for: A= 0.9 B= 8.6 C=13.6 D=11.7 | rew: A= 84.5 B= 89.3 C= 93.7 D= 91.4
+Ep  860 | steps 430000 | t  920s | total 34.09 | by: A= 1.3 B=11.0 C=11.3 D=10.5 | for: A= 1.3 B=11.0 C=11.4 D=10.5 | rew: A= 84.1 B= 89.4 C= 91.1 D= 89.6
+Ep  880 | steps 440000 | t  941s | total 33.41 | by: A= 1.5 B= 9.1 C=13.5 D= 9.2 | for: A= 1.5 B= 9.2 C=13.5 D= 9.2 | rew: A= 83.9 B= 86.4 C= 90.5 D= 88.3
+Ep  900 | steps 450000 | t  963s | total 32.64 | by: A= 1.6 B=10.4 C=10.8 D= 9.7 | for: A= 1.6 B=10.5 C=10.8 D= 9.7 | rew: A= 82.1 B= 85.8 C= 87.2 D= 86.1
+Ep  920 | steps 460000 | t  985s | total 32.98 | by: A= 1.3 B= 9.7 C=11.4 D=10.5 | for: A= 1.2 B= 9.7 C=11.5 D=10.5 | rew: A= 81.5 B= 86.2 C= 87.8 D= 87.3
+Ep  940 | steps 470000 | t 1006s | total 33.31 | by: A= 2.1 B=11.9 C= 8.9 D=10.4 | for: A= 2.0 B=11.9 C= 9.0 D=10.4 | rew: A= 83.5 B= 88.3 C= 87.0 D= 87.6
+Ep  960 | steps 480000 | t 1028s | total 32.42 | by: A= 2.2 B=13.0 C= 6.6 D=10.5 | for: A= 2.2 B=13.0 C= 6.7 D=10.5 | rew: A= 81.7 B= 86.6 C= 83.9 D= 85.2
+Ep  980 | steps 490000 | t 1049s | total 33.25 | by: A= 2.4 B=11.4 C= 7.3 D=12.1 | for: A= 2.4 B=11.5 C= 7.2 D=12.2 | rew: A= 85.8 B= 88.2 C= 86.8 D= 88.2
+Ep 1000 | steps 500000 | t 1071s | total 32.74 | by: A= 2.7 B=10.9 C= 6.8 D=12.4 | for: A= 2.5 B=10.9 C= 6.9 D=12.5 | rew: A= 85.2 B= 87.1 C= 86.7 D= 87.9
+Ep 1020 | steps 510000 | t 1093s | total 32.01 | by: A= 2.6 B=10.6 C= 7.5 D=11.3 | for: A= 2.4 B=10.7 C= 7.5 D=11.3 | rew: A= 82.6 B= 85.1 C= 84.7 D= 86.0
+Ep 1040 | steps 520000 | t 1112s | total 31.76 | by: A= 3.5 B= 9.0 C= 9.1 D=10.2 | for: A= 3.3 B= 9.1 C= 9.1 D=10.3 | rew: A= 83.0 B= 83.2 C= 84.1 D= 84.3
+Ep 1060 | steps 530000 | t 1134s | total 32.12 | by: A= 4.4 B= 8.6 C= 8.8 D=10.3 | for: A= 4.3 B= 8.6 C= 8.8 D=10.4 | rew: A= 84.4 B= 83.8 C= 84.6 D= 85.2
+Ep 1080 | steps 540000 | t 1155s | total 33.30 | by: A= 6.6 B= 9.6 C= 9.8 D= 7.3 | for: A= 6.5 B= 9.6 C= 9.8 D= 7.4 | rew: A= 87.9 B= 87.9 C= 88.2 D= 84.9
+Ep 1100 | steps 550000 | t 1177s | total 34.01 | by: A= 3.5 B=12.2 C=11.6 D= 6.7 | for: A= 3.5 B=12.2 C=11.6 D= 6.8 | rew: A= 87.0 B= 90.9 C= 90.0 D= 86.5
+Ep 1120 | steps 560000 | t 1199s | total 33.84 | by: A= 2.5 B=12.5 C=11.4 D= 7.5 | for: A= 2.4 B=12.5 C=11.5 D= 7.5 | rew: A= 85.1 B= 90.6 C= 89.6 D= 86.3
+Ep 1140 | steps 570000 | t 1220s | total 33.03 | by: A= 4.0 B= 8.6 C=12.5 D= 8.0 | for: A= 3.9 B= 8.6 C=12.6 D= 8.0 | rew: A= 85.8 B= 86.0 C= 88.6 D= 84.7
+Ep 1160 | steps 580000 | t 1242s | total 32.85 | by: A= 2.9 B= 9.7 C=13.3 D= 7.0 | for: A= 2.8 B= 9.7 C=13.4 D= 6.9 | rew: A= 85.6 B= 85.9 C= 88.9 D= 83.6
+Ep 1180 | steps 590000 | t 1263s | total 32.18 | by: A= 1.7 B= 9.6 C=12.7 D= 8.1 | for: A= 1.9 B= 9.7 C=12.8 D= 7.8 | rew: A= 83.3 B= 84.8 C= 87.3 D= 82.8
+Ep 1200 | steps 600000 | t 1283s | total 32.96 | by: A= 1.4 B=10.1 C=13.3 D= 8.1 | for: A= 1.3 B=10.2 C=13.3 D= 8.1 | rew: A= 85.5 B= 88.2 C= 89.4 D= 84.4
+Ep 1220 | steps 610000 | t 1305s | total 32.95 | by: A= 2.1 B=12.2 C=13.3 D= 5.3 | for: A= 1.9 B=12.2 C=13.4 D= 5.5 | rew: A= 86.6 B= 88.5 C= 90.0 D= 83.5
+Ep 1240 | steps 620000 | t 1326s | total 33.48 | by: A= 2.2 B=12.7 C=12.9 D= 5.8 | for: A= 1.9 B=12.7 C=12.9 D= 6.0 | rew: A= 89.1 B= 89.8 C= 91.5 D= 86.0
+Ep 1260 | steps 630000 | t 1348s | total 32.89 | by: A= 1.6 B=10.8 C=12.5 D= 7.9 | for: A= 1.5 B=10.9 C=12.5 D= 8.0 | rew: A= 88.7 B= 87.7 C= 90.1 D= 86.1
+Ep 1280 | steps 640000 | t 1369s | total 32.81 | by: A= 1.7 B=10.3 C=12.8 D= 8.0 | for: A= 1.7 B=10.4 C=12.8 D= 7.9 | rew: A= 86.7 B= 87.2 C= 89.5 D= 85.0
+Ep 1300 | steps 650000 | t 1391s | total 32.68 | by: A= 2.1 B= 7.9 C=13.9 D= 8.8 | for: A= 2.0 B= 7.9 C=14.0 D= 8.8 | rew: A= 85.8 B= 84.6 C= 89.9 D= 85.1
+Ep 1320 | steps 660000 | t 1413s | total 33.34 | by: A= 2.0 B= 7.3 C=13.1 D=11.0 | for: A= 1.9 B= 7.3 C=13.1 D=11.0 | rew: A= 89.2 B= 85.9 C= 91.2 D= 88.3
+Ep 1340 | steps 670000 | t 1434s | total 33.07 | by: A= 2.0 B= 7.0 C=12.1 D=11.9 | for: A= 1.9 B= 7.0 C=12.2 D=11.9 | rew: A= 90.3 B= 86.1 C= 89.9 D= 88.8
+Ep 1360 | steps 680000 | t 1456s | total 32.88 | by: A= 1.9 B= 9.1 C=11.8 D=10.0 | for: A= 1.7 B= 9.1 C=12.0 D=10.1 | rew: A= 89.0 B= 87.8 C= 88.9 D= 86.6
+Ep 1380 | steps 690000 | t 1476s | total 32.97 | by: A= 1.9 B= 6.8 C=13.7 D=10.6 | for: A= 1.8 B= 6.8 C=13.7 D=10.6 | rew: A= 88.7 B= 86.4 C= 89.3 D= 87.7
+Ep 1400 | steps 700000 | t 1498s | total 34.31 | by: A= 1.5 B= 9.5 C=11.3 D=12.0 | for: A= 1.5 B= 9.5 C=11.3 D=12.1 | rew: A= 89.5 B= 90.3 C= 90.7 D= 91.8
+Ep 1420 | steps 710000 | t 1519s | total 34.89 | by: A= 1.6 B= 8.3 C=10.9 D=14.1 | for: A= 1.6 B= 8.3 C=10.9 D=14.1 | rew: A= 89.1 B= 90.0 C= 92.1 D= 93.7
+Ep 1440 | steps 720000 | t 1541s | total 34.88 | by: A= 1.1 B= 8.0 C=12.5 D=13.3 | for: A= 1.1 B= 8.0 C=12.5 D=13.3 | rew: A= 87.5 B= 89.3 C= 93.2 D= 93.0
+Ep 1460 | steps 730000 | t 1563s | total 33.89 | by: A= 1.1 B= 8.6 C=12.1 D=12.1 | for: A= 1.1 B= 8.6 C=12.1 D=12.0 | rew: A= 85.8 B= 87.9 C= 90.9 D= 89.8
+Ep 1480 | steps 740000 | t 1584s | total 34.73 | by: A= 0.8 B= 8.5 C=13.6 D=11.9 | for: A= 0.7 B= 8.5 C=13.6 D=11.9 | rew: A= 85.9 B= 89.4 C= 93.6 D= 91.3
+Ep 1500 | steps 750000 | t 1606s | total 34.85 | by: A= 1.0 B= 7.4 C=13.8 D=12.7 | for: A= 0.9 B= 7.4 C=13.8 D=12.8 | rew: A= 88.5 B= 90.2 C= 94.2 D= 92.7
+Ep 1520 | steps 760000 | t 1628s | total 33.92 | by: A= 0.9 B=10.5 C=10.3 D=12.3 | for: A= 0.8 B=10.5 C=10.3 D=12.3 | rew: A= 87.9 B= 90.0 C= 90.0 D= 90.4
+Ep 1540 | steps 770000 | t 1647s | total 33.01 | by: A= 1.5 B= 9.7 C=10.3 D=11.5 | for: A= 1.3 B= 9.6 C=10.3 D=11.7 | rew: A= 86.8 B= 85.8 C= 88.0 D= 87.9
+Ep 1560 | steps 780000 | t 1669s | total 32.60 | by: A= 1.6 B= 9.6 C=13.0 D= 8.4 | for: A= 1.5 B= 9.6 C=13.1 D= 8.5 | rew: A= 85.2 B= 84.9 C= 88.8 D= 85.6
+Ep 1580 | steps 790000 | t 1691s | total 33.77 | by: A= 1.2 B= 9.6 C=12.1 D=10.8 | for: A= 1.2 B= 9.6 C=12.1 D=10.8 | rew: A= 87.4 B= 87.4 C= 90.6 D= 89.2
+Ep 1600 | steps 800000 | t 1712s | total 33.85 | by: A= 1.4 B= 8.4 C=12.7 D=11.4 | for: A= 1.3 B= 8.4 C=12.7 D=11.5 | rew: A= 88.3 B= 86.9 C= 91.2 D= 89.9
+Ep 1620 | steps 810000 | t 1734s | total 33.74 | by: A= 1.8 B= 8.7 C=12.6 D=10.7 | for: A= 1.5 B= 8.8 C=12.6 D=10.8 | rew: A= 89.3 B= 86.6 C= 91.9 D= 89.4
+Ep 1640 | steps 820000 | t 1755s | total 33.93 | by: A= 1.9 B= 7.4 C=13.8 D=10.9 | for: A= 1.6 B= 7.5 C=13.8 D=11.0 | rew: A= 89.6 B= 86.5 C= 92.8 D= 90.8
+Ep 1660 | steps 830000 | t 1777s | total 34.01 | by: A= 1.7 B= 5.7 C=12.8 D=13.9 | for: A= 1.5 B= 5.7 C=12.9 D=14.0 | rew: A= 89.4 B= 85.3 C= 91.8 D= 92.3
+Ep 1680 | steps 840000 | t 1799s | total 33.96 | by: A= 1.9 B= 8.9 C=11.5 D=11.6 | for: A= 1.6 B= 8.9 C=11.7 D=11.7 | rew: A= 90.1 B= 87.6 C= 92.3 D= 90.3
+Ep 1700 | steps 850000 | t 1820s | total 33.85 | by: A= 2.8 B= 7.1 C=12.8 D=11.1 | for: A= 2.5 B= 7.3 C=13.0 D=11.1 | rew: A= 92.5 B= 86.6 C= 93.7 D= 89.9
+Ep 1720 | steps 860000 | t 1840s | total 34.35 | by: A= 2.5 B=10.3 C=10.2 D=11.3 | for: A= 2.3 B=10.3 C=10.3 D=11.4 | rew: A= 94.4 B= 89.8 C= 93.7 D= 91.3
+Ep 1740 | steps 870000 | t 1861s | total 34.93 | by: A= 3.7 B= 7.7 C=12.0 D=11.7 | for: A= 3.3 B= 7.8 C=12.2 D=11.7 | rew: A=103.8 B= 90.1 C= 99.7 D= 93.1
+Ep 1760 | steps 880000 | t 1883s | total 34.31 | by: A= 4.3 B= 6.2 C=12.0 D=11.8 | for: A= 3.9 B= 6.3 C=12.2 D=11.9 | rew: A=105.5 B= 88.2 C= 99.9 D= 91.9
+Ep 1780 | steps 890000 | t 1905s | total 33.88 | by: A= 5.3 B= 4.9 C=12.8 D=11.0 | for: A= 4.7 B= 5.0 C=13.2 D=11.0 | rew: A=109.0 B= 85.9 C=101.7 D= 90.9
+Ep 1800 | steps 900000 | t 1926s | total 34.52 | by: A= 5.5 B= 7.3 C=11.4 D=10.2 | for: A= 4.9 B= 7.4 C=11.8 D=10.4 | rew: A=113.1 B= 90.3 C=104.8 D= 92.4
+Ep 1820 | steps 910000 | t 1948s | total 34.17 | by: A= 6.6 B= 7.9 C=10.6 D= 9.0 | for: A= 6.0 B= 7.9 C=10.9 D= 9.3 | rew: A=117.6 B= 89.8 C=105.3 D= 91.1
+Ep 1840 | steps 920000 | t 1969s | total 34.58 | by: A= 6.9 B= 6.6 C= 9.7 D=11.4 | for: A= 6.5 B= 6.6 C=10.0 D=11.5 | rew: A=120.9 B= 90.7 C=107.8 D= 92.9
+Ep 1860 | steps 930000 | t 1991s | total 34.94 | by: A= 7.7 B= 6.1 C= 9.1 D=12.1 | for: A= 7.1 B= 5.9 C= 9.6 D=12.3 | rew: A=124.8 B= 92.4 C=111.0 D= 94.6
+Ep 1880 | steps 940000 | t 2010s | total 35.94 | by: A= 7.5 B= 6.8 C= 7.9 D=13.7 | for: A= 7.1 B= 6.8 C= 8.3 D=13.8 | rew: A=124.6 B= 95.7 C=112.0 D= 97.6
+Ep 1900 | steps 950000 | t 2032s | total 36.70 | by: A= 7.5 B= 7.2 C= 8.0 D=14.1 | for: A= 7.2 B= 7.1 C= 8.2 D=14.1 | rew: A=127.5 B= 98.8 C=115.2 D= 99.7
+Ep 1920 | steps 960000 | t 2054s | total 36.54 | by: A= 7.9 B= 7.8 C= 7.6 D=13.3 | for: A= 7.5 B= 7.8 C= 7.9 D=13.4 | rew: A=128.0 B= 99.5 C=114.1 D= 99.4
+Ep 1940 | steps 970000 | t 2075s | total 36.36 | by: A= 8.5 B= 7.0 C= 8.5 D=12.4 | for: A= 7.8 B= 7.2 C= 8.9 D=12.4 | rew: A=131.9 B=100.4 C=114.4 D= 98.2
+Ep 1960 | steps 980000 | t 2097s | total 37.33 | by: A= 8.2 B= 6.9 C= 9.1 D=13.2 | for: A= 7.6 B= 6.9 C= 9.6 D=13.3 | rew: A=138.8 B=105.4 C=117.1 D=100.5
+Ep 1980 | steps 990000 | t 2118s | total 36.73 | by: A= 7.6 B= 7.7 C= 7.9 D=13.5 | for: A= 7.1 B= 7.7 C= 8.2 D=13.7 | rew: A=134.3 B=104.3 C=112.0 D=100.0
+Ep 2000 | steps 1000000 | t 2139s | total 37.55 | by: A= 8.1 B= 6.7 C= 7.9 D=14.9 | for: A= 7.5 B= 6.8 C= 8.4 D=15.0 | rew: A=136.5 B=106.8 C=114.1 D=102.7
+Saved policy for agent A to sweep_results\alpha_070\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_070\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_070\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_070\policy_D.zip
+
+Completed alpha=0.70. Total sweep time so far: 287.7 min
+
+======================================================================
+Sweep run 9/11: shared_alpha = 0.80
+======================================================================
+Training with shared_alpha = 0.80 (self share: 20%, shared: 80%), shaping = True
+Event logs will be written to sweep_results\alpha_080/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.47 | by: A= 2.0 B= 2.2 C= 1.5 D= 2.8 | for: A= 2.4 B= 1.8 C= 1.3 D= 3.0 | rew: A= 21.2 B= 20.7 C= 22.0 D= 19.8
+Ep   40 | steps  20000 | t   41s | total 11.47 | by: A= 2.4 B= 3.4 C= 2.1 D= 3.5 | for: A= 2.7 B= 3.3 C= 1.8 D= 3.7 | rew: A= 31.2 B= 29.6 C= 29.6 D= 30.2
+Ep   60 | steps  30000 | t   63s | total 13.23 | by: A= 3.2 B= 3.6 C= 4.1 D= 2.3 | for: A= 2.9 B= 3.5 C= 3.9 D= 3.0 | rew: A= 38.5 B= 34.5 C= 34.3 D= 35.7
+Ep   80 | steps  40000 | t   85s | total 15.78 | by: A= 2.7 B= 4.6 C= 6.1 D= 2.4 | for: A= 2.6 B= 4.3 C= 6.0 D= 2.8 | rew: A= 47.7 B= 40.6 C= 41.0 D= 43.8
+Ep  100 | steps  50000 | t  106s | total 19.54 | by: A= 3.0 B= 5.5 C= 8.3 D= 2.7 | for: A= 3.0 B= 5.3 C= 8.3 D= 2.9 | rew: A= 62.1 B= 51.4 C= 51.1 D= 55.6
+Ep  120 | steps  60000 | t  128s | total 21.57 | by: A= 3.1 B= 6.2 C= 9.6 D= 2.7 | for: A= 2.9 B= 6.2 C= 9.5 D= 2.9 | rew: A= 69.9 B= 57.8 C= 56.5 D= 62.0
+Ep  140 | steps  70000 | t  149s | total 23.00 | by: A= 2.7 B= 5.9 C=11.5 D= 2.9 | for: A= 2.6 B= 5.8 C=11.6 D= 3.0 | rew: A= 74.2 B= 64.1 C= 58.6 D= 68.4
+Ep  160 | steps  80000 | t  171s | total 23.78 | by: A= 2.4 B= 4.9 C=12.4 D= 4.1 | for: A= 2.2 B= 5.2 C=12.6 D= 3.8 | rew: A= 78.2 B= 67.6 C= 59.4 D= 72.8
+Ep  180 | steps  90000 | t  190s | total 24.67 | by: A= 2.1 B= 6.5 C=11.2 D= 4.9 | for: A= 2.0 B= 6.8 C=11.5 D= 4.4 | rew: A= 84.2 B= 70.2 C= 63.2 D= 77.3
+Ep  200 | steps 100000 | t  212s | total 25.02 | by: A= 2.0 B= 7.2 C=10.9 D= 5.0 | for: A= 2.3 B= 7.3 C=11.1 D= 4.4 | rew: A= 86.5 B= 72.6 C= 65.3 D= 79.5
+Ep  220 | steps 110000 | t  233s | total 26.15 | by: A= 2.1 B= 7.1 C=11.9 D= 5.0 | for: A= 2.4 B= 6.9 C=12.2 D= 4.6 | rew: A= 91.3 B= 77.5 C= 67.5 D= 84.0
+Ep  240 | steps 120000 | t  255s | total 25.60 | by: A= 2.4 B= 7.0 C=11.3 D= 5.0 | for: A= 2.7 B= 6.5 C=11.5 D= 4.8 | rew: A= 88.2 B= 79.0 C= 66.4 D= 82.8
+Ep  260 | steps 130000 | t  276s | total 26.11 | by: A= 2.7 B= 6.8 C=11.5 D= 5.1 | for: A= 2.8 B= 6.4 C=11.5 D= 5.4 | rew: A= 92.1 B= 80.8 C= 66.9 D= 83.6
+Ep  280 | steps 140000 | t  298s | total 27.70 | by: A= 2.5 B= 7.1 C=12.0 D= 6.0 | for: A= 2.9 B= 6.5 C=12.1 D= 6.2 | rew: A= 98.1 B= 86.6 C= 71.8 D= 87.2
+Ep  300 | steps 150000 | t  320s | total 29.83 | by: A= 2.6 B= 7.5 C=14.1 D= 5.6 | for: A= 3.3 B= 6.7 C=14.2 D= 5.7 | rew: A=105.7 B= 94.4 C= 74.6 D= 95.2
+Ep  320 | steps 160000 | t  342s | total 28.55 | by: A= 2.5 B= 8.0 C=13.4 D= 4.7 | for: A= 3.9 B= 6.9 C=13.4 D= 4.4 | rew: A=102.0 B= 90.4 C= 71.9 D= 92.8
+Ep  340 | steps 170000 | t  363s | total 30.04 | by: A= 2.8 B= 8.5 C=14.2 D= 4.5 | for: A= 4.2 B= 7.0 C=14.3 D= 4.5 | rew: A=108.2 B= 95.7 C= 75.9 D= 99.1
+Ep  360 | steps 180000 | t  383s | total 31.00 | by: A= 3.4 B= 8.4 C=14.8 D= 4.5 | for: A= 5.3 B= 6.7 C=14.7 D= 4.3 | rew: A=112.5 B= 99.1 C= 77.4 D=103.2
+Ep  380 | steps 190000 | t  404s | total 30.59 | by: A= 2.6 B= 8.4 C=14.3 D= 5.2 | for: A= 5.0 B= 6.4 C=14.2 D= 5.0 | rew: A=113.4 B=101.6 C= 76.9 D=105.8
+Ep  400 | steps 200000 | t  426s | total 32.16 | by: A= 2.7 B= 9.7 C=14.7 D= 5.1 | for: A= 5.6 B= 6.9 C=14.7 D= 5.0 | rew: A=119.1 B=107.4 C= 81.1 D=112.0
+Ep  420 | steps 210000 | t  448s | total 31.66 | by: A= 2.9 B=10.5 C=14.0 D= 4.2 | for: A= 6.1 B= 7.0 C=14.2 D= 4.4 | rew: A=117.3 B=108.0 C= 80.2 D=114.1
+Ep  440 | steps 220000 | t  469s | total 32.22 | by: A= 2.0 B=12.4 C=14.5 D= 3.3 | for: A= 6.5 B= 7.7 C=14.5 D= 3.5 | rew: A=119.5 B=110.9 C= 81.1 D=120.1
+Ep  460 | steps 230000 | t  491s | total 31.77 | by: A= 2.2 B=12.6 C=13.9 D= 3.1 | for: A= 6.9 B= 7.7 C=13.9 D= 3.3 | rew: A=119.8 B=110.5 C= 80.9 D=120.9
+Ep  480 | steps 240000 | t  512s | total 32.23 | by: A= 1.9 B=13.5 C=14.3 D= 2.6 | for: A= 6.9 B= 8.5 C=14.1 D= 2.7 | rew: A=123.2 B=113.0 C= 81.2 D=125.6
+Ep  500 | steps 250000 | t  534s | total 32.11 | by: A= 1.8 B=13.4 C=14.0 D= 2.9 | for: A= 7.0 B= 8.3 C=13.8 D= 3.0 | rew: A=123.0 B=112.8 C= 81.6 D=124.9
+Ep  520 | steps 260000 | t  553s | total 33.08 | by: A= 2.3 B=13.2 C=14.0 D= 3.7 | for: A= 6.7 B= 8.3 C=13.9 D= 4.2 | rew: A=129.3 B=118.0 C= 83.7 D=127.2
+Ep  540 | steps 270000 | t  575s | total 33.19 | by: A= 2.4 B=13.1 C=13.6 D= 4.1 | for: A= 6.8 B= 8.1 C=13.5 D= 4.8 | rew: A=129.1 B=117.0 C= 84.2 D=128.2
+Ep  560 | steps 280000 | t  597s | total 33.64 | by: A= 2.8 B=12.9 C=14.2 D= 3.8 | for: A= 7.3 B= 7.6 C=14.1 D= 4.6 | rew: A=129.4 B=118.4 C= 84.7 D=127.7
+Ep  580 | steps 290000 | t  618s | total 34.15 | by: A= 2.5 B=12.9 C=14.6 D= 4.1 | for: A= 7.1 B= 7.7 C=14.4 D= 4.9 | rew: A=132.9 B=120.2 C= 86.0 D=129.0
+Ep  600 | steps 300000 | t  640s | total 33.77 | by: A= 1.7 B=12.9 C=15.4 D= 3.7 | for: A= 6.7 B= 7.6 C=15.3 D= 4.2 | rew: A=130.4 B=119.8 C= 83.7 D=128.3
+Ep  620 | steps 310000 | t  661s | total 35.51 | by: A= 2.0 B=13.7 C=15.6 D= 4.2 | for: A= 7.1 B= 8.2 C=15.5 D= 4.6 | rew: A=135.7 B=125.4 C= 88.1 D=136.3
+Ep  640 | steps 320000 | t  683s | total 34.54 | by: A= 2.3 B=13.1 C=15.0 D= 4.1 | for: A= 7.2 B= 8.2 C=14.9 D= 4.2 | rew: A=132.1 B=123.3 C= 86.2 D=133.0
+Ep  660 | steps 330000 | t  705s | total 34.60 | by: A= 2.5 B=13.3 C=14.9 D= 3.9 | for: A= 7.4 B= 8.2 C=14.9 D= 4.0 | rew: A=132.4 B=125.0 C= 86.9 D=132.5
+Ep  680 | steps 340000 | t  726s | total 33.11 | by: A= 3.3 B=11.2 C=14.8 D= 3.8 | for: A= 7.1 B= 7.6 C=14.8 D= 3.6 | rew: A=126.2 B=116.3 C= 82.4 D=124.2
+Ep  700 | steps 350000 | t  746s | total 33.12 | by: A= 2.9 B=11.6 C=14.8 D= 3.8 | for: A= 7.0 B= 7.8 C=14.8 D= 3.5 | rew: A=126.7 B=116.7 C= 82.4 D=127.2
+Ep  720 | steps 360000 | t  767s | total 34.06 | by: A= 3.8 B=11.4 C=15.4 D= 3.6 | for: A= 7.5 B= 7.4 C=15.3 D= 3.9 | rew: A=131.0 B=119.4 C= 85.3 D=128.8
+Ep  740 | steps 370000 | t  789s | total 33.27 | by: A= 3.6 B=11.5 C=14.8 D= 3.5 | for: A= 6.9 B= 7.6 C=14.8 D= 4.0 | rew: A=131.0 B=118.6 C= 83.7 D=127.3
+Ep  760 | steps 380000 | t  810s | total 34.67 | by: A= 3.4 B=12.6 C=15.2 D= 3.4 | for: A= 7.6 B= 8.5 C=15.2 D= 3.4 | rew: A=135.1 B=123.9 C= 86.6 D=134.0
+Ep  780 | steps 390000 | t  832s | total 33.67 | by: A= 3.3 B=12.2 C=14.7 D= 3.4 | for: A= 7.6 B= 8.0 C=14.7 D= 3.4 | rew: A=131.0 B=120.1 C= 84.7 D=129.6
+Ep  800 | steps 400000 | t  854s | total 33.92 | by: A= 3.4 B=12.3 C=15.1 D= 3.2 | for: A= 7.7 B= 7.8 C=15.2 D= 3.2 | rew: A=132.9 B=123.1 C= 84.8 D=128.4
+Ep  820 | steps 410000 | t  875s | total 34.48 | by: A= 3.4 B=12.5 C=15.3 D= 3.3 | for: A= 7.7 B= 8.1 C=15.4 D= 3.3 | rew: A=135.9 B=126.0 C= 86.0 D=132.3
+Ep  840 | steps 420000 | t  897s | total 34.74 | by: A= 2.4 B=13.9 C=15.3 D= 3.2 | for: A= 7.7 B= 8.6 C=15.4 D= 3.1 | rew: A=138.9 B=126.5 C= 87.1 D=136.5
+Ep  860 | steps 430000 | t  917s | total 34.27 | by: A= 1.8 B=13.5 C=15.4 D= 3.6 | for: A= 6.7 B= 8.8 C=15.4 D= 3.4 | rew: A=138.6 B=122.3 C= 85.6 D=135.0
+Ep  880 | steps 440000 | t  938s | total 34.00 | by: A= 2.1 B=13.5 C=15.4 D= 3.0 | for: A= 7.0 B= 9.0 C=15.5 D= 2.6 | rew: A=138.4 B=122.8 C= 85.3 D=136.3
+Ep  900 | steps 450000 | t  960s | total 34.00 | by: A= 3.7 B=13.3 C=15.4 D= 1.6 | for: A= 8.3 B= 9.0 C=15.4 D= 1.3 | rew: A=136.7 B=122.0 C= 85.0 D=134.6
+Ep  920 | steps 460000 | t  982s | total 33.12 | by: A= 4.1 B=12.6 C=14.9 D= 1.4 | for: A= 8.2 B= 8.9 C=15.0 D= 1.0 | rew: A=132.0 B=116.5 C= 82.6 D=129.7
+Ep  940 | steps 470000 | t 1004s | total 34.07 | by: A= 4.5 B=12.7 C=15.4 D= 1.5 | for: A= 8.6 B= 9.0 C=15.4 D= 1.0 | rew: A=136.0 B=118.1 C= 84.5 D=132.8
+Ep  960 | steps 480000 | t 1025s | total 35.04 | by: A= 4.3 B=12.8 C=15.5 D= 2.5 | for: A= 8.2 B= 9.4 C=15.6 D= 1.9 | rew: A=140.9 B=123.6 C= 87.6 D=136.4
+Ep  980 | steps 490000 | t 1047s | total 35.57 | by: A= 3.9 B=12.8 C=15.8 D= 3.1 | for: A= 7.5 B= 9.4 C=15.8 D= 2.8 | rew: A=144.2 B=126.6 C= 88.2 D=138.8
+Ep 1000 | steps 500000 | t 1068s | total 34.96 | by: A= 4.1 B=12.3 C=15.5 D= 3.1 | for: A= 7.4 B= 9.1 C=15.5 D= 3.0 | rew: A=139.9 B=125.3 C= 87.2 D=136.5
+Ep 1020 | steps 510000 | t 1090s | total 34.49 | by: A= 3.6 B=12.6 C=15.6 D= 2.7 | for: A= 7.4 B= 9.1 C=15.5 D= 2.4 | rew: A=137.5 B=123.4 C= 85.3 D=136.6
+Ep 1040 | steps 520000 | t 1109s | total 34.73 | by: A= 3.9 B=12.8 C=15.4 D= 2.7 | for: A= 7.6 B= 9.4 C=15.3 D= 2.4 | rew: A=139.6 B=122.7 C= 86.3 D=137.5
+Ep 1060 | steps 530000 | t 1131s | total 35.25 | by: A= 4.2 B=12.8 C=15.6 D= 2.6 | for: A= 8.2 B= 9.0 C=15.6 D= 2.4 | rew: A=139.7 B=121.9 C= 87.0 D=138.2
+Ep 1080 | steps 540000 | t 1153s | total 35.80 | by: A= 4.5 B=12.6 C=15.4 D= 3.3 | for: A= 7.8 B= 9.2 C=15.4 D= 3.3 | rew: A=143.6 B=125.4 C= 89.5 D=141.4
+Ep 1100 | steps 550000 | t 1174s | total 34.64 | by: A= 5.0 B=11.9 C=15.1 D= 2.6 | for: A= 7.9 B= 9.3 C=14.9 D= 2.5 | rew: A=139.1 B=122.0 C= 86.7 D=135.4
+Ep 1120 | steps 560000 | t 1196s | total 35.22 | by: A= 5.4 B=12.2 C=15.4 D= 2.2 | for: A= 8.4 B= 9.4 C=15.4 D= 2.0 | rew: A=142.5 B=123.7 C= 87.6 D=137.8
+Ep 1140 | steps 570000 | t 1217s | total 34.96 | by: A= 5.7 B=11.7 C=15.3 D= 2.2 | for: A= 8.1 B= 9.4 C=15.3 D= 2.1 | rew: A=145.0 B=123.3 C= 87.6 D=137.1
+Ep 1160 | steps 580000 | t 1239s | total 34.71 | by: A= 4.5 B=12.5 C=15.1 D= 2.7 | for: A= 7.5 B= 9.4 C=15.1 D= 2.8 | rew: A=146.1 B=124.7 C= 87.4 D=139.0
+Ep 1180 | steps 590000 | t 1261s | total 35.75 | by: A= 4.1 B=13.8 C=15.4 D= 2.5 | for: A= 8.1 B= 9.6 C=15.3 D= 2.7 | rew: A=150.8 B=129.5 C= 89.8 D=143.5
+Ep 1200 | steps 600000 | t 1280s | total 36.35 | by: A= 3.6 B=14.5 C=15.4 D= 2.8 | for: A= 8.2 B= 9.7 C=15.4 D= 3.0 | rew: A=149.8 B=131.9 C= 92.0 D=144.6
+Ep 1220 | steps 610000 | t 1302s | total 36.07 | by: A= 3.6 B=14.0 C=15.0 D= 3.5 | for: A= 7.9 B= 9.6 C=14.9 D= 3.7 | rew: A=150.0 B=130.4 C= 91.3 D=142.2
+Ep 1240 | steps 620000 | t 1324s | total 36.81 | by: A= 3.6 B=14.0 C=15.3 D= 3.8 | for: A= 8.1 B= 9.3 C=15.3 D= 4.1 | rew: A=152.2 B=133.5 C= 92.6 D=144.7
+Ep 1260 | steps 630000 | t 1345s | total 35.48 | by: A= 4.2 B=13.0 C=14.2 D= 4.0 | for: A= 7.5 B= 9.0 C=14.2 D= 4.7 | rew: A=144.8 B=128.5 C= 89.9 D=136.4
+Ep 1280 | steps 640000 | t 1367s | total 34.78 | by: A= 3.7 B=13.3 C=14.2 D= 3.5 | for: A= 7.2 B= 9.3 C=14.2 D= 4.1 | rew: A=143.6 B=125.4 C= 87.8 D=135.8
+Ep 1300 | steps 650000 | t 1389s | total 35.18 | by: A= 3.6 B=13.4 C=14.9 D= 3.4 | for: A= 7.7 B= 9.0 C=14.8 D= 3.7 | rew: A=144.7 B=127.5 C= 89.2 D=138.5
+Ep 1320 | steps 660000 | t 1411s | total 35.80 | by: A= 2.9 B=14.3 C=15.1 D= 3.4 | for: A= 7.6 B= 9.1 C=15.0 D= 4.1 | rew: A=146.6 B=131.1 C= 90.5 D=141.7
+Ep 1340 | steps 670000 | t 1432s | total 35.68 | by: A= 2.5 B=14.2 C=14.9 D= 4.1 | for: A= 7.4 B= 9.0 C=14.8 D= 4.5 | rew: A=146.2 B=133.1 C= 90.5 D=141.8
+Ep 1360 | steps 680000 | t 1454s | total 36.61 | by: A= 2.1 B=14.8 C=15.5 D= 4.2 | for: A= 7.9 B= 8.9 C=15.4 D= 4.5 | rew: A=146.8 B=136.1 C= 91.7 D=146.0
+Ep 1380 | steps 690000 | t 1474s | total 34.96 | by: A= 1.4 B=14.0 C=14.8 D= 4.8 | for: A= 7.1 B= 8.1 C=14.8 D= 4.9 | rew: A=138.1 B=128.0 C= 87.5 D=137.6
+Ep 1400 | steps 700000 | t 1495s | total 34.04 | by: A= 1.2 B=14.3 C=14.8 D= 3.8 | for: A= 7.1 B= 8.3 C=14.6 D= 4.0 | rew: A=132.5 B=125.0 C= 85.0 D=134.4
+Ep 1420 | steps 710000 | t 1517s | total 34.97 | by: A= 1.2 B=14.7 C=14.7 D= 4.3 | for: A= 7.5 B= 8.3 C=14.8 D= 4.4 | rew: A=135.3 B=127.5 C= 87.5 D=136.5
+Ep 1440 | steps 720000 | t 1539s | total 34.07 | by: A= 1.0 B=13.3 C=14.6 D= 5.2 | for: A= 6.7 B= 7.7 C=14.7 D= 5.0 | rew: A=129.9 B=122.9 C= 85.0 D=130.5
+Ep 1460 | steps 730000 | t 1561s | total 35.85 | by: A= 1.6 B=13.9 C=15.2 D= 5.1 | for: A= 7.7 B= 7.8 C=15.3 D= 5.2 | rew: A=136.3 B=127.3 C= 88.8 D=137.0
+Ep 1480 | steps 740000 | t 1583s | total 37.36 | by: A= 1.5 B=15.2 C=15.6 D= 5.1 | for: A= 8.1 B= 8.4 C=15.6 D= 5.2 | rew: A=141.3 B=132.9 C= 93.2 D=146.0
+Ep 1500 | steps 750000 | t 1604s | total 38.06 | by: A= 1.0 B=16.2 C=16.2 D= 4.7 | for: A= 8.4 B= 8.9 C=16.1 D= 4.6 | rew: A=144.8 B=136.8 C= 94.5 D=149.3
+Ep 1520 | steps 760000 | t 1626s | total 37.09 | by: A= 0.8 B=16.4 C=16.1 D= 3.8 | for: A= 8.4 B= 8.8 C=16.1 D= 3.8 | rew: A=143.1 B=134.4 C= 91.8 D=147.1
+Ep 1540 | steps 770000 | t 1646s | total 36.10 | by: A= 1.1 B=15.9 C=15.1 D= 4.1 | for: A= 8.1 B= 8.7 C=14.9 D= 4.3 | rew: A=139.4 B=130.8 C= 91.3 D=141.0
+Ep 1560 | steps 780000 | t 1667s | total 35.05 | by: A= 1.2 B=15.2 C=14.8 D= 3.8 | for: A= 7.5 B= 8.4 C=14.7 D= 4.4 | rew: A=138.3 B=128.5 C= 87.8 D=135.3
+Ep 1580 | steps 790000 | t 1689s | total 36.44 | by: A= 1.3 B=15.5 C=15.9 D= 3.8 | for: A= 7.6 B= 8.5 C=15.7 D= 4.7 | rew: A=145.5 B=132.9 C= 90.3 D=141.5
+Ep 1600 | steps 800000 | t 1711s | total 37.06 | by: A= 1.2 B=16.3 C=15.9 D= 3.7 | for: A= 7.9 B= 9.0 C=15.8 D= 4.4 | rew: A=147.4 B=136.3 C= 92.1 D=145.5
+Ep 1620 | steps 810000 | t 1732s | total 37.66 | by: A= 1.1 B=16.6 C=15.9 D= 4.1 | for: A= 8.1 B= 9.2 C=15.9 D= 4.5 | rew: A=149.2 B=137.0 C= 93.4 D=150.5
+Ep 1640 | steps 820000 | t 1754s | total 38.27 | by: A= 1.0 B=16.8 C=15.8 D= 4.7 | for: A= 8.3 B= 9.1 C=15.7 D= 5.1 | rew: A=149.5 B=139.7 C= 95.2 D=153.4
+Ep 1660 | steps 830000 | t 1776s | total 37.56 | by: A= 1.0 B=15.7 C=15.4 D= 5.5 | for: A= 7.8 B= 8.8 C=15.2 D= 5.8 | rew: A=146.2 B=137.1 C= 94.1 D=149.1
+Ep 1680 | steps 840000 | t 1797s | total 36.88 | by: A= 1.0 B=15.5 C=14.9 D= 5.4 | for: A= 7.5 B= 8.7 C=14.8 D= 5.8 | rew: A=143.5 B=132.6 C= 93.7 D=147.6
+Ep 1700 | steps 850000 | t 1819s | total 36.92 | by: A= 1.0 B=15.4 C=14.9 D= 5.6 | for: A= 7.8 B= 8.4 C=14.9 D= 5.8 | rew: A=141.3 B=133.9 C= 93.9 D=147.5
+Ep 1720 | steps 860000 | t 1839s | total 35.44 | by: A= 1.1 B=15.1 C=14.1 D= 5.2 | for: A= 7.7 B= 8.4 C=14.0 D= 5.3 | rew: A=134.0 B=128.6 C= 90.5 D=142.0
+Ep 1740 | steps 870000 | t 1860s | total 34.57 | by: A= 1.8 B=14.2 C=13.1 D= 5.5 | for: A= 7.4 B= 8.4 C=13.0 D= 5.8 | rew: A=130.3 B=126.0 C= 88.8 D=134.4
+Ep 1760 | steps 880000 | t 1882s | total 35.27 | by: A= 2.0 B=14.5 C=12.9 D= 5.9 | for: A= 7.8 B= 8.6 C=12.7 D= 6.3 | rew: A=134.5 B=129.0 C= 91.0 D=138.0
+Ep 1780 | steps 890000 | t 1904s | total 35.18 | by: A= 2.0 B=14.6 C=13.6 D= 5.0 | for: A= 7.8 B= 8.7 C=13.1 D= 5.6 | rew: A=134.8 B=127.2 C= 90.0 D=136.3
+Ep 1800 | steps 900000 | t 1925s | total 36.01 | by: A= 2.5 B=14.2 C=13.8 D= 5.5 | for: A= 8.0 B= 8.7 C=13.4 D= 6.0 | rew: A=135.5 B=131.1 C= 92.0 D=138.2
+Ep 1820 | steps 910000 | t 1947s | total 36.67 | by: A= 1.8 B=14.1 C=14.8 D= 5.9 | for: A= 7.5 B= 8.5 C=14.3 D= 6.3 | rew: A=137.7 B=133.3 C= 92.6 D=140.0
+Ep 1840 | steps 920000 | t 1969s | total 37.84 | by: A= 1.2 B=15.2 C=15.6 D= 5.9 | for: A= 7.5 B= 8.7 C=14.6 D= 7.0 | rew: A=145.3 B=138.3 C= 95.7 D=145.3
+Ep 1860 | steps 930000 | t 1991s | total 38.51 | by: A= 1.4 B=15.1 C=16.0 D= 6.0 | for: A= 7.7 B= 9.2 C=13.7 D= 8.0 | rew: A=148.7 B=138.5 C= 97.9 D=144.5
+Ep 1880 | steps 940000 | t 2010s | total 38.86 | by: A= 2.0 B=15.1 C=16.3 D= 5.5 | for: A= 7.8 B= 9.2 C=14.0 D= 7.9 | rew: A=150.4 B=139.9 C= 98.7 D=145.2
+Ep 1900 | steps 950000 | t 2032s | total 39.61 | by: A= 2.2 B=14.4 C=17.3 D= 5.8 | for: A= 7.7 B= 8.8 C=14.4 D= 8.7 | rew: A=154.1 B=143.8 C=101.1 D=147.9
+Ep 1920 | steps 960000 | t 2054s | total 38.71 | by: A= 2.5 B=13.8 C=17.0 D= 5.5 | for: A= 7.3 B= 9.0 C=13.8 D= 8.6 | rew: A=150.2 B=138.8 C= 98.6 D=141.3
+Ep 1940 | steps 970000 | t 2075s | total 37.92 | by: A= 2.3 B=13.7 C=17.3 D= 4.6 | for: A= 7.4 B= 8.7 C=12.9 D= 8.9 | rew: A=147.2 B=135.6 C= 96.8 D=138.0
+Ep 1960 | steps 980000 | t 2097s | total 39.81 | by: A= 2.3 B=14.0 C=19.6 D= 3.9 | for: A= 7.6 B= 8.7 C=13.4 D=10.2 | rew: A=152.7 B=141.8 C=101.3 D=141.3
+Ep 1980 | steps 990000 | t 2119s | total 41.48 | by: A= 3.2 B=13.9 C=21.5 D= 3.0 | for: A= 8.2 B= 8.6 C=13.7 D=11.0 | rew: A=156.5 B=148.1 C=105.4 D=145.8
+Ep 2000 | steps 1000000 | t 2140s | total 42.56 | by: A= 3.5 B=13.4 C=22.6 D= 3.1 | for: A= 8.3 B= 8.5 C=14.2 D=11.5 | rew: A=158.1 B=149.7 C=107.3 D=146.4
+Saved policy for agent A to sweep_results\alpha_080\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_080\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_080\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_080\policy_D.zip
+
+Completed alpha=0.80. Total sweep time so far: 323.3 min
+
+======================================================================
+Sweep run 10/11: shared_alpha = 0.90
+======================================================================
+Training with shared_alpha = 0.90 (self share: 10%, shared: 90%), shaping = True
+Event logs will be written to sweep_results\alpha_090/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  7.73 | by: A= 2.1 B= 1.1 C= 2.2 D= 2.3 | for: A= 1.9 B= 1.4 C= 1.7 D= 2.8 | rew: A= 20.3 B= 20.8 C= 20.1 D= 17.3
+Ep   40 | steps  20000 | t   41s | total 10.34 | by: A= 2.3 B= 2.0 C= 2.8 D= 3.2 | for: A= 1.9 B= 2.7 C= 2.3 D= 3.5 | rew: A= 29.5 B= 26.2 C= 26.9 D= 25.0
+Ep   60 | steps  30000 | t   63s | total 14.32 | by: A= 2.2 B= 2.1 C= 5.8 D= 4.1 | for: A= 1.6 B= 4.3 C= 3.6 D= 4.9 | rew: A= 41.8 B= 36.8 C= 36.3 D= 35.4
+Ep   80 | steps  40000 | t   84s | total 15.67 | by: A= 2.5 B= 3.5 C= 5.0 D= 4.6 | for: A= 2.4 B= 5.5 C= 2.6 D= 5.2 | rew: A= 44.2 B= 38.0 C= 42.8 D= 39.9
+Ep  100 | steps  50000 | t  106s | total 16.13 | by: A= 3.2 B= 4.1 C= 4.0 D= 4.9 | for: A= 2.1 B= 5.7 C= 3.0 D= 5.4 | rew: A= 47.5 B= 40.0 C= 44.6 D= 41.1
+Ep  120 | steps  60000 | t  128s | total 17.71 | by: A= 4.1 B= 2.7 C= 4.7 D= 6.3 | for: A= 2.0 B= 5.5 C= 3.7 D= 6.5 | rew: A= 52.0 B= 45.0 C= 47.9 D= 43.5
+Ep  140 | steps  70000 | t  150s | total 17.74 | by: A= 4.0 B= 2.3 C= 4.9 D= 6.5 | for: A= 2.7 B= 6.0 C= 3.0 D= 6.0 | rew: A= 50.2 B= 43.5 C= 48.5 D= 44.0
+Ep  160 | steps  80000 | t  171s | total 17.59 | by: A= 2.8 B= 1.7 C= 5.4 D= 7.7 | for: A= 3.2 B= 6.4 C= 1.7 D= 6.3 | rew: A= 48.1 B= 41.7 C= 50.6 D= 42.8
+Ep  180 | steps  90000 | t  191s | total 20.23 | by: A= 3.4 B= 1.5 C= 6.9 D= 8.5 | for: A= 3.7 B= 7.5 C= 1.1 D= 8.0 | rew: A= 56.4 B= 49.1 C= 59.7 D= 47.7
+Ep  200 | steps 100000 | t  213s | total 22.21 | by: A= 2.8 B= 1.8 C= 7.7 D= 9.9 | for: A= 3.9 B= 8.0 C= 1.1 D= 9.3 | rew: A= 62.7 B= 53.9 C= 66.3 D= 51.2
+Ep  220 | steps 110000 | t  234s | total 23.59 | by: A= 2.7 B= 2.2 C=10.6 D= 8.2 | for: A= 5.1 B= 9.0 C= 1.0 D= 8.4 | rew: A= 65.1 B= 55.8 C= 70.1 D= 58.8
+Ep  240 | steps 120000 | t  256s | total 26.13 | by: A= 3.2 B= 1.3 C=13.1 D= 8.5 | for: A= 6.8 B= 9.4 C= 1.0 D= 8.9 | rew: A= 68.7 B= 62.9 C= 77.3 D= 64.9
+Ep  260 | steps 130000 | t  278s | total 26.70 | by: A= 4.1 B= 1.3 C=12.9 D= 8.4 | for: A= 7.9 B= 8.9 C= 1.0 D= 8.9 | rew: A= 68.6 B= 65.3 C= 78.5 D= 65.8
+Ep  280 | steps 140000 | t  299s | total 28.20 | by: A= 3.6 B= 0.9 C=15.3 D= 8.4 | for: A= 8.6 B=10.0 C= 0.7 D= 8.9 | rew: A= 71.5 B= 68.4 C= 84.1 D= 70.9
+Ep  300 | steps 150000 | t  321s | total 33.76 | by: A= 2.4 B= 0.9 C=18.9 D=11.6 | for: A=10.2 B=11.3 C= 0.4 D=11.9 | rew: A= 85.2 B= 81.7 C=100.7 D= 82.3
+Ep  320 | steps 160000 | t  343s | total 30.95 | by: A= 3.0 B= 1.4 C=17.7 D= 8.8 | for: A= 9.7 B=11.3 C= 0.5 D= 9.4 | rew: A= 80.8 B= 75.6 C= 92.9 D= 80.3
+Ep  340 | steps 170000 | t  364s | total 30.76 | by: A= 2.4 B= 1.4 C=18.1 D= 8.9 | for: A= 9.7 B=11.0 C= 0.4 D= 9.7 | rew: A= 80.2 B= 78.5 C= 92.6 D= 78.6
+Ep  360 | steps 180000 | t  384s | total 32.83 | by: A= 1.8 B= 1.2 C=19.1 D=10.8 | for: A=10.2 B=11.2 C= 0.2 D=11.3 | rew: A= 85.0 B= 82.8 C= 98.9 D= 82.2
+Ep  380 | steps 190000 | t  406s | total 32.30 | by: A= 2.0 B= 1.2 C=19.1 D=10.0 | for: A=10.1 B=11.2 C= 0.4 D=10.6 | rew: A= 83.0 B= 81.4 C= 98.2 D= 81.7
+Ep  400 | steps 200000 | t  427s | total 35.15 | by: A= 2.9 B= 1.1 C=20.9 D=10.2 | for: A=11.4 B=12.2 C= 0.3 D=11.3 | rew: A= 90.1 B= 89.3 C=106.4 D= 90.9
+Ep  420 | steps 210000 | t  449s | total 33.12 | by: A= 2.9 B= 1.2 C=18.2 D=10.8 | for: A=10.4 B=10.8 C= 0.2 D=11.7 | rew: A= 86.9 B= 87.1 C=100.9 D= 84.1
+Ep  440 | steps 220000 | t  471s | total 35.49 | by: A= 3.1 B= 1.2 C=20.0 D=11.1 | for: A=11.3 B=11.9 C= 0.1 D=12.2 | rew: A= 92.1 B= 89.9 C=107.5 D= 88.9
+Ep  460 | steps 230000 | t  493s | total 34.02 | by: A= 1.6 B= 1.3 C=20.2 D=10.9 | for: A=10.5 B=11.8 C= 0.3 D=11.3 | rew: A= 87.2 B= 84.3 C=102.4 D= 85.1
+Ep  480 | steps 240000 | t  514s | total 33.87 | by: A= 2.4 B= 1.2 C=21.2 D= 9.1 | for: A=11.6 B=12.4 C= 0.2 D= 9.7 | rew: A= 84.5 B= 82.8 C=102.1 D= 89.0
+Ep  500 | steps 250000 | t  536s | total 35.60 | by: A= 3.6 B= 1.5 C=23.1 D= 7.5 | for: A=12.7 B=13.3 C= 0.3 D= 9.3 | rew: A= 88.8 B= 86.3 C=106.6 D= 94.8
+Ep  520 | steps 260000 | t  555s | total 35.08 | by: A= 3.5 B= 1.8 C=21.6 D= 8.2 | for: A=11.9 B=13.0 C= 0.3 D= 9.9 | rew: A= 89.9 B= 86.1 C=105.9 D= 91.3
+Ep  540 | steps 270000 | t  577s | total 35.73 | by: A= 2.8 B= 1.5 C=20.3 D=11.1 | for: A=11.4 B=12.1 C= 0.2 D=12.0 | rew: A= 92.7 B= 89.8 C=108.3 D= 87.9
+Ep  560 | steps 280000 | t  599s | total 35.30 | by: A= 2.0 B= 1.2 C=21.2 D=11.0 | for: A=10.9 B=12.0 C= 0.4 D=12.0 | rew: A= 92.1 B= 88.3 C=106.3 D= 87.2
+Ep  580 | steps 290000 | t  621s | total 38.56 | by: A= 2.1 B= 0.8 C=24.2 D=11.4 | for: A=12.2 B=13.3 C= 0.2 D=12.8 | rew: A=100.2 B= 96.1 C=115.7 D= 95.2
+Ep  600 | steps 300000 | t  642s | total 39.80 | by: A= 1.8 B= 0.7 C=24.7 D=12.6 | for: A=12.6 B=13.5 C= 0.1 D=13.6 | rew: A=103.2 B=101.3 C=120.1 D= 95.7
+Ep  620 | steps 310000 | t  664s | total 37.22 | by: A= 2.5 B= 0.6 C=20.1 D=14.1 | for: A=11.1 B=11.0 C= 0.2 D=15.0 | rew: A= 95.1 B= 96.4 C=113.5 D= 85.4
+Ep  640 | steps 320000 | t  686s | total 36.80 | by: A= 2.8 B= 0.7 C=21.4 D=11.8 | for: A=11.9 B=11.8 C= 0.3 D=12.8 | rew: A= 91.4 B= 91.1 C=111.0 D= 88.2
+Ep  660 | steps 330000 | t  707s | total 35.75 | by: A= 2.2 B= 0.6 C=22.0 D=11.0 | for: A=11.5 B=11.8 C= 0.9 D=11.5 | rew: A= 88.2 B= 87.1 C=105.7 D= 87.3
+Ep  680 | steps 340000 | t  729s | total 36.07 | by: A= 2.2 B= 0.7 C=22.1 D=11.1 | for: A=12.0 B=12.1 C= 0.5 D=11.5 | rew: A= 88.2 B= 88.2 C=107.5 D= 88.8
+Ep  700 | steps 350000 | t  748s | total 38.31 | by: A= 1.7 B= 0.6 C=24.4 D=11.6 | for: A=12.4 B=13.3 C= 0.3 D=12.2 | rew: A= 93.4 B= 91.1 C=114.5 D= 93.8
+Ep  720 | steps 360000 | t  770s | total 39.30 | by: A= 1.4 B= 0.5 C=24.9 D=12.5 | for: A=12.5 B=13.3 C= 0.5 D=13.0 | rew: A= 96.0 B= 93.9 C=117.3 D= 95.1
+Ep  740 | steps 370000 | t  791s | total 39.80 | by: A= 1.1 B= 0.3 C=24.5 D=13.8 | for: A=12.4 B=13.1 C= 0.3 D=14.0 | rew: A= 98.5 B= 96.6 C=118.9 D= 95.0
+Ep  760 | steps 380000 | t  813s | total 40.62 | by: A= 1.1 B= 0.4 C=24.3 D=14.7 | for: A=12.4 B=13.3 C= 0.1 D=14.8 | rew: A=102.0 B= 98.9 C=121.7 D= 95.4
+Ep  780 | steps 390000 | t  835s | total 40.51 | by: A= 0.8 B= 0.8 C=23.4 D=15.5 | for: A=11.5 B=13.2 C= 0.2 D=15.6 | rew: A=103.0 B= 99.3 C=121.4 D= 93.7
+Ep  800 | steps 400000 | t  856s | total 39.05 | by: A= 2.0 B= 0.9 C=23.8 D=12.4 | for: A=11.7 B=13.6 C= 1.2 D=12.5 | rew: A= 96.9 B= 94.0 C=114.8 D= 95.3
+Ep  820 | steps 410000 | t  878s | total 39.56 | by: A= 1.5 B= 1.0 C=25.4 D=11.7 | for: A=12.3 B=14.2 C= 1.3 D=11.8 | rew: A= 97.4 B= 93.9 C=116.5 D= 98.4
+Ep  840 | steps 420000 | t  900s | total 40.63 | by: A= 1.9 B= 0.7 C=24.6 D=13.4 | for: A=11.9 B=13.8 C= 1.5 D=13.4 | rew: A=101.6 B= 98.4 C=119.9 D= 98.4
+Ep  860 | steps 430000 | t  919s | total 39.62 | by: A= 1.5 B= 1.2 C=24.1 D=12.8 | for: A=11.8 B=13.5 C= 1.3 D=13.1 | rew: A= 98.6 B= 95.5 C=117.6 D= 95.6
+Ep  880 | steps 440000 | t  941s | total 38.13 | by: A= 1.8 B= 1.7 C=22.9 D=11.7 | for: A=11.4 B=13.5 C= 1.2 D=12.1 | rew: A= 93.7 B= 90.0 C=113.9 D= 93.1
+Ep  900 | steps 450000 | t  963s | total 36.47 | by: A= 2.6 B= 1.4 C=24.2 D= 8.3 | for: A=12.0 B=13.8 C= 2.0 D= 8.7 | rew: A= 87.3 B= 84.5 C=106.5 D= 95.0
+Ep  920 | steps 460000 | t  984s | total 39.37 | by: A= 1.7 B= 1.4 C=25.7 D=10.5 | for: A=12.8 B=14.0 C= 1.4 D=11.2 | rew: A= 94.6 B= 91.9 C=116.4 D= 97.9
+Ep  940 | steps 470000 | t 1006s | total 38.87 | by: A= 2.1 B= 1.5 C=25.1 D=10.1 | for: A=12.7 B=13.8 C= 1.3 D=11.1 | rew: A= 92.8 B= 91.1 C=115.0 D= 96.6
+Ep  960 | steps 480000 | t 1027s | total 38.49 | by: A= 0.9 B= 1.8 C=23.9 D=11.8 | for: A=12.2 B=13.0 C= 0.6 D=12.7 | rew: A= 93.6 B= 91.9 C=115.1 D= 92.4
+Ep  980 | steps 490000 | t 1049s | total 37.83 | by: A= 0.9 B= 3.3 C=24.8 D= 8.8 | for: A=12.6 B=13.4 C= 0.3 D=11.5 | rew: A= 92.4 B= 88.4 C=113.8 D= 93.6
+Ep 1000 | steps 500000 | t 1071s | total 38.51 | by: A= 1.3 B= 3.6 C=25.3 D= 8.3 | for: A=12.9 B=13.8 C= 0.1 D=11.6 | rew: A= 94.4 B= 91.1 C=115.6 D= 94.8
+Ep 1020 | steps 510000 | t 1092s | total 37.10 | by: A= 2.2 B= 2.4 C=23.1 D= 9.4 | for: A=12.2 B=12.6 C= 0.1 D=12.2 | rew: A= 91.1 B= 91.1 C=111.5 D= 89.8
+Ep 1040 | steps 520000 | t 1112s | total 37.20 | by: A= 1.1 B= 3.2 C=24.2 D= 8.7 | for: A=12.3 B=13.0 C= 0.1 D=11.8 | rew: A= 91.5 B= 90.2 C=112.1 D= 90.5
+Ep 1060 | steps 530000 | t 1133s | total 35.76 | by: A= 1.3 B= 2.7 C=23.0 D= 8.7 | for: A=12.0 B=12.4 C= 0.1 D=11.3 | rew: A= 87.5 B= 86.8 C=107.6 D= 86.7
+Ep 1080 | steps 540000 | t 1155s | total 37.05 | by: A= 2.0 B= 2.8 C=24.0 D= 8.2 | for: A=12.6 B=12.9 C= 0.0 D=11.4 | rew: A= 90.2 B= 90.1 C=111.7 D= 91.0
+Ep 1100 | steps 550000 | t 1176s | total 34.13 | by: A= 2.0 B= 3.3 C=20.8 D= 8.0 | for: A=11.6 B=11.5 C= 0.1 D=11.0 | rew: A= 84.2 B= 84.3 C=103.4 D= 82.6
+Ep 1120 | steps 560000 | t 1198s | total 35.15 | by: A= 1.8 B= 3.0 C=22.7 D= 7.6 | for: A=12.2 B=12.6 C= 0.2 D=10.1 | rew: A= 86.2 B= 84.6 C=105.8 D= 88.9
+Ep 1140 | steps 570000 | t 1220s | total 35.90 | by: A= 1.8 B= 3.9 C=23.7 D= 6.5 | for: A=12.7 B=13.1 C= 0.1 D=10.1 | rew: A= 87.6 B= 85.0 C=108.5 D= 91.6
+Ep 1160 | steps 580000 | t 1241s | total 38.90 | by: A= 1.5 B= 3.8 C=25.2 D= 8.3 | for: A=13.4 B=13.4 C= 0.1 D=12.1 | rew: A= 95.1 B= 92.0 C=117.5 D= 95.3
+Ep 1180 | steps 590000 | t 1263s | total 40.51 | by: A= 1.1 B= 3.8 C=26.0 D= 9.6 | for: A=13.2 B=13.9 C= 0.2 D=13.3 | rew: A= 99.7 B= 96.0 C=122.0 D= 97.6
+Ep 1200 | steps 600000 | t 1282s | total 40.64 | by: A= 1.3 B= 3.0 C=25.7 D=10.7 | for: A=12.8 B=14.3 C= 0.1 D=13.5 | rew: A=100.7 B= 94.9 C=122.5 D= 97.7
+Ep 1220 | steps 610000 | t 1304s | total 39.04 | by: A= 1.4 B= 4.0 C=24.9 D= 8.8 | for: A=12.4 B=14.1 C= 0.1 D=12.5 | rew: A= 97.7 B= 90.4 C=117.7 D= 95.9
+Ep 1240 | steps 620000 | t 1325s | total 37.16 | by: A= 1.0 B= 6.7 C=23.0 D= 6.5 | for: A=11.6 B=13.5 C= 0.1 D=11.9 | rew: A= 95.5 B= 86.9 C=111.8 D= 90.9
+Ep 1260 | steps 630000 | t 1347s | total 39.08 | by: A= 1.0 B= 8.6 C=24.7 D= 4.8 | for: A=12.5 B=14.5 C= 0.1 D=11.9 | rew: A= 98.6 B= 89.7 C=117.9 D= 97.5
+Ep 1280 | steps 640000 | t 1369s | total 38.80 | by: A= 0.5 B=11.0 C=24.7 D= 2.6 | for: A=12.5 B=14.1 C= 0.1 D=12.1 | rew: A= 98.4 B= 89.4 C=117.2 D= 95.4
+Ep 1300 | steps 650000 | t 1390s | total 39.51 | by: A= 0.4 B=10.9 C=25.5 D= 2.7 | for: A=12.8 B=14.1 C= 0.3 D=12.2 | rew: A= 99.2 B= 92.3 C=118.6 D= 96.5
+Ep 1320 | steps 660000 | t 1412s | total 39.35 | by: A= 0.3 B=10.7 C=24.3 D= 4.1 | for: A=12.4 B=13.7 C= 0.4 D=12.9 | rew: A= 98.7 B= 92.3 C=118.5 D= 94.5
+Ep 1340 | steps 670000 | t 1433s | total 40.98 | by: A= 0.2 B=10.2 C=26.8 D= 3.8 | for: A=13.0 B=14.7 C= 0.3 D=13.0 | rew: A=101.2 B= 94.9 C=122.9 D= 98.9
+Ep 1360 | steps 680000 | t 1455s | total 39.11 | by: A= 0.4 B= 8.7 C=25.2 D= 4.7 | for: A=12.5 B=13.8 C= 0.2 D=12.7 | rew: A= 96.3 B= 91.1 C=117.4 D= 94.0
+Ep 1380 | steps 690000 | t 1474s | total 41.22 | by: A= 0.4 B= 8.3 C=26.7 D= 5.8 | for: A=13.1 B=14.4 C= 0.1 D=13.5 | rew: A=101.7 B= 97.2 C=123.9 D= 99.6
+Ep 1400 | steps 700000 | t 1496s | total 42.21 | by: A= 0.4 B= 6.9 C=27.3 D= 7.7 | for: A=13.2 B=14.6 C= 0.2 D=14.2 | rew: A=104.5 B= 99.6 C=127.0 D=101.0
+Ep 1420 | steps 710000 | t 1517s | total 42.65 | by: A= 0.4 B= 5.6 C=27.9 D= 8.8 | for: A=13.5 B=14.7 C= 0.4 D=14.1 | rew: A=105.5 B= 99.9 C=127.8 D=102.0
+Ep 1440 | steps 720000 | t 1539s | total 42.20 | by: A= 0.4 B= 3.9 C=27.6 D=10.3 | for: A=13.3 B=14.4 C= 0.5 D=14.1 | rew: A=103.9 B= 99.3 C=126.3 D=101.0
+Ep 1460 | steps 730000 | t 1560s | total 41.89 | by: A= 0.2 B= 6.5 C=27.3 D= 7.9 | for: A=13.2 B=14.3 C= 0.3 D=14.1 | rew: A=103.9 B= 98.5 C=125.5 D= 99.8
+Ep 1480 | steps 740000 | t 1582s | total 40.19 | by: A= 0.4 B= 6.2 C=25.7 D= 7.8 | for: A=12.7 B=13.8 C= 0.3 D=13.4 | rew: A=100.4 B= 95.3 C=120.3 D= 96.5
+Ep 1500 | steps 750000 | t 1603s | total 40.91 | by: A= 0.3 B= 7.3 C=26.5 D= 6.8 | for: A=12.9 B=14.1 C= 0.2 D=13.7 | rew: A=102.6 B= 97.6 C=123.3 D= 97.8
+Ep 1520 | steps 760000 | t 1625s | total 35.27 | by: A= 0.6 B= 7.5 C=22.4 D= 4.8 | for: A=11.3 B=12.1 C= 0.1 D=11.8 | rew: A= 89.2 B= 83.4 C=107.3 D= 84.3
+Ep 1540 | steps 770000 | t 1645s | total 37.10 | by: A= 0.4 B= 7.5 C=24.3 D= 4.9 | for: A=12.1 B=12.9 C= 0.1 D=12.0 | rew: A= 94.5 B= 88.1 C=112.1 D= 88.7
+Ep 1560 | steps 780000 | t 1666s | total 35.20 | by: A= 0.6 B= 7.4 C=23.4 D= 3.7 | for: A=12.1 B=12.6 C= 0.1 D=10.4 | rew: A= 89.4 B= 81.9 C=106.8 D= 85.6
+Ep 1580 | steps 790000 | t 1688s | total 36.98 | by: A= 0.7 B= 7.8 C=24.1 D= 4.3 | for: A=12.2 B=13.2 C= 0.3 D=11.2 | rew: A= 92.8 B= 86.4 C=111.0 D= 89.7
+Ep 1600 | steps 800000 | t 1710s | total 37.52 | by: A= 0.6 B= 6.2 C=24.0 D= 6.8 | for: A=12.3 B=12.8 C= 0.2 D=12.3 | rew: A= 95.7 B= 90.2 C=114.2 D= 89.7
+Ep 1620 | steps 810000 | t 1732s | total 36.31 | by: A= 0.4 B= 6.9 C=23.3 D= 5.8 | for: A=11.9 B=12.4 C= 0.1 D=11.9 | rew: A= 93.2 B= 86.6 C=111.1 D= 86.1
+Ep 1640 | steps 820000 | t 1753s | total 34.14 | by: A= 0.8 B= 8.0 C=19.7 D= 5.6 | for: A=11.3 B=11.0 C= 0.1 D=11.7 | rew: A= 89.2 B= 83.3 C=104.1 D= 80.4
+Ep 1660 | steps 830000 | t 1775s | total 36.40 | by: A= 0.7 B= 7.6 C=20.9 D= 7.2 | for: A=12.0 B=11.5 C= 0.3 D=12.7 | rew: A= 93.1 B= 89.2 C=110.5 D= 86.0
+Ep 1680 | steps 840000 | t 1796s | total 36.33 | by: A= 0.7 B= 9.7 C=21.2 D= 4.7 | for: A=12.0 B=11.5 C= 0.2 D=12.6 | rew: A= 91.7 B= 89.3 C=110.0 D= 84.9
+Ep 1700 | steps 850000 | t 1818s | total 37.40 | by: A= 0.6 B= 8.4 C=22.7 D= 5.7 | for: A=12.3 B=12.6 C= 0.2 D=12.3 | rew: A= 93.9 B= 91.7 C=113.3 D= 88.9
+Ep 1720 | steps 860000 | t 1837s | total 41.70 | by: A= 0.5 B= 8.0 C=26.7 D= 6.5 | for: A=13.9 B=14.4 C= 0.1 D=13.3 | rew: A=102.8 B=101.0 C=126.0 D=100.5
+Ep 1740 | steps 870000 | t 1859s | total 42.25 | by: A= 0.3 B= 6.1 C=27.2 D= 8.7 | for: A=13.9 B=15.3 C= 0.1 D=13.0 | rew: A=104.0 B=100.4 C=127.4 D=103.8
+Ep 1760 | steps 880000 | t 1881s | total 40.62 | by: A= 0.9 B= 3.4 C=26.2 D=10.2 | for: A=13.3 B=15.1 C= 0.2 D=12.0 | rew: A= 99.9 B= 95.8 C=122.0 D=100.4
+Ep 1780 | steps 890000 | t 1902s | total 37.54 | by: A= 1.2 B= 4.5 C=23.4 D= 8.4 | for: A=12.7 B=14.1 C= 0.1 D=10.6 | rew: A= 92.5 B= 87.5 C=113.7 D= 94.5
+Ep 1800 | steps 900000 | t 1924s | total 40.21 | by: A= 0.8 B= 4.2 C=26.6 D= 8.6 | for: A=14.1 B=14.8 C= 0.1 D=11.3 | rew: A= 96.9 B= 94.8 C=121.2 D=101.3
+Ep 1820 | steps 910000 | t 1946s | total 39.51 | by: A= 0.7 B= 3.4 C=25.7 D= 9.7 | for: A=13.4 B=14.2 C= 0.1 D=11.8 | rew: A= 95.5 B= 93.0 C=119.4 D= 98.2
+Ep 1840 | steps 920000 | t 1967s | total 38.91 | by: A= 1.0 B= 5.0 C=24.6 D= 8.4 | for: A=13.1 B=13.9 C= 0.0 D=11.8 | rew: A= 96.0 B= 93.1 C=117.4 D= 96.2
+Ep 1860 | steps 930000 | t 1989s | total 40.48 | by: A= 0.8 B= 6.5 C=25.8 D= 7.4 | for: A=13.7 B=14.6 C= 0.0 D=12.2 | rew: A= 98.9 B= 97.5 C=122.2 D=100.1
+Ep 1880 | steps 940000 | t 2008s | total 40.27 | by: A= 0.9 B= 5.3 C=23.3 D=10.8 | for: A=12.5 B=14.3 C= 0.1 D=13.3 | rew: A=102.0 B= 98.7 C=122.3 D= 98.1
+Ep 1900 | steps 950000 | t 2030s | total 38.58 | by: A= 1.1 B= 5.1 C=22.3 D=10.1 | for: A=11.9 B=13.8 C= 0.2 D=12.7 | rew: A= 98.7 B= 95.1 C=116.3 D= 94.3
+Ep 1920 | steps 960000 | t 2052s | total 39.67 | by: A= 0.9 B= 4.6 C=23.5 D=10.6 | for: A=12.3 B=13.8 C= 0.2 D=13.5 | rew: A=101.0 B= 97.6 C=119.3 D= 95.9
+Ep 1940 | steps 970000 | t 2073s | total 39.50 | by: A= 0.8 B= 6.7 C=21.7 D=10.3 | for: A=11.8 B=13.0 C= 0.2 D=14.5 | rew: A=100.3 B= 96.9 C=120.3 D= 92.4
+Ep 1960 | steps 980000 | t 2095s | total 40.99 | by: A= 0.9 B= 6.7 C=23.7 D= 9.8 | for: A=12.7 B=13.9 C= 0.2 D=14.2 | rew: A=103.3 B=100.0 C=124.2 D= 97.0
+Ep 1980 | steps 990000 | t 2116s | total 40.76 | by: A= 0.9 B= 6.8 C=23.7 D= 9.4 | for: A=12.6 B=14.0 C= 0.2 D=13.9 | rew: A=102.1 B= 98.4 C=122.8 D= 97.3
+Ep 2000 | steps 1000000 | t 2138s | total 40.37 | by: A= 0.7 B= 6.2 C=23.7 D= 9.7 | for: A=12.5 B=14.0 C= 0.2 D=13.6 | rew: A=100.8 B= 97.5 C=121.7 D= 97.8
+Saved policy for agent A to sweep_results\alpha_090\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_090\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_090\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_090\policy_D.zip
+
+Completed alpha=0.90. Total sweep time so far: 359.0 min
+
+======================================================================
+Sweep run 11/11: shared_alpha = 1.00
+======================================================================
+Training with shared_alpha = 1.00 (self share: 0%, shared: 100%), shaping = True
+Event logs will be written to sweep_results\alpha_100/ (events.csv, episodes.csv)
+Ep   20 | steps  10000 | t   20s | total  8.22 | by: A= 1.7 B= 2.2 C= 2.2 D= 2.1 | for: A= 1.9 B= 1.8 C= 1.5 D= 3.0 | rew: A= 21.5 B= 20.9 C= 22.4 D= 17.3
+Ep   40 | steps  20000 | t   41s | total 10.78 | by: A= 2.2 B= 4.2 C= 1.6 D= 2.7 | for: A= 3.5 B= 2.0 C= 1.4 D= 3.9 | rew: A= 24.7 B= 28.7 C= 32.3 D= 23.5
+Ep   60 | steps  30000 | t   63s | total 12.77 | by: A= 2.9 B= 5.1 C= 2.6 D= 2.2 | for: A= 4.8 B= 1.8 C= 2.5 D= 3.7 | rew: A= 27.7 B= 36.7 C= 36.1 D= 31.8
+Ep   80 | steps  40000 | t   85s | total 15.21 | by: A= 4.0 B= 6.1 C= 3.7 D= 1.4 | for: A= 5.9 B= 1.7 C= 1.9 D= 5.6 | rew: A= 32.5 B= 45.3 C= 45.3 D= 33.8
+Ep  100 | steps  50000 | t  106s | total 17.36 | by: A= 3.6 B= 6.4 C= 5.4 D= 2.0 | for: A= 6.4 B= 1.7 C= 1.8 D= 7.4 | rew: A= 37.2 B= 52.8 C= 52.8 D= 35.3
+Ep  120 | steps  60000 | t  128s | total 18.41 | by: A= 4.6 B= 6.9 C= 5.0 D= 1.9 | for: A= 7.0 B= 3.8 C= 1.0 D= 6.6 | rew: A= 37.9 B= 49.9 C= 58.0 D= 42.0
+Ep  140 | steps  70000 | t  150s | total 20.16 | by: A= 4.1 B= 8.8 C= 5.7 D= 1.5 | for: A= 8.9 B= 4.2 C= 0.8 D= 6.3 | rew: A= 37.9 B= 55.2 C= 65.2 D= 48.3
+Ep  160 | steps  80000 | t  171s | total 22.34 | by: A= 4.7 B=10.1 C= 6.5 D= 1.1 | for: A=10.4 B= 4.2 C= 0.5 D= 7.2 | rew: A= 41.2 B= 61.7 C= 73.6 D= 51.5
+Ep  180 | steps  90000 | t  191s | total 23.29 | by: A= 6.3 B= 7.9 C= 8.0 D= 1.1 | for: A= 8.8 B= 5.8 C= 0.3 D= 8.4 | rew: A= 49.5 B= 59.8 C= 77.4 D= 51.2
+Ep  200 | steps 100000 | t  212s | total 24.22 | by: A= 5.7 B=10.2 C= 7.3 D= 1.1 | for: A=10.6 B= 5.4 C= 0.4 D= 7.9 | rew: A= 46.5 B= 64.5 C= 79.8 D= 55.2
+Ep  220 | steps 110000 | t  234s | total 24.70 | by: A= 5.3 B=10.7 C= 7.7 D= 0.9 | for: A=11.2 B= 5.2 C= 0.2 D= 8.1 | rew: A= 47.0 B= 66.5 C= 82.3 D= 56.7
+Ep  240 | steps 120000 | t  256s | total 26.78 | by: A= 4.1 B=12.8 C= 9.2 D= 0.7 | for: A=13.1 B= 4.0 C= 0.2 D= 9.4 | rew: A= 47.9 B= 76.9 C= 89.6 D= 58.7
+Ep  260 | steps 130000 | t  277s | total 28.15 | by: A= 6.2 B=12.8 C= 8.6 D= 0.6 | for: A=12.9 B= 6.1 C= 0.3 D= 8.8 | rew: A= 52.8 B= 74.8 C= 93.6 D= 66.5
+Ep  280 | steps 140000 | t  299s | total 27.65 | by: A= 6.9 B=13.3 C= 6.8 D= 0.6 | for: A=13.4 B= 7.1 C= 0.1 D= 7.1 | rew: A= 49.6 B= 69.7 C= 92.8 D= 70.0
+Ep  300 | steps 150000 | t  321s | total 26.52 | by: A= 8.1 B=12.0 C= 4.8 D= 1.6 | for: A=12.0 B= 8.2 C= 0.1 D= 6.2 | rew: A= 50.2 B= 62.9 C= 88.8 D= 70.0
+Ep  320 | steps 160000 | t  342s | total 27.10 | by: A= 7.0 B=11.4 C= 7.1 D= 1.5 | for: A=11.5 B= 7.0 C= 0.2 D= 8.4 | rew: A= 54.9 B= 68.7 C= 89.1 D= 65.1
+Ep  340 | steps 170000 | t  364s | total 28.97 | by: A=11.3 B=10.6 C= 5.7 D= 1.3 | for: A=10.7 B=11.2 C= 0.2 D= 6.8 | rew: A= 63.5 B= 61.4 C= 95.6 D= 75.8
+Ep  360 | steps 180000 | t  383s | total 28.99 | by: A=11.0 B= 9.7 C= 7.5 D= 0.8 | for: A= 9.9 B=11.0 C= 0.1 D= 8.0 | rew: A= 67.1 B= 62.2 C= 96.7 D= 72.5
+Ep  380 | steps 190000 | t  405s | total 28.97 | by: A=10.4 B=10.6 C= 7.0 D= 1.0 | for: A=10.7 B=10.4 C= 0.1 D= 7.8 | rew: A= 64.8 B= 64.1 C= 96.8 D= 73.9
+Ep  400 | steps 200000 | t  427s | total 27.43 | by: A= 7.2 B=11.4 C= 7.8 D= 1.1 | for: A=11.6 B= 7.3 C= 0.0 D= 8.5 | rew: A= 57.3 B= 69.6 C= 92.3 D= 66.3
+Ep  420 | steps 210000 | t  448s | total 27.94 | by: A= 8.3 B= 9.7 C= 9.3 D= 0.7 | for: A= 9.9 B= 8.2 C= 0.1 D= 9.7 | rew: A= 64.0 B= 68.0 C= 93.5 D= 62.5
+Ep  440 | steps 220000 | t  470s | total 29.14 | by: A=11.2 B= 9.8 C= 7.4 D= 0.7 | for: A= 9.9 B=11.2 C= 0.1 D= 8.0 | rew: A= 66.9 B= 61.3 C= 97.1 D= 72.2
+Ep  460 | steps 230000 | t  492s | total 29.74 | by: A=10.7 B=10.0 C= 8.3 D= 0.7 | for: A=10.1 B=10.8 C= 0.0 D= 8.9 | rew: A= 68.5 B= 65.0 C= 99.0 D= 71.6
+Ep  480 | steps 240000 | t  513s | total 29.33 | by: A= 9.6 B=11.7 C= 7.6 D= 0.4 | for: A=11.9 B= 9.7 C= 0.0 D= 7.7 | rew: A= 60.3 B= 66.9 C= 99.2 D= 73.9
+Ep  500 | steps 250000 | t  535s | total 29.04 | by: A=10.9 B= 9.5 C= 8.1 D= 0.6 | for: A=10.4 B=11.0 C= 0.1 D= 7.5 | rew: A= 64.1 B= 62.7 C= 98.6 D= 73.9
+Ep  520 | steps 260000 | t  555s | total 28.06 | by: A= 8.2 B=10.5 C= 8.9 D= 0.4 | for: A=11.5 B= 8.5 C= 0.0 D= 8.0 | rew: A= 56.8 B= 67.6 C= 94.0 D= 68.9
+Ep  540 | steps 270000 | t  576s | total 29.44 | by: A=11.0 B= 8.2 C= 9.7 D= 0.5 | for: A=10.2 B=11.4 C= 0.0 D= 7.9 | rew: A= 65.9 B= 62.7 C= 98.9 D= 74.1
+Ep  560 | steps 280000 | t  598s | total 28.33 | by: A=11.6 B= 7.9 C= 7.6 D= 1.2 | for: A=10.1 B=11.8 C= 0.0 D= 6.3 | rew: A= 62.8 B= 57.8 C= 95.6 D= 75.6
+Ep  580 | steps 290000 | t  619s | total 28.08 | by: A=11.7 B= 8.6 C= 6.9 D= 0.9 | for: A=10.5 B=11.7 C= 0.0 D= 5.8 | rew: A= 60.5 B= 57.8 C= 94.6 D= 77.5
+Ep  600 | steps 300000 | t  641s | total 29.15 | by: A=11.9 B= 8.2 C= 8.0 D= 1.1 | for: A=11.0 B=11.9 C= 0.0 D= 6.3 | rew: A= 63.6 B= 63.4 C= 98.2 D= 80.3
+Ep  620 | steps 310000 | t  663s | total 29.03 | by: A=13.9 B= 7.0 C= 6.8 D= 1.3 | for: A=10.4 B=14.0 C= 0.0 D= 4.7 | rew: A= 64.0 B= 57.3 C= 98.2 D= 86.4
+Ep  640 | steps 320000 | t  684s | total 30.01 | by: A=13.9 B= 5.8 C= 9.0 D= 1.3 | for: A=10.2 B=14.2 C= 0.0 D= 5.6 | rew: A= 67.8 B= 62.3 C=100.8 D= 88.2
+Ep  660 | steps 330000 | t  706s | total 30.85 | by: A=13.0 B= 4.9 C=11.7 D= 1.2 | for: A=11.0 B=13.1 C= 0.0 D= 6.7 | rew: A= 69.5 B= 67.8 C=105.3 D= 86.8
+Ep  680 | steps 340000 | t  728s | total 27.85 | by: A=11.7 B= 6.3 C= 8.8 D= 1.2 | for: A=10.6 B=11.7 C= 0.0 D= 5.5 | rew: A= 61.3 B= 65.0 C= 95.2 D= 82.3
+Ep  700 | steps 350000 | t  747s | total 30.72 | by: A=12.9 B= 5.8 C=10.8 D= 1.2 | for: A=11.1 B=12.9 C= 0.0 D= 6.7 | rew: A= 68.4 B= 71.6 C=103.8 D= 89.3
+Ep  720 | steps 360000 | t  769s | total 32.07 | by: A=14.3 B= 5.7 C=11.1 D= 1.0 | for: A=11.2 B=14.3 C= 0.0 D= 6.6 | rew: A= 71.2 B= 74.0 C=108.8 D= 93.6
+Ep  740 | steps 370000 | t  791s | total 31.92 | by: A=13.2 B= 5.4 C=12.1 D= 1.2 | for: A=11.5 B=13.3 C= 0.0 D= 7.1 | rew: A= 71.0 B= 74.7 C=107.5 D= 92.1
+Ep  760 | steps 380000 | t  812s | total 32.10 | by: A=12.9 B= 5.0 C=13.2 D= 1.0 | for: A=11.5 B=12.9 C= 0.0 D= 7.7 | rew: A= 71.5 B= 75.8 C=108.6 D= 90.5
+Ep  780 | steps 390000 | t  834s | total 33.94 | by: A=13.1 B= 4.3 C=15.6 D= 1.0 | for: A=11.8 B=13.2 C= 0.0 D= 9.0 | rew: A= 77.1 B= 77.7 C=114.4 D= 90.5
+Ep  800 | steps 400000 | t  856s | total 31.79 | by: A=10.9 B= 6.0 C=13.4 D= 1.5 | for: A=12.2 B=11.2 C= 0.0 D= 8.4 | rew: A= 69.3 B= 78.9 C=107.5 D= 86.0
+Ep  820 | steps 410000 | t  878s | total 30.06 | by: A=13.7 B= 5.8 C= 8.5 D= 2.0 | for: A=11.0 B=13.7 C= 0.0 D= 5.3 | rew: A= 66.4 B= 70.5 C=103.5 D= 94.9
+Ep  840 | steps 420000 | t  899s | total 31.77 | by: A=14.5 B= 5.7 C=10.3 D= 1.4 | for: A=11.4 B=14.5 C= 0.0 D= 5.9 | rew: A= 69.8 B= 74.1 C=107.9 D= 99.7
+Ep  860 | steps 430000 | t  919s | total 32.38 | by: A=14.3 B= 5.5 C=11.2 D= 1.5 | for: A=11.6 B=14.3 C= 0.0 D= 6.5 | rew: A= 71.4 B= 76.2 C=110.0 D= 98.1
+Ep  880 | steps 440000 | t  940s | total 32.79 | by: A=13.2 B= 4.6 C=13.1 D= 1.9 | for: A=12.1 B=13.3 C= 0.0 D= 7.4 | rew: A= 71.8 B= 78.4 C=112.8 D= 93.7
+Ep  900 | steps 450000 | t  962s | total 35.05 | by: A=14.8 B= 3.9 C=14.3 D= 2.1 | for: A=12.2 B=14.8 C= 0.0 D= 8.0 | rew: A= 77.4 B= 78.5 C=120.9 D= 98.6
+Ep  920 | steps 460000 | t  983s | total 34.76 | by: A=14.2 B= 3.8 C=15.0 D= 1.7 | for: A=12.2 B=14.3 C= 0.0 D= 8.2 | rew: A= 77.9 B= 79.5 C=119.2 D= 96.8
+Ep  940 | steps 470000 | t 1005s | total 33.77 | by: A=13.1 B= 4.3 C=14.5 D= 1.8 | for: A=12.4 B=13.4 C= 0.0 D= 8.0 | rew: A= 74.6 B= 79.5 C=115.1 D= 94.5
+Ep  960 | steps 480000 | t 1027s | total 32.42 | by: A=12.0 B= 4.7 C=13.4 D= 2.3 | for: A=12.7 B=12.2 C= 0.0 D= 7.6 | rew: A= 71.1 B= 78.8 C=110.3 D= 93.7
+Ep  980 | steps 490000 | t 1048s | total 30.94 | by: A=11.3 B= 4.3 C=12.4 D= 2.9 | for: A=12.4 B=11.3 C= 0.0 D= 7.2 | rew: A= 68.0 B= 77.2 C=105.4 D= 88.8
+Ep 1000 | steps 500000 | t 1070s | total 30.28 | by: A=10.3 B= 4.7 C=11.8 D= 3.4 | for: A=12.9 B=10.5 C= 0.0 D= 6.9 | rew: A= 66.1 B= 78.8 C=103.3 D= 88.5
+Ep 1020 | steps 510000 | t 1091s | total 31.66 | by: A=10.7 B= 4.1 C=14.2 D= 2.8 | for: A=12.8 B=10.8 C= 0.0 D= 8.1 | rew: A= 69.9 B= 81.6 C=108.3 D= 90.1
+Ep 1040 | steps 520000 | t 1111s | total 33.07 | by: A=10.9 B= 3.9 C=15.6 D= 2.7 | for: A=13.2 B=11.0 C= 0.0 D= 8.8 | rew: A= 73.0 B= 86.2 C=113.0 D= 91.8
+Ep 1060 | steps 530000 | t 1133s | total 33.29 | by: A=11.7 B= 3.8 C=14.4 D= 3.3 | for: A=13.4 B=11.8 C= 0.0 D= 8.2 | rew: A= 72.9 B= 84.8 C=113.8 D= 94.3
+Ep 1080 | steps 540000 | t 1154s | total 33.29 | by: A=12.0 B= 3.8 C=13.5 D= 4.0 | for: A=13.4 B=12.2 C= 0.0 D= 7.7 | rew: A= 72.2 B= 81.3 C=113.4 D= 95.2
+Ep 1100 | steps 550000 | t 1176s | total 34.22 | by: A=12.8 B= 3.1 C=13.6 D= 4.7 | for: A=13.6 B=12.9 C= 0.0 D= 7.7 | rew: A= 73.0 B= 81.6 C=115.4 D= 97.6
+Ep 1120 | steps 560000 | t 1198s | total 34.81 | by: A=14.4 B= 2.7 C=11.4 D= 6.3 | for: A=14.1 B=14.4 C= 0.0 D= 6.3 | rew: A= 71.8 B= 74.7 C=117.2 D=101.8
+Ep 1140 | steps 570000 | t 1219s | total 34.77 | by: A=13.6 B= 2.4 C=13.1 D= 5.7 | for: A=14.1 B=13.6 C= 0.0 D= 7.1 | rew: A= 73.1 B= 76.4 C=116.7 D= 98.0
+Ep 1160 | steps 580000 | t 1241s | total 33.70 | by: A=12.9 B= 2.4 C=12.7 D= 5.7 | for: A=14.0 B=12.9 C= 0.0 D= 6.8 | rew: A= 70.0 B= 76.2 C=113.6 D= 95.2
+Ep 1180 | steps 590000 | t 1263s | total 32.95 | by: A=11.9 B= 2.7 C=12.6 D= 5.7 | for: A=14.0 B=12.0 C= 0.0 D= 7.0 | rew: A= 69.2 B= 78.7 C=112.1 D= 93.9
+Ep 1200 | steps 600000 | t 1282s | total 32.31 | by: A=13.5 B= 2.6 C= 8.1 D= 8.1 | for: A=14.4 B=13.5 C= 0.0 D= 4.5 | rew: A= 64.3 B= 71.1 C=108.8 D= 99.3
+Ep 1220 | steps 610000 | t 1304s | total 30.73 | by: A=12.6 B= 2.5 C= 5.0 D=10.6 | for: A=15.3 B=12.7 C= 0.0 D= 2.7 | rew: A= 57.5 B= 65.6 C=103.6 D= 97.7
+Ep 1240 | steps 620000 | t 1326s | total 31.64 | by: A=12.7 B= 2.5 C= 8.0 D= 8.4 | for: A=14.5 B=12.7 C= 0.0 D= 4.3 | rew: A= 63.1 B= 68.6 C=107.1 D= 95.1
+Ep 1260 | steps 630000 | t 1347s | total 33.17 | by: A=12.5 B= 2.3 C=10.2 D= 8.1 | for: A=14.9 B=12.5 C= 0.0 D= 5.7 | rew: A= 66.4 B= 75.3 C=111.8 D= 95.7
+Ep 1280 | steps 640000 | t 1369s | total 33.74 | by: A=12.6 B= 2.7 C=11.9 D= 6.5 | for: A=14.3 B=12.6 C= 0.0 D= 6.9 | rew: A= 71.5 B= 80.6 C=113.8 D= 95.6
+Ep 1300 | steps 650000 | t 1391s | total 33.89 | by: A=12.4 B= 3.0 C=13.1 D= 5.4 | for: A=13.7 B=12.3 C= 0.0 D= 7.8 | rew: A= 74.4 B= 83.0 C=114.7 D= 94.5
+Ep 1320 | steps 660000 | t 1412s | total 32.63 | by: A=12.6 B= 2.8 C=11.7 D= 5.6 | for: A=13.6 B=12.5 C= 0.0 D= 6.6 | rew: A= 69.0 B= 77.1 C=110.6 D= 93.9
+Ep 1340 | steps 670000 | t 1434s | total 33.74 | by: A=12.5 B= 3.4 C=12.9 D= 5.0 | for: A=13.8 B=12.4 C= 0.0 D= 7.5 | rew: A= 73.0 B= 81.5 C=114.1 D= 95.3
+Ep 1360 | steps 680000 | t 1455s | total 36.25 | by: A=12.9 B= 2.0 C=17.8 D= 3.6 | for: A=13.7 B=12.8 C= 0.0 D= 9.7 | rew: A= 82.3 B= 86.8 C=122.1 D= 93.0
+Ep 1380 | steps 690000 | t 1475s | total 36.86 | by: A=12.8 B= 2.7 C=18.9 D= 2.5 | for: A=14.1 B=12.8 C= 0.0 D=10.0 | rew: A= 83.4 B= 88.5 C=124.1 D= 94.6
+Ep 1400 | steps 700000 | t 1496s | total 36.21 | by: A=12.1 B= 3.2 C=19.1 D= 1.8 | for: A=14.3 B=11.8 C= 0.0 D=10.1 | rew: A= 81.5 B= 90.3 C=122.2 D= 92.5
+Ep 1420 | steps 710000 | t 1518s | total 36.51 | by: A=12.7 B= 3.8 C=18.3 D= 1.7 | for: A=14.0 B=12.6 C= 0.0 D= 9.9 | rew: A= 82.9 B= 89.6 C=123.4 D= 94.7
+Ep 1440 | steps 720000 | t 1540s | total 36.53 | by: A=13.1 B= 3.0 C=19.3 D= 1.2 | for: A=13.2 B=13.0 C= 0.0 D=10.3 | rew: A= 84.7 B= 87.5 C=122.8 D= 94.2
+Ep 1460 | steps 730000 | t 1562s | total 35.86 | by: A=12.1 B= 2.3 C=20.4 D= 1.0 | for: A=13.2 B=11.9 C= 0.0 D=10.8 | rew: A= 84.0 B= 87.5 C=120.2 D= 89.3
+Ep 1480 | steps 740000 | t 1583s | total 38.27 | by: A=13.2 B= 2.0 C=22.1 D= 1.0 | for: A=13.4 B=13.0 C= 0.0 D=11.9 | rew: A= 89.6 B= 90.2 C=128.7 D= 93.2
+Ep 1500 | steps 750000 | t 1605s | total 38.15 | by: A=13.6 B= 2.3 C=21.2 D= 1.1 | for: A=13.4 B=13.4 C= 0.0 D=11.4 | rew: A= 90.1 B= 89.5 C=128.7 D= 95.0
+Ep 1520 | steps 760000 | t 1627s | total 37.56 | by: A=12.5 B= 2.4 C=21.8 D= 0.7 | for: A=13.3 B=12.4 C= 0.0 D=11.9 | rew: A= 89.3 B= 88.9 C=126.4 D= 90.0
+Ep 1540 | steps 770000 | t 1646s | total 37.99 | by: A=13.2 B= 2.7 C=21.1 D= 1.0 | for: A=13.2 B=13.1 C= 0.0 D=11.7 | rew: A= 89.7 B= 89.1 C=127.5 D= 93.4
+Ep 1560 | steps 780000 | t 1668s | total 40.29 | by: A=13.8 B= 1.8 C=23.8 D= 0.9 | for: A=13.5 B=13.7 C= 0.0 D=13.1 | rew: A= 96.6 B= 92.9 C=134.7 D= 94.0
+Ep 1580 | steps 790000 | t 1689s | total 38.92 | by: A=12.1 B= 2.9 C=23.2 D= 0.6 | for: A=13.8 B=12.1 C= 0.0 D=13.0 | rew: A= 92.8 B= 93.5 C=130.6 D= 89.9
+Ep 1600 | steps 800000 | t 1711s | total 39.10 | by: A=12.8 B= 2.8 C=22.8 D= 0.7 | for: A=14.0 B=12.1 C= 0.0 D=13.0 | rew: A= 92.8 B= 94.6 C=130.5 D= 91.5
+Ep 1620 | steps 810000 | t 1733s | total 40.32 | by: A=14.2 B= 1.9 C=23.7 D= 0.5 | for: A=13.9 B=13.4 C= 0.0 D=13.0 | rew: A= 93.7 B= 93.5 C=135.2 D= 95.4
+Ep 1640 | steps 820000 | t 1754s | total 38.95 | by: A=12.9 B= 2.1 C=23.4 D= 0.5 | for: A=13.6 B=12.5 C= 0.1 D=12.8 | rew: A= 90.8 B= 92.8 C=130.3 D= 92.1
+Ep 1660 | steps 830000 | t 1776s | total 40.52 | by: A=14.1 B= 2.0 C=24.0 D= 0.5 | for: A=13.6 B=13.9 C= 0.1 D=12.9 | rew: A= 95.1 B= 94.1 C=135.7 D= 97.1
+Ep 1680 | steps 840000 | t 1798s | total 39.02 | by: A=12.1 B= 2.6 C=23.9 D= 0.3 | for: A=13.8 B=12.1 C= 0.0 D=13.0 | rew: A= 90.9 B= 94.8 C=130.6 D= 91.3
+Ep 1700 | steps 850000 | t 1819s | total 39.70 | by: A=12.9 B= 2.2 C=24.3 D= 0.3 | for: A=13.9 B=12.6 C= 0.0 D=13.3 | rew: A= 93.2 B= 95.4 C=133.2 D= 92.1
+Ep 1720 | steps 860000 | t 1839s | total 38.02 | by: A=11.4 B= 2.4 C=24.0 D= 0.2 | for: A=13.8 B=10.6 C= 0.0 D=13.6 | rew: A= 88.7 B= 96.8 C=127.0 D= 84.3
+Ep 1740 | steps 870000 | t 1860s | total 38.26 | by: A=12.4 B= 1.9 C=23.5 D= 0.5 | for: A=13.6 B=11.4 C= 0.0 D=13.3 | rew: A= 89.1 B= 95.3 C=128.3 D= 87.0
+Ep 1760 | steps 880000 | t 1882s | total 38.43 | by: A=11.9 B= 2.1 C=23.7 D= 0.7 | for: A=13.9 B=10.8 C= 0.0 D=13.8 | rew: A= 89.8 B=100.2 C=128.5 D= 86.6
+Ep 1780 | steps 890000 | t 1903s | total 38.63 | by: A=12.9 B= 1.9 C=23.2 D= 0.7 | for: A=14.3 B=10.3 C= 0.0 D=14.0 | rew: A= 89.6 B=102.1 C=128.5 D= 85.7
+Ep 1800 | steps 900000 | t 1925s | total 38.19 | by: A=11.8 B= 1.8 C=23.7 D= 0.9 | for: A=14.4 B= 9.8 C= 0.0 D=14.0 | rew: A= 89.1 B=103.0 C=127.4 D= 84.7
+Ep 1820 | steps 910000 | t 1947s | total 39.30 | by: A=13.7 B= 1.6 C=23.2 D= 0.8 | for: A=14.4 B=11.1 C= 0.0 D=13.8 | rew: A= 91.4 B=102.2 C=131.5 D= 89.5
+Ep 1840 | steps 920000 | t 1968s | total 39.73 | by: A=16.1 B= 1.4 C=21.6 D= 0.7 | for: A=14.5 B=11.7 C= 0.0 D=13.5 | rew: A= 90.6 B=100.6 C=132.8 D= 92.0
+Ep 1860 | steps 930000 | t 1990s | total 40.04 | by: A=16.6 B= 1.4 C=21.1 D= 0.9 | for: A=14.4 B=11.8 C= 0.1 D=13.8 | rew: A= 91.6 B=101.2 C=133.5 D= 92.5
+Ep 1880 | steps 940000 | t 2009s | total 40.62 | by: A=16.6 B= 1.0 C=22.2 D= 0.8 | for: A=14.0 B=11.8 C= 0.3 D=14.5 | rew: A= 94.7 B=102.5 C=134.5 D= 91.8
+Ep 1900 | steps 950000 | t 2031s | total 40.50 | by: A=17.3 B= 0.9 C=21.5 D= 0.8 | for: A=13.7 B=11.8 C= 0.2 D=14.7 | rew: A= 96.1 B=102.0 C=134.3 D= 90.1
+Ep 1920 | steps 960000 | t 2052s | total 41.51 | by: A=19.4 B= 0.6 C=20.5 D= 0.9 | for: A=13.9 B=12.9 C= 0.2 D=14.5 | rew: A= 97.5 B=101.2 C=138.5 D= 93.8
+Ep 1940 | steps 970000 | t 2074s | total 40.77 | by: A=18.8 B= 0.6 C=20.7 D= 0.6 | for: A=13.6 B=12.4 C= 0.2 D=14.6 | rew: A= 96.6 B=100.4 C=136.3 D= 90.5
+Ep 1960 | steps 980000 | t 2095s | total 39.72 | by: A=16.6 B= 0.8 C=21.6 D= 0.7 | for: A=13.4 B=11.9 C= 0.3 D=14.2 | rew: A= 94.4 B=100.5 C=132.4 D= 88.7
+Ep 1980 | steps 990000 | t 2117s | total 38.89 | by: A=15.0 B= 0.7 C=22.2 D= 1.0 | for: A=13.0 B=11.3 C= 0.3 D=14.2 | rew: A= 95.2 B=101.9 C=129.4 D= 86.0
+Ep 2000 | steps 1000000 | t 2139s | total 39.89 | by: A=17.1 B= 0.6 C=21.2 D= 1.1 | for: A=13.1 B=12.5 C= 0.4 D=13.9 | rew: A= 95.7 B= 97.7 C=132.8 D= 89.2
+Saved policy for agent A to sweep_results\alpha_100\policy_A.zip
+Saved policy for agent B to sweep_results\alpha_100\policy_B.zip
+Saved policy for agent C to sweep_results\alpha_100\policy_C.zip
+Saved policy for agent D to sweep_results\alpha_100\policy_D.zip
+
+Completed alpha=1.00. Total sweep time so far: 394.6 min
+
+======================================================================
+Sweep complete. 11 runs in 394.6 min.
+Policies saved under sweep_results/alpha_*/
+Summary metrics in sweep_results\sweep_metrics.csv
+======================================================================
